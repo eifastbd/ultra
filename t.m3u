@@ -17,13 +17,7 @@
 
 
 
-#EXTM3U
-#=================================
-# Developed by: Monirul Islam
-# Telegram: https://t.me/sm_iptv_bd
-# Last Updated: 04:30:53 PM 29-11-2026 (BD Time)
-# All channel : 76
-#=================================
+
 
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
