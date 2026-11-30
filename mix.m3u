@@ -965,7 +965,7 @@ https://login.bheem.tv/bpk-tv/22602/output/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=747bbd76538e54aba7b84da4d5dc5aba:bd594239af2c1befc5d117cc72c83f33
 https://login.bheem.tv/bpk-tv/22603/output/index.mpd
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_608bd1c995275bd65872dae5b2be9ba0_playmist_duronto_tv_400x400.jpg" group-title="PRO✅",Duronto TV👻
-https://s3.itcnbd.live/server-9/stream/ZHVyb250by10di1oZA.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nXKXaGE0SkjvhnbFKc0dUWh1uwo.jpg" group-title="PRO✅",Motu Patlu👻
 https://183.giatvcdn.com/giatvplayout7/giatv-212241/playlist.m3u8
@@ -1035,8 +1035,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212020/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-212013/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/nick-bangla.png" group-title="PRO✅",Nick Bangla👻
-https://s3.itcnbd.live/server-12/stream/NTA.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7d/Pogo_2004.svg"  group-title="PRO✅",POGO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
 #EXTVLCOPT:http-referrer=https://pro-torongoplus.vercel.app/
@@ -1064,8 +1062,6 @@ https://s3.itcnbd.live/server-12/stream/NDY.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_608bd1c995275bd65872dae5b2be9ba0_playmist_duronto_tv_400x400.jpg" group-title="PRO✅",Duronto TV👻
-https://s3.itcnbd.live/server-12/stream/Njg.m3u8
 #EXTINF:-1 tvg-id="ManoranjanPrime.in@SD" group-title="PRO✅",Manoranjan Prime👻
 https://cdn.pishow.tv/ott/live/1474/master.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/Epic-Bharat.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="PRO✅",EPIC Bharat
