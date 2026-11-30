@@ -462,8 +462,6 @@ https://ranacable.duckdns.org/RanaCableTV/index.m3u8
 https://ranacable.duckdns.org/Bprimebangla/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2LWHMLeQR_RCoxUGae5HTqqA7y7a-0A2IUfR6aNVjFPRHOa-iiP8Hv3HK_iTuJKpiUBPCNGgBSMmXPjbqprI3t2YeLf-_QhE1ZhafnGD6FEFxGXcw5g1yE2dz2TEhF7eXoTTpmcS4TlOd75ptLZEuJVdnTo2qCY_mxKm2wbpZL4QqudSaRat3I9Qphg/s600/Nur_20251226_221413_0000.png" group-title="PRO✅",Jhankar TV
 https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8
-#EXTINF:-1 tvg-logo="https://porosh.com.bd/upload/tv/tv_1770821919_9282.png" group-title="PRO✅",channel-16
-https://iptv.porosh.com.bd/tmp_hls/f64eac11f2cd8f0efa196f8ad173178e/index.m3u8
 #EXTINF:-1 tvg-name="Jatv" tvg-logo="https://i.postimg.cc/G2Pc3wJ2/20260928-003330.jpg" group-title="PRO✅",Jatv
 https://dish.porosh.com.bd/hls/jtvnews.m3u8
 #EXTINF:-1 tvg-id="3331"tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/sailendar.png" group-title="PRO✅",STV Bangla
@@ -510,8 +508,6 @@ http://103.121.61.218/tmp_hls/bd4a6d0563e0604510989eb8f9ff71f5/index.m3u8
 http://103.121.61.218/tmp_hls/ecd1b059424d5e0056f579a391d1ead9/index.m3u8
 #EXTINF:-1 tvg-id="prime-ten-tv" tvg-name="Prime Ten TV" tvg-logo="https://i.postimg.cc/Dftwzy8N/Hridoy-TV-bangla-(11).webp" group-title="PRO✅",Prime Ten TV
 https://s3.itcnbd.live/server-11/stream/aHR0cHM6Ly90di5hZXRoZWxjb2RlLndvcmtlcnMuZGV2L2xpdmUtc3RyZWFtL3ByaW1ldHYuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OA.m3u8
-
-
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTivuW9EP-DsATfwEmFXfj0j3mpTrRRBOmTym1fn5a5_j9atG69Xstn7pE&s",Channel 16
 https://iptv.porosh.com.bd/tmp_hls/f64eac11f2cd8f0efa196f8ad173178e/index.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLiv-2jBI68n9pMdTM7fgAiCo5cBzd0RtEkx2LbzDq4g&s=10",Ptv Bangla
@@ -551,7 +547,7 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/65.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Zq0JDBpg/20250529-110358.png" group-title="PRO✅",Zee Bangla Cinema
 https://toffee.sm-monirul-islam-rs.workers.dev/zee_bangla_cinema/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/13pfykGD/20250602-220936.png" group-title="PRO✅",Colors Bangla Cinema
-http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=scn
+http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pdy3k1qZ/20251202-090150.png" group-title="PRO✅",Colors
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HLvX9R1x/colors-cineplex-hd.png" group-title="PRO✅",Colors Cineplex
