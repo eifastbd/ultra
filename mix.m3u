@@ -332,16 +332,12 @@ http://103.67.97.45:81/0.ts
 http://103.172.152.218:8086/0.ts
 #EXTINF:-1 tvg-logo="https://i.supaimg.com/83afe636-c743-4025-87ea-6f9f3f10d71f/122ad7ce-00d5-4dbd-ac83-9721cc1f5852.jpg" group-title="PRO✅", RTV Bangla
 http://150.129.178.198:8086/0.ts
-#EXTINF:-1 tvg-logo="https://remakenews.in/wp-content/uploads/2026/06/cropped-RN-150.png" group-title="PRO✅", RTV Bangla News
-http://202.142.126.138:8086/0.ts
 #EXTINF:-1 tvg-logo="https://blacknewz.in/wp-content/uploads/2026/06/cropped-5-768x336.jpg" group-title="PRO✅", Black TV Newz Bangla
 http://202.142.126.139:8086/0.ts
 #EXTINF:-1 tvg-logo="http://admin.sunskytv.com/thumb/492.jpg" group-title="PRO✅",EKHON KOLKATA 
 http://live.dataplayer.in:8080/live/ekhonkolkata.m3u8
 #EXTINF:-1 tvg-logo="http://admin.sunskytv.com/thumb/578.png" group-title="PRO✅",AMAR BANGLA 
 http://live.dataplayer.in:8080/live/amarbangla.m3u8
-#EXTINF:-1 tvg-logo="http://admin.sunskytv.com/thumb/583.png" group-title="PRO✅",MISSION TV 
-http://live.dataplayer.in:8080/live/missiontv.m3u8
 #EXTINF:-1 tvg-logo="http://admin.sunskytv.com/thumb/491.jpg" group-title="PRO✅",Positive 
 http://hksk.dataplayer.in:8080/channel1.m3u8
 #EXTINF:-1 tvg-logo="http://admin.sunskytv.com/thumb/46.jpg" group-title="PRO✅",Sunsky TV 1 
@@ -378,8 +374,6 @@ https://satpros.tech/hls/raiganjtv/raiganjtvdigital_12/index.m3u8
 https://live-stream.utkalbongo.com/utkalbongo/stream12/hls/ucndomjurlive.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/channel-tibb/images/b/b1/TMIX_2020_Logo.png/revision/latest/scale-to-width-down/250?cb=20200405040326" group-title="PRO✅",TMix 
 https://live-stream.utkalbongo.com/utkalbongo/stream3/hls/sarabanglalive.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlXLcoddNqtwWmSnmjfS2QEKP8UH0GHwMngSuZY4UzJnGaOp6PTeiWXqo&s=10" group-title="PRO✅",Jungle Mahal
-https://live-stream.utkalbongo.com/utkalbongo/stream8/hls/junglemahallive.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4CPftxjUuXPYrI9DIV3V8Hq4DmXhYL0UnAg&s" group-title="PRO✅",RB BANGLA
 https://live-stream.utkalbongo.com/utkalbongo/stream6/hls/rbbanglalivestream.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLT7UxJc5_ljWWF_dWi0wzrZRWo4iFFFSfmA&s" group-title="PRO✅",DRISHTI
@@ -392,8 +386,6 @@ https://mumt01.tangotv.in/O5aw8Zn3PEARTV/index.m3u8
 https://playontv.online/navintripura/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/skvVYaBRR6rg1G1QnARI7Ln3tm0EpIMpGlUFdhTvlj-qGg3SdO-bpX49CVy6RNKZdKLycQ73yA=s900-c-k-c0x00ffffff-no-rj" group-title="PRO✅",Swarang Chati
 https://playontv.online/swrangchati/tracks-v1a1/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4iKDTfLHlqSsjoRqxfGieuiNn40BUJ831bT5JGJsn6M_HlXXBUODzsJE&s=10" group-title="PRO✅",Khabor Bangla
-https://network24.live:4433/khaborbangla/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/fkbr5YfbVwEI4x3Oq3U9w2xbOahbkMJMpfhwx0TPfEqQtRwsq005IhJ5d3-EaX9JQ6Q-9suu=s900-c-k-c0x00ffffff-no-rj" group-title="PRO✅",Tara News
 https://bdix.ottking.top:8082/TERA-BANGLA/index.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/TbnCLWoa6wjn8XbiPZ5lEfjhFaIfeagvvGmjNJ-jXFHEQuNXOWf7NOwZqJ0DDX_jgdBJWTSSOdA=s160-c-k-c0x00ffffff-no-rj" group-title="PRO✅",News Tatkaal 24
@@ -468,8 +460,6 @@ https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
 https://ranacable.duckdns.org/RanaCableTV/index.m3u8
 #EXTINF:-1 tvg-logo=" " group-title="PRO✅",BPrime
 https://ranacable.duckdns.org/Bprimebangla/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo=" " group-title="PRO✅",SAMI TV
-https://bdix.ottking.top:8082/Sami-TV/tracks-v1a1/mono.m3u8?token=Sami-TV
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2LWHMLeQR_RCoxUGae5HTqqA7y7a-0A2IUfR6aNVjFPRHOa-iiP8Hv3HK_iTuJKpiUBPCNGgBSMmXPjbqprI3t2YeLf-_QhE1ZhafnGD6FEFxGXcw5g1yE2dz2TEhF7eXoTTpmcS4TlOd75ptLZEuJVdnTo2qCY_mxKm2wbpZL4QqudSaRat3I9Qphg/s600/Nur_20251226_221413_0000.png" group-title="PRO✅",Jhankar TV
 https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8
 #EXTINF:-1 tvg-logo="https://porosh.com.bd/upload/tv/tv_1770821919_9282.png" group-title="PRO✅",channel-16
@@ -485,7 +475,7 @@ https://server1.jolshabd.com/sbanglatv/sbanglatv/chunklist_w1326217964.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/ytc/AAUvwnjwGg2XyMGxFITXm_54WBnNF_zBYcYw9n1E_P1Cxoo=s900-c-k-c0x00ffffff-no-rj" group-title="PRO✅", KTV Bangla
 https://server1.jadubd.com/ktvbangla/ktvbangla/playlist.m3u8?token=soheliptv01826655778
 #EXTINF:-1 tvg-id="biswa-bangla-world-tv" tvg-name="Biswa Bangla World TV" tvg-logo="https://i.ibb.co.com/jjKhkmv/Hridoy-TV-new-bd-channel-1.jpg" group-title="PRO✅",Biswa Bangla World
-https://server1.jolshabd.com/biswabanglaworld/biswabanglaworld/chunklist_w52375757.m3u8
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="3331"tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/sailendar.png" group-title="PRO✅",STV Bangla
 https://server.playontv.in/sailendar/index.m3u8
 #EXTINF:-1 tvg-id="183"tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_158_1729599506.png" group-title="PRO✅",Rongeen TV 
@@ -506,8 +496,8 @@ https://server1.jadubd.com/ktvbangla/ktvbangla/playlist.m3u8?Live-TV™
 https://live.playmax.live/matribhumi/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="ch_73" tvg-name="Bangla Cinema" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/bangla-cinema.webp" group-title="PRO✅",Bangla Cinema
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://vokta.tv/wp-content/uploads/2024/05/307916533_100191212863824_5917833510799536868_n-removebg-preview.png" group-title="PRO✅",Vokta tv
-http://103.121.61.218/tmp_hls/2a084e55c87b1ebcdaad1f62fdbbac8e/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.voktatv.com/logo.png" group-title="PRO✅",Vokta tv
+https://iptv.porosh.com.bd/tmp_hls/2a084e55c87b1ebcdaad1f62fdbbac8e/index.m3u8
 #EXTINF:-1 group-title="PRO✅",RS Movie
 https://rs.porosh.com.bd/tv.m3u8
 #EXTINF:-1 tvg-id="ch_62" tvg-name="Desh Bangla TV" group-title="PRO✅",Desh Bangla TV
