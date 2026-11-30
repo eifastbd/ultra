@@ -565,8 +565,24 @@ http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/98881.ts#fb
 https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPZdDXbsGeDOGhPC-Og7bXRrJxsbaFnZ1IEVB7-bPsJtpvNE9IhcMv0Q5OnUq5GCK9UqE7mzMCZinQaN1NSjk2wqKQFs_dreX5yGnDiXNju5yYT_9BDLC3dThhXRIfKk5XQGNc4oi6qWO3fvw5-9dqydLf6pvyHsq5cske3F1FKKih75cCUk20OKVymg/s600/Nur_20251216_222101_0000.png" group-title="PRO✅", Star Jalsha🇮🇳
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPZdDXbsGeDOGhPC-Og7bXRrJxsbaFnZ1IEVB7-bPsJtpvNE9IhcMv0Q5OnUq5GCK9UqE7mzMCZinQaN1NSjk2wqKQFs_dreX5yGnDiXNju5yYT_9BDLC3dThhXRIfKk5XQGNc4oi6qWO3fvw5-9dqydLf6pvyHsq5cske3F1FKKih75cCUk20OKVymg/s600/Nur_20251216_222101_0000.png" group-title="PRO✅", Star Jalsha🇮🇳
-
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonyaath.png" group-title="PRO✅",Sony 8
+http://103.114.11.37:8081/Sony-8/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starjalsha.png" group-title="PRO✅",Star Jalsha
+http://103.114.11.37:8081/Star-Jalsha/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colorsbangla.png" group-title="PRO✅",Colors bangla
+http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/jalshamovies.png" group-title="PRO✅",Jalsha MOVIES
+http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starplus.png" group-title="PRO✅",Star Plus HD
+http://103.114.11.37:8081/Star-Plus-HD/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colors-hd.png" group-title="PRO✅",Colors HD
+http://103.114.11.37:8081/Colors-HD/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/star-gold.png" group-title="PRO✅",Star Gold
+http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starmovies.png" group-title="PRO✅",Star Movies HD
+http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starmoviesselect.png" group-title="PRO✅",Star Movies Select
+http://103.114.11.37:8081/Star-movies-select/index.m3u8?token=sbox
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg89MSqI1ufAg5lZ65fLRwxILWht2QKHyBKi5uW9DYwhU-6BRGhGB7faKTXxcbYmQG_tTsWG8QxIqNH3jDTBR0_rAH0mUpSfqyBzWgukJF6tDJ8_qSx30qBvSQta3xPS5gMZPaMTxWuEymSnt6RQFbRbNu9PJQcdGBrhIcJuHwn_0YK0zNgF3XyJKuK8Q/s1080/1000019135.png" group-title="PRO✅", Jalsha Movies🇮🇳
 https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg89MSqI1ufAg5lZ65fLRwxILWht2QKHyBKi5uW9DYwhU-6BRGhGB7faKTXxcbYmQG_tTsWG8QxIqNH3jDTBR0_rAH0mUpSfqyBzWgukJF6tDJ8_qSx30qBvSQta3xPS5gMZPaMTxWuEymSnt6RQFbRbNu9PJQcdGBrhIcJuHwn_0YK0zNgF3XyJKuK8Q/s1080/1000019135.png" group-title="PRO✅", Jalsha Movies HD🇮🇳
@@ -575,16 +591,6 @@ https://livetv.shamon-cable.net:8443/Jalsha-Movies/tracks-v1a1/mono.m3u8
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-id="" group-logo="https://www.dangalplay.com/assets/logos/logo_dP.png" tvg-logo="https://dangaplay-json.s3.ap-south-1.amazonaws.com/entree10_16x9.jpg" group-logo="https://www.dangalplay.com/assets/logos/logo_dP.png" group-title="PRO✅",Enterr10 Bangla
 https://live-bangla.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://198.195.239.50/img/channels/ZEE%20BANGLA%20CINEMA.png" group-title="PRO✅",ZEE BANGLA CHINEMA HD
-https://s3.itcnbd.live/server-10/stream/ODMxNjQyOTAzNQ.m3u8
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colorsbangla.png" group-title="PRO✅",Colors bangla
-http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=scn
-#EXTINF:-1 tvg-logo="http://198.195.239.50/img/channels/COLORS%20BANGLA%20HD.png" group-title="PRO✅",COLOR BANGLA HD
-https://s3.itcnbd.live/server-11/stream/aHR0cHM6Ly9zMy5pdGNuYmQubGl2ZS9zZXJ2ZXItOS9zdHJlYW0vWTI5c2IzSnpMV0poYm1kc1lTMW9aQS5tM3U4.m3u8
-#EXTINF:-1 tvg-logo="http://198.195.239.50/img/channels/COLORS%20BANGLA%20HD.png" group-title="PRO✅",COLOR BANGLA HD
-https://s3.itcnbd.live/server-10/stream/MTIwNjA1ODMzMA.m3u8
-#EXTINF:-1 tvg-logo="http://198.195.239.50/img/channels/COLORS%20BANGLA%20CINEMA.png" group-title="PRO✅",COLOR BANGLA CHINEMA HD
-https://s3.itcnbd.live/server-10/stream/ODM0MTU5NzE2Nw.m3u8
 #EXTINF:-1 tvg-logo="http://198.195.239.50/img/channels/COLORS%20BANGLA%20CINEMA.png" group-title="PRO✅",COLOR CHINEMA
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
 #EXTINF:-1 group-title="PRO✅", tvg-logo="https://img-cdn.publive.online/fit-in/1200x675/afaqs/media/post_attachments/10748d92781bb5c4b905c6d099a049402df8755404dd10781241db6b0fe221ad.jpg", DANGAL🇮🇳
