@@ -514,22 +514,16 @@ https://s3.itcnbd.live/server-11/stream/aHR0cHM6Ly90di5hZXRoZWxjb2RlLndvcmtlcnMu
 
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTivuW9EP-DsATfwEmFXfj0j3mpTrRRBOmTym1fn5a5_j9atG69Xstn7pE&s",Channel 16
 https://iptv.porosh.com.bd/tmp_hls/f64eac11f2cd8f0efa196f8ad173178e/index.m3u8
-#EXTINF:-1 group-title="PRO✅" tvg-logo="https://jatvbd.com/wp-content/uploads/2024/12/Jatv-Logo-new.png",Jatv
-https://dish.porosh.com.bd/hls/jtvnews.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLiv-2jBI68n9pMdTM7fgAiCo5cBzd0RtEkx2LbzDq4g&s=10",Ptv Bangla
 https://iptv.porosh.com.bd/tmp_hls/1ecfb463472ec9115b10c292ef8bc986/index.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://porosh.com.bd/upload/tv/tv_1793692485_8098.png",porbo24
 https://iptv.porosh.com.bd/tmp_hls/28f248e9279ac845995c4e9f8af35c2b/index.m3u8
-#EXTINF:-1 group-title="ORO✅" tvg-logo="https://rsmoviebanglatv.com/rs-movie-hd24-logo.png",RS Movie Bangla 
-https://rs.porosh.com.bd/tv.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://porosh.com.bd/upload/tv/tv_1777835390_6658.jpeg",GOLDEN TELEVISION
 https://dish.porosh.com.bd/hls/gtv.m3u8
-#EXTINF:-1 group-title="PRO✅" tvg-logo="https://jalshabangla.com/assets/jalsha-bangla-logo-BuWqIv4D.png",Jalsha Bangla
-https://dish.porosh.com.bd/hls/jalshabangla.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://porosh.com.bd/upload/tv/tv_1794956953_4683.png",T Bangla Tv
-https://iptv.porosh.com.bd/tmp_hls/bd4a6d0563e0604510989eb8f9ff71f5/index.m3u8
+
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://porosh.com.bd/upload/tv/tv_1795438248_8709.jpg",Dorpon TV
-https://iptv.porosh.com.bd/tmp_hls/51d1cd3a02276948f566e6ea0a7d78cb/index.m3u8
+
 
 
 
