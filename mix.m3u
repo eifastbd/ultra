@@ -965,8 +965,7 @@ https://login.bheem.tv/bpk-tv/22602/output/index.mpd
 #KODIPROP:inputstream.adaptive.license_key=747bbd76538e54aba7b84da4d5dc5aba:bd594239af2c1befc5d117cc72c83f33
 https://login.bheem.tv/bpk-tv/22603/output/index.mpd
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_608bd1c995275bd65872dae5b2be9ba0_playmist_duronto_tv_400x400.jpg" group-title="PRO✅",Duronto TV👻
-
-
+http://103.114.11.37:8081/Duronto/index.m3u8?token=sbox
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nXKXaGE0SkjvhnbFKc0dUWh1uwo.jpg" group-title="PRO✅",Motu Patlu👻
 https://183.giatvcdn.com/giatvplayout7/giatv-212241/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/Doraemon_character.png" group-title="PRO✅",Doraemon👻
@@ -1053,12 +1052,13 @@ https://bscl.iptv-stock.workers.dev/hls/sony_yay_d8vp2xm7qc1nw5z_720/index.m3u8
 #EXTVLCOPT:http-header=Origin: https://pro-torongoplus.vercel.app
 https://bscl.iptv-stock.workers.dev/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
 #EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/sony-yay-bangla.png" group-title="PRO✅",Sony Yay Bangla👻
-https://s3.itcnbd.live/server-12/stream/OTM.m3u8
+
+
 
 #EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/sonic-bangla.png" group-title="PRO✅",Sonic Bangla👻
-https://s3.itcnbd.live/server-12/stream/NDU.m3u8
+
 #EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/nick-bangla.png" group-title="PRO✅",Nick Bangla👻
-https://s3.itcnbd.live/server-12/stream/NDY.m3u8
+
 
 
 
