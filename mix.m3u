@@ -903,8 +903,39 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:9xmusic4.smil/index.m3u8
 
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:9xjalwa.smil/index.m3u8
 
+#EXTINF:-1 tvg-id="7XPunjabi.in" tvg-name="7X Punjabi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7x-punjabi.png" tvg-chno="170" channel-id="7XPunjabi.in" group-title="PRO✅",7X Punjabi🌀
+https://cdn2.in/7xPunjabihls/live.m3u8
+EXTINF:-1 tvg-id="BoogleBollywood.in@SD" tvg-name="Boogle Bollywood" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/boogle-bollywood.png" tvg-chno="179" " group-title="PRO✅",Boogle Bollywood🌀
+https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="BritAsiaTV" tvg-name="BritAsiaTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/britasiatv-5cbd2198fb7d73fce286.png" " channel-id="BritAsiaTV" group-title="PRO✅",BritAsiaTV
+https://hls.autopo.st/hls/britasiatv/index.m3u8
+#EXTINF:-1 tvg-id="ChannelY" tvg-name="Channel Y" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-y-6ae6f1983c5d70e277de.png" tvg-chno="903" channel-id="ChannelY" tvg-country="IN" tvg-language="hin" group-title="Indian Music",Channel Y
+http://cdn19.live247stream.com/channely/tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DhoolTV.in@SD" tvg-name="Dhool TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dhool-tv.png" tvg-chno="180" channel-id="DhoolTV.in@SD" tvg-country="IN" tvg-language="tam" group-title="Indian Music",Dhool TV
+https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8
+#EXTINF:-1 tvg-id="custom.ds9music" tvg-name="DS9 Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ds9-music-7a720128718520a08fe3.png" tvg-chno="905" channel-id="custom.ds9music" tvg-country="IN" tvg-language="tel" group-title="Indian Music",DS9 Music
+https://mumbai-edge.smartplaytv.in/Ds9music/index.m3u8
 
 
+#EXTINF:-1 tvg-id="Mastiii.in@SD" tvg-name="Mastiii" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mastiii.png" tvg-chno="191" channel-id="Mastiii.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Music",Mastiii
+https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
+#EXTINF:-1 tvg-id="MHOne.in@SD" tvg-name="MH One" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mh-one.png" tvg-chno="192" channel-id="MHOne.in@SD" tvg-country="IN" tvg-language="pan" group-title="Indian Music",MH One
+https://samitaorigin.tangotv.in/MHONE/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="MHOneDilSe.in@SD" tvg-name="MH One Dil Se" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mh-one-dil-se.png" tvg-chno="193" channel-id="MHOneDilSe.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Music",MH One Dil Se
+https://mumt01.tangotv.in/O5aw8Zn3MHONEDILSE/index.m3u8
+#EXTINF:-1 tvg-id="Mh1Music.in@SD" tvg-name="MH One Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mh-1-music.png" tvg-chno="194" channel-id="Mh1Music.in@SD" tvg-country="IN" tvg-language="hin" group-title="Indian Music",MH One Music
+https://livestream.jswk.online/playlisttest/live/playlist.m3u8
+#EXTINF:-1 tvg-id="MTV.in" tvg-name="MTV Local" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mtv.png" tvg-chno="907" channel-id="MTV.in" tvg-country="IN" tvg-language="hin" group-title="Indian Music",MTV Local
+https://mumbai-edge.smartplaytv.in/MTV/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="OliTV.in@SD" tvg-name="Oli TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/oli-tv.png" tvg-chno="197" channel-id="OliTV.in@SD" tvg-country="IN" tvg-language="tam" group-title="Indian Music",Oli TV
+https://live.olidigital.in/olitv/olitv/index.m3u8
+#EXTINF:-1 tvg-id="Only.Music.in" tvg-name="Only Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/only-music.png" channel-id="Only.Music.in" tvg-country="IN" tvg-language="hin" group-title="Indian Music" tvg-chno="198",Only Music
+https://livestream.unlimitedcdn.com/onlymusic/index.m3u8
+#EXTINF:-1 tvg-id="OyeMusic.in" tvg-name="Oye Music" tvg-chno="908" channel-id="OyeMusic.in" tvg-country="IN" tvg-language="hin" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/oye-music-21df8004a7fe160de75f.png" group-title="Indian Music",Oye Music
+https://desitashantv.livebox.co.in/oyemusichls/oyemusic.m3u8
 
 
 
