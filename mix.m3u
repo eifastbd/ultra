@@ -130,6 +130,7 @@ http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/739539785304281088/zMwNO936_400x400.jpg" group-title="PRO✅",Deshe Bideshe🇧🇩
 https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 #EXTINF:-1 tvg-id="019f9d1e-903a-70f7-b217-aabdbdc97163" tvg-name="Channel 52" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-26/images_9b7bab426198d5e39dea4b494cad717b_playmist_channel52.jpg" group-title="PRO✅",Channel 52🇧🇩
+#https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel25usa.stream/tracks-v1a1/mono.m3u8
 #https://tvsen6.aynaott.com/channel52/index.m3u8
 http://str24.l9574.com/503.stream/index.m3u8
 #EXTINF:-1 tvg-logo="https://fcnchbd.xyz/iptv/logo/nago.png" group-title="PRO✅",NAGORIK TV🇧🇩
@@ -1652,8 +1653,8 @@ https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5003:6784567890abcfebcd23aa27e4ac2802
 https://wbd.skandha.tv/SC_India/SC_India.isml/.mpd
-
-
+#EXTINF:-1 tvg-logo="https://tatalogo.pages.dev/113.png" group-title="PRO✅",Discovery Science
+https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://assets-prod.services.toffeelive.com/KC6x-JQBv9knK3AHqjYc/posters/55e554f1-dbbb-47bd-97fe-fca878726c4c.webp",Discovery HD
 http://main.light-ott.net/play/live.php?mac=00:1A:79:1D:12:35&stream=908684&extension=m3u8
 https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8
@@ -1866,6 +1867,8 @@ http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://i.postimg.cc/SsJHZNLp/20260811-125845.png",Quran Live🤲
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zGPh6VKY/Hridoy-TV-(3).webp" group-title="PRO✅",Madani Tv🤲
+https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 
 
 
@@ -1873,14 +1876,8 @@ https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
 
 
 
-
-
-
-
-
-
-
-
+#EXTINF:-1 tvg-id="ch_65" tvg-name="Islam Channel Bangla" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/islam-channel-bangla.webp" group-title="PRO✅",Islam Bangla🤲
+https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8
 
 
 
