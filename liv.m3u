@@ -54,7 +54,54 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
 
+- ESPN — Backup — 
+http://181.205.130.194:4000/play/a07j
+http://205.235.6.29:8000/play/a0zf/index.m3u8
+http://212.5.144.156:8080/espn/index.m3u8
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+https://s2.bufaloweb.com/bufalo4/index.m3u8
+https://s2.bufaloweb.com/bufalo5/index.m3u8
+https://s2.bufaloweb.com/bufalo6/index.m3u8
+https://s2.bufaloweb.com/bufalo7/index.m3u8
+https://s2.bufaloweb.com/bufalo8/index.m3u8
+- ESPN 2 Latin America — Sports — 
+http://181.205.130.194:4000/play/a07i
+- ESPN 2 Latin America — 
+Backup — h
+ttp://191.97.49.82:8001/play/a00m/index.m3u8
+- ESPN 2 Latin America — 
+Backup — 
+http://45.167.1.136:8000/play/a06b
 
+
+- ESPN 3 — Sports — 
+http://45.167.1.136:8000/play/a02k
+- ESPN 3 — Backup — 
+http://181.78.197.59:8000/play/a081/index.m3u8
+### custom.espn4latinamerica (2 streams)
+- ESPN 4 — Sports — 
+http://45.167.1.136:8000/play/a02l
+- ESPN 4 — Backup — 
+http://181.78.49.113:9999/play/a07e/index.m3u8
+### custom.espn5latinamerica (3 streams)
+- ESPN 5 — Sports — 
+http://45.167.1.136:8000/play/a04g
+- ESPN 5 — Backup — 
+http://181.205.130.194:4000/play/a0fs
+- ESPN 5 — Backup — 
+http://181.78.49.113:9999/play/a07f/index.m3u8
+### custom.espn6latinamerica (3 streams)
+- ESPN 6 — Sports — 
+http://45.167.1.136:8000/play/a06d
+- ESPN 6 — Backup — 
+http://181.205.130.194:4000/play/a0eh
+- ESPN 6 — Backup — 
+http://38.226.49.253:8000/play/a05p/index.m3u8
+### custom.espn7 (2 streams)
+- ESPN 7 — Sports — 
+http://205.235.6.29:8000/play/a0zv/index.m3u8
+- ESPN 7 — Backup — 
+http://38.199.5.160:8000/play/a07w/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T14Y66P2/20260710-111541.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",WILLOW CRICKET HD
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Willow1.m3u8
 
