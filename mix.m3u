@@ -32,6 +32,9 @@
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Shakil1294/pcv/main/logo/btv.png" group-title="PRO✅",BTV HD🇧🇩
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
+#https://drk6xq0vhn.gpcdn.net/hls/sangsad_tv_720/index.m3u8
+#https://drk6xq0vhn.gpcdn.net/hls/btv_world_720/index.m3u8
+#https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8
 #EXTINF:-1 tvg-id="240000" tvg-name="BTV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778082545894.png" group-title="PRO✅",BTV🇧🇩
 http://103.168.8.174:9999/stream/channelid/804677169?profile=pass
 #EXTINF:-1 tvg-logo="http://172.19.17.34:80/images/d92a7381521a7b2926fde01ecfe7fafe.png" group-title="PRO✅",BTV CHATTAGRAM🇧🇩
