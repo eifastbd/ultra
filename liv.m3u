@@ -21,6 +21,41 @@
 
 
 
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports1.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-1
+http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-2
+http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports3.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-3
+http://103.114.11.37:8081/Star-sports-3/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starselect1.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-select-1
+http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starselect2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-select-2
+http://103.114.11.37:8081/Star-select-2/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonysports2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony-sports-2
+http://103.114.11.37:8081/Sony-sports-2/index.m3u8?token=sboc
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonysports3.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony-sports-3
+http://103.114.11.37:8081/Sony-sports-3/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonyaath.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony 8
+http://103.114.11.37:8081/Sony-8/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starjalsha.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Jalsha
+http://103.114.11.37:8081/Star-Jalsha/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colorsbangla.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Colors bangla
+http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colorsbanglacinema.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Colors Bangla Cinema
+http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/jalshamovies.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Jalsha MOVIES
+http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starplus.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Plus HD
+http://103.114.11.37:8081/Star-Plus-HD/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colors-hd.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Colors HD
+http://103.114.11.37:8081/Colors-HD/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/star-gold.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Gold
+http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starmovies.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Movies HD
+http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starmoviesselect.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Movies Select
+http://103.114.11.37:8081/Star-movies-select/index.m3u8?token=sbox
+
 
 
 
@@ -159,41 +194,6 @@ http://main.light-ott.net/play/live.php?mac=00:1A:79:1D:12:35&stream=809371&exte
 
 
 
-
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports1.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-1
-http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-2
-http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports3.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-3
-http://103.114.11.37:8081/Star-sports-3/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starselect1.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-select-1
-http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starselect2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-select-2
-http://103.114.11.37:8081/Star-select-2/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonysports2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony-sports-2
-http://103.114.11.37:8081/Sony-sports-2/index.m3u8?token=sboc
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonysports3.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony-sports-3
-http://103.114.11.37:8081/Sony-sports-3/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonyaath.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony 8
-http://103.114.11.37:8081/Sony-8/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starjalsha.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Jalsha
-http://103.114.11.37:8081/Star-Jalsha/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colorsbangla.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Colors bangla
-http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colorsbanglacinema.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Colors Bangla Cinema
-http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/jalshamovies.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Jalsha MOVIES
-http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starplus.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Plus HD
-http://103.114.11.37:8081/Star-Plus-HD/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colors-hd.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Colors HD
-http://103.114.11.37:8081/Colors-HD/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/star-gold.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Gold
-http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starmovies.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Movies HD
-http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starmoviesselect.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Movies Select
-http://103.114.11.37:8081/Star-movies-select/index.m3u8?token=sbox
 
 
 #EXTINF:-1 tvg-id="5" tvg-name="STAR SPORTS 1 HD" tvg-logo="https://i.postimg.cc/hGVdbCWv/Star-Sports-1.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",STAR SPORTS 1 HD
