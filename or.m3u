@@ -8,6 +8,9 @@
 
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports1.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-1
 http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
+
+http://103.151.60.162:2122/play/bnqe/web.m3u8?device=web-bnnyy0gb&token=w.1796525592.TNhwckLeBYB6LOJEWHk1o3
+
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-2
 http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports3.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-3
