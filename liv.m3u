@@ -9,9 +9,70 @@
 
 
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/250px-T_Sports_logo.svg.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", T Sports 2
+http://103.209.196.22:84/feed1001/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/250px-T_Sports_logo.svg.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", T Sports 3
+http://103.209.196.22:84/feed1001/video.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/250px-T_Sports_logo.svg.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", T Sports 4
+http://103.209.196.22:84/feed1001/index.fmp4.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Shakil1294/pcv/main/logo/T_Sports.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T Sports HD(Orbit)
+http://172.19.17.3:8090/hls/tsportshd.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T-SPORTS
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
+#EXTINF:-1 group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://yt3.googleusercontent.com/IFgAG_o_AdtX4IauErKIzuFGCj0m4QyH81Q1Uq8H-2Si9ul3vmXkLihDUnn6-QI3xiMZech0AQ=s900-c-k-c0x00ffffff-no-rj" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Tsports
+http://103.209.196.22:84/feed1001/index.m3u8
+#EXTINF:-1 group-logo="https://media1.tenor.com/m/HJCN0mM2awAAAAAd/nagin-bangladesh-kids-nagins-dogladeshis.gif" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T-sport🔥
+http://103.16.24.4:8083/14.m3u8
+#EXTINF:-1 tvg-name="T Sports HD" tvg-logo="https://itcnbd.live/images/95357b2f224dabfec27bf87dffb952b2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T Sports HD
+https://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
+#EXTINF:-1 tvg-logo="https://fcnchbd.xyz/iptv/logo/spbts.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T SPORTS FHD
+http://cdn.fcnonline.xyz:8090/hls/tsportshd.m3u8
 
 
 
+#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/GGm9H9tLHP.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow 2
+https://tvsen3.aynaott.com/Sports1/mono.m3u8
+#EXTINF:-1 tvg-id="83" tvg-name="Willow" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
+#EXTINF:-1 tvg-id="83" tvg-name="Willow" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
+#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/GGm9H9tLHP.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow 2
+http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/23943.ts
+#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/GGm9H9tLHP.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Criccbuz
+http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/2494.ts
+#EXTINF:-1 tvg-id="83" tvg-name="Willow" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow
+https://df3xownvf1f4t.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/willow_tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/GGm9H9tLHP.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Criccbuz
+https://playztv-apps.pages.dev/willow-tv/index.m3u8
+
+#EXTINF:-1 tvg-id="Willow2.us" tvg-logo="http://vplay.site:2052/images/Ge08vpI2Z44hU23OXCO493yyXaPrPLD7oWSmThr41lgdbLDFRzeEgyrBJp-qz-ba.png" group-title="Sports", Willow 2
+http://tv.cloudcdn.me:80/live.ts?channelId=287&uid=3037&deviceMac=00:1A:79:0A:3B:2B
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+
+#EXTINF:-1 tvg-id="WillowSports.us" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/willow_sports_stacked_logo_full_white.png" group-title="Sports",Willow Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/140.0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
+
+
+#EXTINF:-1 group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://yt3.googleusercontent.com/IFgAG_o_AdtX4IauErKIzuFGCj0m4QyH81Q1Uq8H-2Si9ul3vmXkLihDUnn6-QI3xiMZech0AQ=s900-c-k-c0x00ffffff-no-rj" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Tsports     
+http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
+#EXTINF:-1 tvg-id="stablesportstv" tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/12-by-xfireflix.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",A SPORTS
+https://live.msnetworks.net/a-sports/master.m3u8
+#EXTINF:-1 group-logo="https://media1.tenor.com/m/HJCN0mM2awAAAAAd/nagin-bangladesh-kids-nagins-dogladeshis.gif" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Tnt
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent
+#EXTINF:-1 tvg-id="65" tvg-name="PTV" tvg-logo="https://i.postimg.cc/zB0GG09t/ptv-sports.png" group-title="Sports",PTV
+http://103.114.11.37:8081/PTV/index.m3u8?token=sbox
+#EXTINF:-1 tvg-id="66" tvg-name="Unite Sports 1" tvg-logo="https://i.postimg.cc/cJgxdQT1/sm-unite8-sports1.webp" group-title="Sports",Unite Sports 1
+http://103.114.11.37:8081/Unite8-sports-1/index.m3u8?token=sbox
 
 #EXTINF:-1 tvg-id="ten_cricket_hd" tvg-name="Ten Cricket HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_02acdeae59c623909174fee5049a47ae_goplay_ten_ckt_logo.png",Ten Cricket HD
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
@@ -90,27 +151,23 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oln41tn1gj/out/v1/1247ce6ac92b4ee3be02e7082954348a/cenc.mpd
 
 
-
-
-
-
-#EXTINF:-1 group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://yt3.googleusercontent.com/IFgAG_o_AdtX4IauErKIzuFGCj0m4QyH81Q1Uq8H-2Si9ul3vmXkLihDUnn6-QI3xiMZech0AQ=s900-c-k-c0x00ffffff-no-rj" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Tsports     
-http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
-#EXTINF:-1 tvg-id="stablesportstv" tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/12-by-xfireflix.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",A SPORTS
-https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1 group-logo="https://media1.tenor.com/m/HJCN0mM2awAAAAAd/nagin-bangladesh-kids-nagins-dogladeshis.gif" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Tnt
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/8kH3VHXZ/20260802-185517.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",WILLOW SPORTS HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent
-#EXTINF:-1 tvg-id="65" tvg-name="PTV" tvg-logo="https://i.postimg.cc/zB0GG09t/ptv-sports.png" group-title="Sports",PTV
-http://103.114.11.37:8081/PTV/index.m3u8?token=sbox
-#EXTINF:-1 tvg-id="66" tvg-name="Unite Sports 1" tvg-logo="https://i.postimg.cc/cJgxdQT1/sm-unite8-sports1.webp" group-title="Sports",Unite Sports 1
-http://103.114.11.37:8081/Unite8-sports-1/index.m3u8?token=sbox
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
+#http://skylikem.com/live/2VZWJC3W/B7D7XK4T/1195167.ts
 
-#EXTINF:-1 group-logo="https://media1.tenor.com/m/HJCN0mM2awAAAAAd/nagin-bangladesh-kids-nagins-dogladeshis.gif" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",freefire
-https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0479164ab1ea557842156e6858b/main.m3u8|Referer=https://iscreen.com.bd/
-#EXTINF:-1 group-logo="https://media1.tenor.com/m/HJCN0mM2awAAAAAd/nagin-bangladesh-kids-nagins-dogladeshis.gif" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",icreen
-https://r8vx3qkm2ztp7ynj6lpl.rockstreamer.com/v1/019ee554d6cc1567ee93172b12d63f/01a047abffef1ea557842156e6858c/main.m3u8|Referer=https://iscreen.com.bd/
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/8kH3VHXZ/20260802-185517.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",WILLOW SPORTS HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://live-pv-ta.amazon.fastly-edge.com/lhr-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
+
+
+
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8C2gLZX9/SS-Fancode.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Fancode 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -172,20 +229,6 @@ http://38.199.5.160:8000/play/a07w/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/8kH3VHXZ/20260802-185517.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",WILLOW SPORTS HD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
-#http://skylikem.com/live/2VZWJC3W/B7D7XK4T/1195167.ts
-
-
-
-#EXTINF:-1 tvg-id="WillowSports.us" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/willow_sports_stacked_logo_full_white.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow Sports
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://live-pv-ta.amazon.fastly-edge.com/lhr-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 http://107.167.16.138/zeezesthd/tracks-v1a1/mono.ts.m3u8?token=test
 
 https://sflex.fun/SFlex-StarShare/1856.m3u8
@@ -204,54 +247,6 @@ https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports720p.m3u8
 #EXTINF:-1 tvg-logo="https://www.nicepng.com/png/detail/32-329618_wwe-logo-png-wwe.png?utm_source=chatgpt.com" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",WWE
 https://dpv6ceilvhyrw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ufe851j0vqbg/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/250px-T_Sports_logo.svg.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", T Sports 2
-http://103.209.196.22:84/feed1001/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/250px-T_Sports_logo.svg.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", T Sports 3
-http://103.209.196.22:84/feed1001/video.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/250px-T_Sports_logo.svg.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", T Sports 4
-http://103.209.196.22:84/feed1001/index.fmp4.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Shakil1294/pcv/main/logo/T_Sports.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T Sports HD(Orbit)
-http://172.19.17.3:8090/hls/tsportshd.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T-SPORTS
-https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
-#EXTINF:-1 group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://yt3.googleusercontent.com/IFgAG_o_AdtX4IauErKIzuFGCj0m4QyH81Q1Uq8H-2Si9ul3vmXkLihDUnn6-QI3xiMZech0AQ=s900-c-k-c0x00ffffff-no-rj" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Tsports
-http://103.209.196.22:84/feed1001/index.m3u8
-#EXTINF:-1 group-logo="https://media1.tenor.com/m/HJCN0mM2awAAAAAd/nagin-bangladesh-kids-nagins-dogladeshis.gif" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T-sport🔥
-http://103.16.24.4:8083/14.m3u8
-#EXTINF:-1 tvg-name="T Sports HD" tvg-logo="https://itcnbd.live/images/95357b2f224dabfec27bf87dffb952b2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T Sports HD
-https://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
-#EXTINF:-1 tvg-logo="https://fcnchbd.xyz/iptv/logo/spbts.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T SPORTS FHD
-http://cdn.fcnonline.xyz:8090/hls/tsportshd.m3u8
-#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/GGm9H9tLHP.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow 2
-https://tvsen3.aynaott.com/Sports1/mono.m3u8
-#EXTINF:-1 tvg-id="83" tvg-name="Willow" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
-#EXTINF:-1 tvg-id="83" tvg-name="Willow" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
-#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/GGm9H9tLHP.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow 2
-http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/23943.ts
-#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/GGm9H9tLHP.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Criccbuz
-http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/2494.ts
-#EXTINF:-1 tvg-id="83" tvg-name="Willow" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow
-https://df3xownvf1f4t.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/willow_tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/GGm9H9tLHP.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Criccbuz
-https://playztv-apps.pages.dev/willow-tv/index.m3u8
-
-
-#EXTINF:-1 tvg-id="Willow2.us" tvg-logo="http://vplay.site:2052/images/Ge08vpI2Z44hU23OXCO493yyXaPrPLD7oWSmThr41lgdbLDFRzeEgyrBJp-qz-ba.png" group-title="Sports", Willow 2
-http://tv.cloudcdn.me:80/live.ts?channelId=287&uid=3037&deviceMac=00:1A:79:0A:3B:2B
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-
-#EXTINF:-1 tvg-id="WillowSports.us" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/willow_sports_stacked_logo_full_white.png" group-title="Sports",Willow Sports
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/140.0
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/YCLy5Bfd/IPTV-logo.png" tvg-id="beIN SPORTS XTRA" tvg-logo="https://i.imgur.com/f7FXJm1.png" group-title="Sports", beIN SPORTS XTRA
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
