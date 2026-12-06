@@ -1617,8 +1617,8 @@ https://login.bheem.tv/bpk-tv/22076/output/index.mpd?
 https://login.bheem.tv/bpk-tv/22094/output/index.mpd?
 
 
-
-
+#EXTINF:-1 tvg-name="Discovery Hindi" tvg-logo="https://i.ibb.co/m61hzPR/20240803-101724.png" group-title="PRO✅",Discovery বাংলা🦋
+http://filex.me:8080/live/03098001921RDB/03098001921RDB/911152.ts
 #EXTINF:-1 tvg-id="3451" group-title="PRO✅" tvg-logo="",Discovery HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5008:6784567890abcfebcd23aa27e4ac2807
@@ -1665,6 +1665,9 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 https://sony.dongobd247.workers.dev/stream.m3u8?id=1000009252|referer=https://playyonogames.in/sliv/stream.m3u8?id=1000009252
 #EXTINF:-1 tvg-id="22c31d4b-491c-4eca-ac07-e9b1f131f5fd" tvg-name="Travel XP" tvg-logo="https://s3.aynaott.com/storage/a676d2f5ddf6e5f978b3d51876dceecf" group-title="PRO✅",Travel XP🦋
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
+#EXTINF:-1 tvg-id="22c31d4b-491c-4eca-ac07-e9b1f131f5fd" tvg-name="Travel XP" tvg-logo="https://s3.aynaott.com/storage/a676d2f5ddf6e5f978b3d51876dceecf" group-title="PRO✅",Travel XP Bangla🦋
+http://filex.me:8080/live/03098001921RDB/03098001921RDB/911156.ts
+
 #EXTINF:-1 tvg-id="ae2febd5-b25c-4977-a117-fc4fadcc44f6" tvg-name="Wild TV" tvg-logo="https://s3.aynaott.com/storage/597c839e577e81813e44812cedc50892" group-title="PRO✅",Wild TV🦋
 https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 #EXTINF:-1 tvg-id="fb4c9119-ad73-4e37-8091-b26126d200b9" tvg-name="Animal Planet HD" tvg-logo="https://s3.aynaott.com/storage/18d95033c5d53fc3b159141a842fdeac" group-title="PRO✅",Animal Planet🦋
@@ -1691,12 +1694,6 @@ https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
 http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/33618.ts
 #EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2024-08/0312bb63186e1dd63c42f5bf6b7714cc.png" group-title="MOVIE 🍿",Star ACTION
 http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/31492.ts
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/qqZHpndq/20260918-143437.png" group-title="Bangladesh",Colors Bangla
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/133492.ts
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/pLmX5WGL/20260917-185112.png" group-title="Bangladesh",Sun Bangla
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/171455.ts
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/wTTBHcLS/20260917-184350.png" group-title="MOVIE 🍿",Jalsha Movies HD
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/132121.ts
 #EXTINF:-1 tvg-name="Sony PIX HD" tvg-logo="https://i.postimg.cc/Zq3bjfzc/20260917-185551.png" group-title="MOVIE 🍿",Sony PIX HD
 http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/96663.ts
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rFnwp09G/20260917-185021.png" group-title="MOVIE 🍿",Sony Max HD
@@ -1711,24 +1708,12 @@ http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/151074.ts
 http://markethelp1.com:80/live/sree1602/9196sree/230.ts
 #EXTINF:-1 tvg-name="MNX HD" tvg-logo="https://i.postimg.cc/jqhjGknR/20260917-184302.png" group-title="MOVIE 🍿",MNX HD
 http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/132017.ts
-#EXTINF:-1 tvg-name="Discovery Hindi" tvg-logo="https://i.postimg.cc/d1P1KbjW/20260917-182634.png" group-title="Discovery 🌍",Discovery বাংলা
-http://filex.me:8080/live/03098001921RDB/03098001921RDB/911152.ts
-#EXTINF:-1 tvg-name="National Geographic HD" tvg-logo="https://i.postimg.cc/jdLJvSt2/20261001-194855.png" group-title="Discovery 🌍",National Geographic HINDI
+
+#EXTINF:-1 tvg-name="National Geographic HD" tvg-logo="" group-title="PRO✅",National Geographic HINDI
 http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/33440.ts
-#EXTINF:-1 tvg-name="National Geographic HD" tvg-logo="https://i.postimg.cc/Pq8x9XYc/20260917-182420.png" group-title="Discovery 🌍",National Geographi বাংলা
+#EXTINF:-1 tvg-name="National Geographic HD" tvg-logo="" group-title="PRO✅",National Geographi বাংলা
 http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/132322.ts
-#EXTINF:-1 tvg-id="animalplanethd.in" tvg-logo="https://i.postimg.cc/rF32bSJg/Animal_Planet_.png" group-title="Discovery 🌍",ANIMAL PLANET Hindi
-http://filex.me:8080/live/03098001921RDB/03098001921RDB/246719.ts
-#EXTINF:-1 tvg-id="animalplanethd.in" tvg-logo="https://i.postimg.cc/rF32bSJg/Animal_Planet_.png" group-title="Discovery 🌍",ANIMAL PLANET Hindi (copy)
-http://filex.me:8080/live/03098001921RDB/03098001921RDB/246719.ts
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/FHNy7VBR/20260919-105419.png" group-title="Discovery 🌍",DISCOVERy Hindi
-http://filex.me:8080/live/03098001921RDB/03098001921RDB/246733.ts
-#EXTINF:-1 tvg-name="Discovery Hindi" tvg-logo="https://i.postimg.cc/d1917-634.png" group-title="Discovery 🌍",TLC HINDI
-http://filex.me:8080/live/03098001921RDB/03098001921RDB/246731.ts
-#EXTINF:-1 tvg-name="Investigation Discovery HD" tvg-logo="https://i.postimg.cc/hPfqpC9r/20260918-145142.png" group-title="Discovery 🌍",Investigation Discovery HINDI
-http://filex.me:8080/live/03098001921RDB/03098001921RDB/246737.ts
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/K8xznqFF/20260919-103738.png" group-title="Discovery 🌍",Travelxp Bangla
-http://filex.me:8080/live/03098001921RDB/03098001921RDB/911156.ts
+
 
 
 
