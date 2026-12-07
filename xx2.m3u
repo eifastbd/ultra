@@ -170,17 +170,6 @@ http://premiumtvs.space/live/YqXTywueEV/damp2purchase/319402.ts
 
 
 
-
-#EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk@Arabic" tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Kids;Religious",God Stands Kids Club TV Arabic
-https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8
-#EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk@Chinese" tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Kids;Religious",God Stands Kids Club TV Chinese
-https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8
-#EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk@English" tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Kids;Religious",God Stands Kids Club TV English
-https://online.godstands.tv:5443/WebRTCApp/streams/kidsenglish.m3u8
-#EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk@Urdu" tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="Kids;Religious",God Stands Kids Club TV Urdu
-https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8
-#EXTINF:-1, 48
-http://157.15.187.3:25092/hls/48/48.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://c91cb3f4.delivery.rocketcdn.me/wp-content/uploads/2026/08/ChatGPT-Image-Aug-1-2026-10_36_34-PM-1-200x300.png",Shemaroo Kids
 https://vodaapp2.shemaroo.com/du_kids/du_kids_1080/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://c91cb3f4.delivery.rocketcdn.me/wp-content/uploads/2023/08/ChatGPT-Image-Aug-1-2026-10_59_01-PM-1-200x300.png",Shemaroo Josh
@@ -266,12 +255,6 @@ http://live.balajibroadband.com:3500/live/1391.m3u8
 http://live.balajibroadband.com:3500/live/3385.m3u8
 
 
-
-https://nomawnoijl.gpcdn.net/akash/kidsstars/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co.com/5WSGt0Wr/CARTOON-NETWORK.png" group-title="KID'S",CARTOON NETWORK
-http://198.195.239.50:8095/CartoonNetwork/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/gjZzG3WD/Fight-Network.jpg" group-title="Kids",Discovery Kids Hindi
-http://198.195.239.50:8095/DiscoveryKids/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k6BzhoO6x2b6h6L7aw5tfSWZLwzwnlAPhhQ1hHCPEEOYA=s72-c-k-c0x00ffffff-no-rj" group-title="Kids",TV Sul de Minas
 https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="http://azrogo.com/iphone/images/fr_jpg/gulli_live.jpg",Gulli
@@ -441,12 +424,6 @@ https://cdn.streamcast.xyz/ctvusa/index.fmp4.m3u8
 https://5dd3981940faa.streamlock.net/ibtvusa/ibtvusa/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.timetvplus.com/uploads/tv_image/time-television.jpg",Time TV
 https://cdn.streamcast.xyz/timetv/index.m3u8
-#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.jagobd.com/wp-content/uploads/2025/12/images.jpeg",Star News
-https://tvboss.ziboplay.buzz/Starnewstest_transmission/index.m3u8
-#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://unmochontv.com/wp-content/uploads/2026/01/Untitled-design-3-1-e1767343870887.png",Unmochon TV
-https://jagroniakash.ncare.live/unmochontv/unmochontv.stream/playlist.m3u8
-#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://sokalnews.tv/wp-content/uploads/2025/11/SOKAL-LOGO.png",Sokal News Tv
-https://live.elinhost.com/sokal/newstv/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://news21bangla.tv/wp-content/uploads/2025/07/news21-1.png",News21
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://news.banglaone.tv/storage/logos/r2PeJQRkKVBJNHuA1uABtMFat3ZFlXm4ojTt5SWI.png",Bangla 1
@@ -783,8 +760,6 @@ https://live-islamtv-bangla.simplestreamcdn.com/out/v1/islamchannel/islamtv-bang
 https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8
 #EXTINF:-1 group-title="BANGLA" tvg-logo="https://www.bizasialive.com/wp-content/uploads/2022/09/islam-channel001.jpg",ISLAM CHANNEL BD
 https://live-islamtv-urdu.simplestreamcdn.com/out/v1/islamchannel/islamtv-urdu/hls-ts/index.m3u8
-
-
 
 
 #EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://i.imgur.com/3bug9dU.png",Iqraa TV  
