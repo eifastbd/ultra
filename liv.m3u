@@ -16,9 +16,52 @@
 
 
 
-
-
-
+k-c0x00ffffff-no-rj",Tsports
+http://103.114.11.37:8081/T-Sports-FHD/tracks-v1a1/mono.m3u8?token=scn
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://cdn.smartads.in/images/product/television/Star-Sports-1-HD.png",STAR-SPORTS-1 (Hindi)
+https://starsportshindiii.pages.dev/index.m3u8
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://cdn.smartads.in/images/product/television/Star-Sports-1-HD.png" ,STAR-SPORTS-1
+http://103.168.8.174:9999/stream/channelid/609812448?profile=pass
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://cdn.smartads.in/images/product/television/Star-Sports-1-HD.png" ,STAR-SPORTS-1+
+http://103.168.8.174:9999/stream/channelid/627976130?profile=pass
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://cdn.smartads.in/images/product/television/Star-Sports-HD2.png",Star Sports 2 HD
+http://103.168.8.174:9999/stream/channelid/612687493?profile=pass
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://cdn.smartads.in/images/product/television/Star-Sports-HD2.png",Star Sports 2 HD
+http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/75/Star_Sports_3_2018.png/revision/latest/scale-to-width-down/250?cb=20180915054739",Star Sports 3 SD
+http://103.114.11.37:8081/Star-sports-3/index.m3u8?token=sbox
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://skynet.in.net/stareegr/2019/12/Untitled-design-36.jpg",STAR-SPORTS Select-1
+http://tv.cloudcdn.me:80/live.ts?channelId=299&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://skynet.in.net/stareegr/2019/12/Untitled-design-36.jpg",STAR-SPORTS Select-1
+https://flussonic.defineatoz.com/starsportsselect1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7227/597227-h",STAR-SPORTS Select-2
+http://tv.cloudcdn.me:80/live.ts?channelId=300&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/7227/597227-h",STAR-SPORTS Select-2
+https://flussonic.defineatoz.com/starsportsselect2sw/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/28/Screenshot_2026-06-09_233511.png/revision/latest?cb=20260609181015",Unite8 sports 1
+http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/28/Screenshot_2026-06-09_233511.png/revision/latest?cb=20260609181015",Unite8 sports 1 (1)
+http://103.148.210.190:8000/play/a0zd/index.m3u8
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://objectstorage.ap-mumbai-1.oraclecloud.com/p/7Eg7LPw1gBcncVDrfwf__7yyrg13awaU6DmMk4gutavGYZgoAuAziv8e0aSEdU4G/n/bmaqqlwez184/b/GTPL_CHANNEL_LOGO/o/gtpl/UNITE8_SPORTS_2_HD.png",Unite8 sports 2
+http://tv.cloudcdn.me:80/live.ts?channelId=134125&uid=5005&deviceMac=00:1A:79:8C:0C:E9
+#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://play-lh.googleusercontent.com/9SeOWItRm9aisiTN7QJO1cSeRbpj_XJBc-_R0b7QND_r_BFop59qRw5pWxAUl3beku_PKJoO7gJO9ZYM2-FimWM=w600-h300-pc0xffffff-pd",A Sports
+https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/sony-sports-ten-1.link" group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80",Sony Sports Ten 1
+http://103.168.8.174:9999/stream/channelid/685599303?profile=pass
+#EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/sony-sports-ten-2.png" group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80",Sony Sports Ten 2
+http://103.168.8.174:9999/stream/channelid/685792788?profile=pass
+#EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/sony-sports-ten-5.png" group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80",Sony Sports Ten 3
+http://103.168.8.174:9999/stream/channelid/686864090?profile=pass
+#EXTINF:-1 group-title="Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/27adfd02-eb19-44e3-9636-34b7be048657.png",Zee Bangla
+http://103.168.8.174:9999/stream/channel/a76aa9d20f0d8f74853103d5ce49d120?profile=pass
+#EXTINF:-1 group-title="Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/27adfd02-eb19-44e3-9636-34b7be048657.png",Zee Bangla HD
+http://103.168.8.174:9999/stream/channel/1c7a4f545afdffbe157da5b082798fe1?profile=pass
+#EXTINF:-1 group-title="Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/27adfd02-eb19-44e3-9636-34b7be048657.png",Zee Bangla HD
+https://flussonic.defineatoz.com/zeebangla/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Bangla" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/hhzvbd.png",Star jalsha
+http://103.168.8.174:9999/stream/channel/4052930c9d2d1d74588304bc1fe29731?profile=pass
+#EXTINF:-1 group-title="Bangla" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/hhzvbd.png",Star jalsha HD
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 
 
 
