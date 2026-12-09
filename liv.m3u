@@ -15,11 +15,6 @@
 
 
 
-
-k-c0x00ffffff-no-rj",Tsports
-http://103.114.11.37:8081/T-Sports-FHD/tracks-v1a1/mono.m3u8?token=scn
-#EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://cdn.smartads.in/images/product/television/Star-Sports-1-HD.png",STAR-SPORTS-1 (Hindi)
-https://starsportshindiii.pages.dev/index.m3u8
 #EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://cdn.smartads.in/images/product/television/Star-Sports-1-HD.png" ,STAR-SPORTS-1
 http://103.168.8.174:9999/stream/channelid/609812448?profile=pass
 #EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://cdn.smartads.in/images/product/television/Star-Sports-1-HD.png" ,STAR-SPORTS-1+
@@ -52,16 +47,6 @@ http://103.168.8.174:9999/stream/channelid/685599303?profile=pass
 http://103.168.8.174:9999/stream/channelid/685792788?profile=pass
 #EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/sony-sports-ten-5.png" group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80",Sony Sports Ten 3
 http://103.168.8.174:9999/stream/channelid/686864090?profile=pass
-#EXTINF:-1 group-title="Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/27adfd02-eb19-44e3-9636-34b7be048657.png",Zee Bangla
-http://103.168.8.174:9999/stream/channel/a76aa9d20f0d8f74853103d5ce49d120?profile=pass
-#EXTINF:-1 group-title="Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/27adfd02-eb19-44e3-9636-34b7be048657.png",Zee Bangla HD
-http://103.168.8.174:9999/stream/channel/1c7a4f545afdffbe157da5b082798fe1?profile=pass
-#EXTINF:-1 group-title="Bangla" tvg-logo="https://assets-prod.services.toffeelive.com/kK2aX5UBrjBfS2_RBcKf/posters/27adfd02-eb19-44e3-9636-34b7be048657.png",Zee Bangla HD
-https://flussonic.defineatoz.com/zeebangla/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Bangla" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/hhzvbd.png",Star jalsha
-http://103.168.8.174:9999/stream/channel/4052930c9d2d1d74588304bc1fe29731?profile=pass
-#EXTINF:-1 group-title="Bangla" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/hhzvbd.png",Star jalsha HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 
 
 
