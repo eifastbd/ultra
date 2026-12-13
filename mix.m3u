@@ -496,6 +496,13 @@ https://dish.porosh.com.bd/hls/gtv.m3u8
 
 
 
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-id="Sun Bangla" tvg-name="Sun Bangla" group-title="PRO✅" tvg-language="Bengali" tvg-logo="https://sund-images.sunnxt.com/194388/1000x1000_SunBangla_194388_e43854b6-9f7e-48cb-9540-e2efb1379739.jpg" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",Sun Bangla
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
 #EXTHTTP:{"Origin":"https://www.sunnxt.com","Referer":"https://www.sunnxt.com/"}
@@ -507,7 +514,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ry5MbLR8/20250529-105712.png" group-title="PRO✅",Zee Bangla HD
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HLdjn6zR/20250602-220804.png" group-title="PRO✅",Colors Bangla HD
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/60.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZqgJkbLq/20250529-111438.png" group-title="PRO✅",Sony Aath
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/G3gmTZRs/20260204-142159.png" group-title="PRO✅",Jalsha Movies SD
