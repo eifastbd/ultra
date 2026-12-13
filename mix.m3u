@@ -957,6 +957,11 @@ https://tvsen6.aynaott.com/mtv/index.m3u8
 
 
 
+
+
+
+
+
 #EXTINF:-1 tvg-id="22602" tvg-logo="https://dtil.tmsimg.com/assets/s157576_ld_h15_aa.png" group-title="PRO✅",Cartoon Network👻
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9b7de008a1685b9fa1aa9e0b8d5cac0a:9ae9aef552a4182de0eb9ab2fae86a17
@@ -973,14 +978,7 @@ https://login.bheem.tv/bpk-tv/22646/output/index.mpd?
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9452bb588219504397cc7dfc407356b5:1b3fc29b2616b147ebe119f2c6f9a02a
 https://login.bheem.tv/bpk-tv/22096/output/index.mpd
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s157576_ld_h15_aa.png" group-title="PRO✅",CN👻
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9b7de008a1685b9fa1aa9e0b8d5cac0a:9ae9aef552a4182de0eb9ab2fae86a17
-https://login.bheem.tv/bpk-tv/22602/output/index.mpd
-#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143663_ld_h15_aa.png" group-title="PRO✅",Pogo👻
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=747bbd76538e54aba7b84da4d5dc5aba:bd594239af2c1befc5d117cc72c83f33
-https://login.bheem.tv/bpk-tv/22603/output/index.mpd
+
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_608bd1c995275bd65872dae5b2be9ba0_playmist_duronto_tv_400x400.jpg" group-title="PRO✅",Duronto TV👻
 http://103.114.11.37:8081/Duronto/index.m3u8?token=sbox
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nXKXaGE0SkjvhnbFKc0dUWh1uwo.jpg" group-title="PRO✅",Motu Patlu👻
@@ -991,14 +989,10 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212251/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-212276/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2YLtdalssU7ypT68jzzKyCZRfPr.jpg" group-title="PRO✅",Gopal Bhar👻
 https://183.giatvcdn.com/giatvplayout7/giatv-212178/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zzCZIvKcfPNQ4RbaMIakmC7ISKQ.jpg" group-title="PRO✅",Bantul The Great👻
-https://183.giatvcdn.com/giatvplayout7/giatv-212451/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/pApniCXhegDnhxQda7RcpG8gFP0.jpg" group-title="PRO✅",Tom & jerry👻
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPAbLkfGY3GNU6F7z4B1mzxn7Q0_b5queLQiFNmlWGhw&s=10" group-title="PRO✅",Gopal Bhar
-https://playout.vidiyo.com/api/v1/streams/c1a13d9ffbf62c613fe2e912fe97b4c36ff09aee4825964bc793902995880388/master.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNys_tABy8wFovL2yW-wsDOVthPZzwxjQDTwUmMRBzMQ&s=10" group-title="PRO✅",Bantul The Gret
-https://playout.vidiyo.com/api/v1/streams/ac8a2c0e72eadbff9acb5d1e4a730385933f748f20f83b78b541498a6407115d/master.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-212451/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSom9195XvJvT6YLxsMaGSaw0NxcmokI0wlzxO59z9V5A&s=10" group-title="PRO✅",Lullu Bhuter Goppo
 https://183.giatvcdn.com/giatvplayout7/giatv-212377/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvuEaTdLR_Y02dYs7HF0SoU6wmBELdIZ80TN-AlXKaDw&s" group-title="PRO✅",Thakumar Jhuli
