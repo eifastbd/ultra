@@ -1011,10 +1011,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212277/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-210780/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH22Fhpwg4ewA-li9quJUcbqQ-4OZ975wqNM7dnH6Tkg&s=10" group-title="PRO✅",Bas baro henry
 https://183.giatvcdn.com/giatvplayout7/giatv-212238/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw28vTWTJQ4oAQjYIUQg_938KbVxwSbL9AlIQyS2RYIQ&s" group-title="PRO✅",Ben 10 24/7 hindi
-https://playout.vidiyo.com/api/v1/streams/f99e880b7985a81935fb9819108aaead32efcef9ef18844339c06fe25131a72b/master.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRajj-SfiWO7agWhIV_LwXewa59liHo9217Ijy7WU6BRA&s=10" group-title="PRO✅",Gon the stone age boy
-https://playout.vidiyo.com/api/v1/streams/e28f71f6d63a5ba71bc6f5e4674727c6acc0bc72f6c344975d79e0f9d11833e2/master.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDcL72Ue20YBaFuwHDTp3eaPfqTxSurXn-eMbHS5Db5w&s=10" group-title="PRO✅",SCOOBY
 https://183.giatvcdn.com/giatvplayout7/giatv-212534/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://ssh101.com/img/monitvhd.jpg" group-title="PRO✅",Monitvhd
@@ -1040,8 +1036,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212020/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1794968236" group-title="PRO✅",Tom And Jerry
 https://183.giatvcdn.com/giatvplayout7/giatv-212013/playlist.m3u8
 
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7d/Pogo_2004.svg"  group-title="PRO✅",POGO
+#EXTINF:-1 tvg-logo="https://assets-prod.services.toffeelive.com/ny6W-JQBv9knK3AHujXC/posters/7e7c2afe-a663-4c09-983a-2d0fa0f1ca9a.webp" group-title="PRO✅",Pogo👻
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
 #EXTVLCOPT:http-referrer=https://pro-torongoplus.vercel.app/
 #EXTVLCOPT:http-header=Origin: https://pro-torongoplus.vercel.app
@@ -1064,9 +1059,7 @@ https://bdix.ottking.top:8082/Sony-YAY/index.m3u8?token=ottking_247_7
 https://bdix.ottking.top:8082/SONIC-BANGLA/index.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/nick-bangla.png" group-title="PRO✅",Nick Bangla👻
 https://bdix.ottking.top:8082/Nick-Bangla/index.m3u8?token=ottking_247_7
-
-
-#EXTINF:-1 tvg-id="DisneyChannel.in@HD",Disney Channel HD (1080p)
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScw9-BPoolplgP74mOFT2qy83jxK5iKQ-xr7er76yQKg&s=10" group-title="PRO✅",DISNEY
 https://bdix.ottking.top:8082/Disney-HD/index.m3u8?token=ottking_247_7
 #EXTINF:-1 group-title="Kids" tvg-logo="http://198.195.239.50/img/channels/SONY%20AATH.png",Sony Aart
 https://bdix.ottking.top:8082/SONY_AAT/index.m3u8?token=ottking_247_7
