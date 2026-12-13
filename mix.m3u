@@ -257,6 +257,10 @@ https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/tracks-v1a1/mono.ts.m3u8
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="dtv-usa" tvg-name="DTV USA" tvg-logo="https://i.postimg.cc/0jdcdt2V/In-Shot-20260809-120606005.jpg" group-title="PRO✅",DTV USA
 https://cdn.dtvusa.com/dtv/index.m3u8
+#EXTINF:-1 tvg-id="353" tvg-logo="http://103.175.242.10/assets/images/Me%20TV1731468257.png",Me TV
+http://103.175.242.10:8080/metv/index.m3u8
+#EXTINF:-1 tvg-id="299" tvg-logo="http://103.175.242.10/assets/images/Movie%20Bangla1731406643.png",Movie Bangla
+http://103.175.242.10:8080/moviebangla/index.m3u8
 #EXTINF:-1 tvg-id="community-tv" tvg-name="Community TV" tvg-logo="https://iili.io/n9dEvIV.md.jpg" group-title="PRO✅",Community TV
 https://cdn.streamcast.xyz/ctvusa/index.fmp4.m3u8
 #EXTINF:-1 group-title="PRO✅",Atv Usa
