@@ -676,7 +676,8 @@ https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 
 
 
-
+#EXTINF:-1 tvg-id="7XPunjabi.in" tvg-name="7X Punjabi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7x-punjabi.png" tvg-chno="170" channel-id="7XPunjabi.in" group-title="PRO✅",7X Punjabi🌀
+https://cdn2.in/7xPunjabihls/live.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/YRF_Music.png",YRF MUSIC🌀
 https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
 #EXTINF:-1  tvg-logo="https://i.postimg.cc/x8TbRJp2/Zoom.jpg" group-title="PRO✅",Zoom🌀
@@ -691,8 +692,6 @@ https://bdix.ottking.top:8082/gaan_bangla_tv/index.m3u8?token=ottking_247_7
 https://techtraveleat.in/stream.m3u8?id=sangeetbangla|Referer=https://techtraveleat.in/
 #EXTINF:-1 tvg-id="7X Music" tvg-name="7X Music" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcah7H-5mM2w9PtLLSOersfEjAlT0_MmGj09XgtUp7Pw&s=10" group-title="PRO✅",7X Music🌀
 https://7xshreeshyam.akamaized.net/7XPunjabi/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="7X Music" tvg-name="7X Music" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcah7H-5mM2w9PtLLSOersfEjAlT0_MmGj09XgtUp7Pw&s=10" group-title="PRO✅",7X Music🌀
-https://cdn2.in/7xPunjabihls/live.m3u8
 #EXTINF:-1 group-logo="https://livetv.ashokadigital.net/upload/logo/1789646188_Comp%201_00709.png?utm_source=chatgpt.com " group-title="PRO✅",V Music🌀
 https://allchannels.in/live/vvmusic_100/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tabbar_Hits.png?utm_source=chatgpt.com" group-title="PRO✅",Tabbar Hits🌀
@@ -874,20 +873,16 @@ https://samitaorigin.tangotv.in/PANKH/SAMITAORIGIN/tracks-v1a1/mono.m3u8
 https://str.cantechhub.com/247music/index.m3u8
 #EXTINF:-1 tvg-id="MTV.in" tvg-name="MTV Local" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mtv.png" tvg-chno="907" channel-id="MTV.in" tvg-country="IN" tvg-language="hin" group-title="PRO✅",MTV
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
-
+#EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/9xm.png" group-title="PRO✅",9XM🌀
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:9xmusic4.smil/index.m3u8
-
-
+#EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/9x-jalwa.png" group-title="PRO✅",9X Jalwa🌀
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:9xjalwa.smil/index.m3u8
 
-#EXTINF:-1 tvg-id="7XPunjabi.in" tvg-name="7X Punjabi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7x-punjabi.png" tvg-chno="170" channel-id="7XPunjabi.in" group-title="PRO✅",7X Punjabi🌀
-https://cdn2.in/7xPunjabihls/live.m3u8
+
 EXTINF:-1 tvg-id="BoogleBollywood.in@SD" tvg-name="Boogle Bollywood" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/boogle-bollywood.png" tvg-chno="179" " group-title="PRO✅",Boogle Bollywood🌀
 https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="BritAsiaTV" tvg-name="BritAsiaTV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/britasiatv-5cbd2198fb7d73fce286.png" " channel-id="BritAsiaTV" group-title="PRO✅",BritAsiaTV
 https://hls.autopo.st/hls/britasiatv/index.m3u8
-#EXTINF:-1 tvg-id="ChannelY" tvg-name="Channel Y" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/channel-y-6ae6f1983c5d70e277de.png" tvg-chno="903" channel-id="ChannelY" tvg-country="IN" tvg-language="hin" group-title="Indian Music",Channel Y
-http://cdn19.live247stream.com/channely/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DhoolTV.in@SD" tvg-name="Dhool TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/dhool-tv.png" tvg-chno="180" channel-id="DhoolTV.in@SD" tvg-country="IN" tvg-language="tam" group-title="Indian Music",Dhool TV
 https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8
 #EXTINF:-1 tvg-id="custom.ds9music" tvg-name="DS9 Music" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/ds9-music-7a720128718520a08fe3.png" tvg-chno="905" channel-id="custom.ds9music" tvg-country="IN" tvg-language="tel" group-title="Indian Music",DS9 Music
