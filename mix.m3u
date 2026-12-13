@@ -592,23 +592,8 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlis
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_maa_movies.png" group-title="PRO✅",Star Maa Movies
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
+#EXTINF:-1 tvg-id="baiy" tvg-name="Ruposhi Bangla" tvg-logo="https://bdixbd.net/logos/Ruposhi%20Bangla.png?v=1796453448520" tvg-chno="63" group-title="PRO✅",Ruposhi Bangla
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:rupashibangla.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/352/logo/240x240/mobile_logo_612341001666782969.png" group-title="PRO✅",SONY MAX
-https://techandeat.online/sliv/stream.m3u8?id=1000009249|Referer=https://techandeat.online/
-#EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/641/logo/240x240/mobile_logo_440775001666782769.png" group-title="PRO✅",SONY MAX HD
-https://techandeat.online/sliv/stream.m3u8?id=1000009247|Referer=https://techandeat.online/
-#EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/602/logo/240x240/mobile_logo_495351001666780441.png" group-title="PRO✅",SONY HD
-https://techandeat.online/sliv/stream.m3u8?id=1000009246|Referer=https://techandeat.online/
-#EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/2422/logo/240x240/mobile_logo_037670001666785867.png" group-title="PRO✅",SONY WAH
-https://techandeat.online/sliv/stream.m3u8?id=1000009253|Referer=https://techandeat.online/
-#EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/2419/logo/240x240/mobile_logo_287412001666784602.png" group-title="PRO✅",SONY PIX HD
-https://techandeat.online/sliv/stream.m3u8?id=1000009258|Referer=https://techandeat.online/
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/fyVLYPQq/IMG-1740775080919-2.png" group-title="PRO✅",SONY MAX 2
-https://techandeat.online/sliv/stream.m3u8?id=1000044878|Referer=https://techandeat.online/
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/2yCwHQHc/IMG-1740774941854-2.png" group-title="PRO✅",SONY KAL
-https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1007
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/0yhCgRWJ/IMG-1740774880412-2.png" group-title="PRO✅",SONY PAL
-https://techandeat.online/sliv/stream.m3u8?id=1000009273|Referer=https://techandeat.online/
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3NxrcY1p/Bangla-Tv.jpg" group-title="PRO✅",BANGLA TV +
 https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 
@@ -633,7 +618,20 @@ https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 
 
 
+
+
+
+
+
+
+
+
+
 ─────── Music───────────
+
+
+
+
 
 
 
