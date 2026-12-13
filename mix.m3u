@@ -1003,10 +1003,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212211/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-212346/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU9tbANI4bOZCZKWc4lrxgjC6SBKokcpZWCbPOXs56XA&s=10" group-title="PRO✅",Nonta Fonta
 https://183.giatvcdn.com/giatvplayout7/giatv-212307/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.vidiyo.com/branding/34ee5095-5b54-4162-ba17-62e9dd7820d8/logo-1793646002849.jpeg" group-title="PRO✅",I-SAT
-https://playout.vidiyo.com/api/v1/streams/da5ce2ec72bd82e2cc5962ca848ef630bf4a2e20d335ec0ecdc4e4c493efce8b/master.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqlW5qSxZUmGuvKQvpeO4U4FM-eSyv-85Aqw&s" group-title="PRO✅",Doreamon
-https://183.giatvcdn.com/giatvplayout7/giatv-212251/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVcVlXJinWQj14bb6XbtyyKDIBEgzB1HZAuAmYoYIyeA&s=10" group-title="PRO✅",Ninja Hattori
 https://183.giatvcdn.com/giatvplayout7/giatv-212254/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqpm7g-G76G3iAvtOx0y2aPrzX13TIT5K_ktfbqhVuw&s=10" group-title="PRO✅",Shiva
