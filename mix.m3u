@@ -335,8 +335,6 @@ http://103.172.152.218:8086/0.ts
 http://150.129.178.198:8086/0.ts
 #EXTINF:-1 tvg-logo="https://blacknewz.in/wp-content/uploads/2026/06/cropped-5-768x336.jpg" group-title="PRO✅", Black TV Newz Bangla
 http://202.142.126.139:8086/0.ts
-#EXTINF:-1 tvg-logo="http://admin.sunskytv.com/thumb/492.jpg" group-title="PRO✅",EKHON KOLKATA 
-http://live.dataplayer.in:8080/live/ekhonkolkata.m3u8
 #EXTINF:-1 tvg-logo="http://admin.sunskytv.com/thumb/578.png" group-title="PRO✅",AMAR BANGLA 
 http://live.dataplayer.in:8080/live/amarbangla.m3u8
 #EXTINF:-1 tvg-logo="http://admin.sunskytv.com/thumb/491.jpg" group-title="PRO✅",Positive 
