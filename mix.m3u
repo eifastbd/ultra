@@ -684,7 +684,7 @@ https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/rojatv.png?utm_source=chatgpt.com",Roja🌀
 https://stream.rojatv.cloud/rojatv/rojatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/43HjwR0L/IMG-20260420-004756.jpg" group-title="PRO✅",BENGALI BEATS🌀
-https://playout.vidiyo.com/api/v1/streams/d2bdcf50874a2edd4c78a1d0b9da43c28eabf7bac3928ea3e5eab39eb695ecb8/master.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-209587/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kO8uM2Iwy-Ydtu6i3Gsku6Q2dskadTbtOUIEZ7BvGdNWQ=s900-c-k-c0x00ffffff-no-rj" group-title="PRO✅",GAAN BANGLA
 https://bdix.ottking.top:8082/gaan_bangla_tv/index.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FRXyjKQr/Sangeet-Bangla.jpg" group-title="PRO✅",SANGEET BANGLA🌀
@@ -695,8 +695,6 @@ https://7xshreeshyam.akamaized.net/7XPunjabi/tracks-v1a1/mono.m3u8
 https://cdn2.in/7xPunjabihls/live.m3u8
 #EXTINF:-1 group-logo="https://livetv.ashokadigital.net/upload/logo/1789646188_Comp%201_00709.png?utm_source=chatgpt.com " group-title="PRO✅",V Music🌀
 https://allchannels.in/live/vvmusic_100/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-logo="" group-title="PRO✅",Prime Music🌀
-https://live.primestream.in/prime/music/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tabbar_Hits.png?utm_source=chatgpt.com" group-title="PRO✅",Tabbar Hits🌀
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/index.m3u8
 #EXTINF:-1 group-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tabbar_Hits.png?utm_source=chatgpt.com" group-title="PRO✅",Tabbar Hits🌀
