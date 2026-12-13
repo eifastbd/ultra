@@ -870,10 +870,9 @@ https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/tracks-v1a1/mono.m3u
 https://legitpro.co.in/punjabihits/punjabihits/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="" group-title="PRO✅",U24🌀
 https://samitaorigin.tangotv.in/PANKH/SAMITAORIGIN/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="MBCLoud.sa@SD" group-title="PRO✅",MBC Loud
-https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8
 #EXTINF:-1 tvg-logo="https://www.lyngsat.com/logo/tv/num/247-music-tv.png" group-title="PRO✅",247-music-tv
 https://str.cantechhub.com/247music/index.m3u8
+#EXTINF:-1 tvg-id="MTV.in" tvg-name="MTV Local" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/mtv.png" tvg-chno="907" channel-id="MTV.in" tvg-country="IN" tvg-language="hin" group-title="PRO✅",MTV
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:9xmusic4.smil/index.m3u8
