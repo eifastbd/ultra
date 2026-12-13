@@ -429,8 +429,6 @@ http://185.193.19.32:8082/baktitv/tracks-v1a1/mono.m3u8
 http://live.dataplayer.in:8080/live/grambangla.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/66HMVYwN/IMG-20260419-WA0064.jpg" group-title="PRO✅",Bhakti Sagor
 https://ranacable.duckdns.org/BhaktiSagor/tracks-v1a1/index.m3u8
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/008a17ffe63d7510373dbbf43393cbc5.png" group-title="PRO✅",ZB Bhakti
-https://server.zillarbarta.com/zbbhakti/index.m3u8
 #EXTINF:-1 tvg-logo="https://https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/9631af5e-8c48-413c-ba23-51d804274a0a.jpg" group-title="PRO✅",Neb harat 24 
 https://ott.livelegitpro.in:9899/nebharat24/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://porosh.com.bd/upload/tv/tv_1795438248_8709.jpg" group-title="PRO✅",Dorpon TV
