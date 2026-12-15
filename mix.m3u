@@ -1534,49 +1534,16 @@ https://login.bheem.tv/bpk-tv/22076/output/index.mpd?
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ea072aefcd425db8b131332605228b37:23f613713818e2974f2e6bafc10d5c3d
 https://login.bheem.tv/bpk-tv/22094/output/index.mpd?
-
-
 #EXTINF:-1 tvg-name="Discovery Hindi" tvg-logo="https://i.ibb.co/m61hzPR/20240803-101724.png" group-title="PRO✅",Discovery বাংলা🦋
 http://filex.me:8080/live/03098001921RDB/03098001921RDB/911152.ts
-#EXTINF:-1 tvg-id="3451" group-title="PRO✅" tvg-logo="",Discovery HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5008:6784567890abcfebcd23aa27e4ac2807
-#EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://wbd.skandha.tv/DSC_HD_India/DSC_HD_India.isml/.mpd
 #EXTINF:-1 tvg-id="3451" group-title="PRO✅" tvg-logo="https://tatalogo.pages.dev/130.png",Animal Planet HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5010:6784567890abcfebcd23aa27e4ac2809
-#EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://wbd.skandha.tv/APL_HD_World_India/APL_HD_World_India.isml/.mpd
-#EXTINF:-1 tvg-id="" group-title="PRO✅" tvg-logo="https://tatalogo.pages.dev/480.png",TLC HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5009:6784567890abcfebcd23aa27e4ac2808
-#EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://wbd.skandha.tv/TLC_HD_India/TLC_HD_India.isml/.mpd
-#EXTINF:-1 tvg-id="3451" group-title="PRO✅" tvg-logo="",Eurosport HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
-#EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-logo="https://tatalogo.pages.dev/113.png" group-title="PRO✅",Discovery Science
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5003:6784567890abcfebcd23aa27e4ac2802
-https://wbd.skandha.tv/SC_India/SC_India.isml/.mpd
-#EXTINF:-1 tvg-logo="https://tatalogo.pages.dev/113.png" group-title="PRO✅",Discovery Science
-https://tvsen3.aynaott.com/Zht5VqBb/index.m3u8
-#EXTINF:-1 group-title="PRO✅" tvg-logo="https://assets-prod.services.toffeelive.com/KC6x-JQBv9knK3AHqjYc/posters/55e554f1-dbbb-47bd-97fe-fca878726c4c.webp",Discovery HD
-http://main.light-ott.net/play/live.php?mac=00:1A:79:1D:12:35&stream=908684&extension=m3u8
-https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8
-#EXTINF:-1 group-title="PRO✅" tvg-logo="https://commons.wikimedia.org/wiki/File:Natgeo.png?utm_source=chatgpt.com",Nat Geo🦋
-https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
+http://27.124.71.27/Animal_Planet/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Hindi" tvg-logo="https://i.ibb.co/m61hzPR/20240803-101724.png" group-title="PRO✅",Discovery বাংলা🦋
 http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/98872.ts
 #EXTINF:-1 tvg-logo="https://www.kindpng.com/picc/m/162-1621297_logo-canal-love-nature-hd-png-download.png" group-title="PRO✅",Love Nature🦋
 http://27.124.71.27/Love_Nature/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/love-nature-4k-white-ca.png",Love Nature 4K
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4Kp2160.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/43NXkFx5/20240823_023458.png" group-title="PRO✅",Animal Planet🦋
-http://27.124.71.27/Animal_Planet/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vircloud/TVLogo/master/CGTN.png⁠" group-title="PRO✅",CGTN Docment🦋
 https://english-livebkali.cgtn.com/live/doccgtn_1.m3u8
 #EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/18097/logo/240x240/mobile_logo_297723001673195119.png" group-title="PRO✅",Discovery Pakistan🦋
