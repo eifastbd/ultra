@@ -1573,6 +1573,8 @@ https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
 http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/98872.ts
 #EXTINF:-1 tvg-logo="https://www.kindpng.com/picc/m/162-1621297_logo-canal-love-nature-hd-png-download.png" group-title="PRO✅",Love Nature🦋
 http://27.124.71.27/Love_Nature/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/love-nature-4k-white-ca.png",Love Nature 4K
+https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4Kp2160.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/43NXkFx5/20240823_023458.png" group-title="PRO✅",Animal Planet🦋
 http://27.124.71.27/Animal_Planet/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vircloud/TVLogo/master/CGTN.png⁠" group-title="PRO✅",CGTN Docment🦋
