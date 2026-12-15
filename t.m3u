@@ -16,6 +16,327 @@
 
 
 
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/t-sports-hd.png", T SPORTS HD
+http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="159" tvg-name="LIVE SPORTS" tvg-logo="https://play-lh.googleusercontent.com/6ZElRo-UD2Yxyr-U1SaIffpUrB0pDmGkU2q-Pke66CPMzr-TdV2m0qqLjPjEU9Dqwx4m_IUVrTTWdOUb7dSOKw" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",LIVE SPORTS
+http://103.102.27.173:84/tvfeed1001/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="160" tvg-name="BEIN SPORTS 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV-7LwV1rHhmIG8eIyApJJ4WhqLR_Rrg2kxr0wQGZhWQ&s=10" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",BEIN SPORTS 1
+http://103.102.27.173:84/tvfeed1003/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="161" tvg-name="BEIN SPORTS 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyA4qUrgA1n7bfQglhrvW-6wCOLNJpXhwGPz0nb4MXag&s=10" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",BEIN SPORTS 2
+http://103.102.27.173:84/tvfeed1004/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/t-sports-hd.png", T SPORTS HD 2
+http://103.102.27.173:84/tvfeed1002/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/star-sports-selected-1.png", STAR SPORTS SELECT 1
+http://103.102.27.173:84/STAR-SELECT-1-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/star-sports-selected-2.png", STAR SPORTS SELECT 2
+http://103.102.27.173:84/STAR-SELECT-2-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/star-sports-1.png", STAR SPORTS 1
+http://103.102.27.173:84/STAR-SPORTS-1-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/star-sports-2.png", STAR SPORTS 2
+http://103.102.27.173:84/STAR-SPORTS-2-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/star-sports-3-hd.png", STAR SPORTS 3 HD
+http://103.102.27.173:84/Star-Sports-3/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/sony-ten-1.png", SONY TEN 1 HD
+http://103.102.27.173:84/SONY-SPORTS-TEN-1HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/sony-ten-2.png", SONY TEN 2 HD
+http://103.102.27.173:84/SONY-SPORTS-TEN-2HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/sony-ten-3.png", SONY TEN 3 HD
+http://103.102.27.173:84/SONY-SPORTS-3/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/sony-ten-4.png", SONY TEN 4HD
+http://103.102.27.173:84/SONY-SPORTS-TEN-4HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/sony-ten-5.png", SONY TEN 5 HD
+http://103.102.27.173:84/SONY-SPORTS-TEN-5HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/a-sports.png", A SPORTS HD
+http://103.102.27.173:84/A-SPORTS-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/ptv-sports.png", PTV SPORTS HD
+http://103.102.27.173:84/PTV-SPORTS-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/eurospot-hd.png", Euro Sports HD
+http://103.102.27.173:84/Euro-Sports-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/ten-sports.png", Ten Sports
+http://103.102.27.173:84/Ten-Sports/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="177" tvg-name="Fast Sports" tvg-logo="http://103.102.27.171/app/uploads/channels/fast_sports_1789890651.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Fast Sports
+http://103.102.27.173:84/FAST-SPORTS-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/unite8-sports-1.png", Unite8 sports 1
+http://103.102.27.173:84/Unite8-sports-1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/unite8-sports-2.png", Unite8 sports 2
+http://103.102.27.173:84/Unite8-sports-2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/bein-sports-xtra.png", Bein Sports Xtra
+http://103.102.27.173:84/Bein-Sports-Xtra/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/enter-10.png", Ten Cricket
+http://103.102.27.173:84/Ten-Cricket/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="182" tvg-name="WWe" tvg-logo="http://103.102.27.171/app/uploads/channels/wwe_1789893583.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",WWe
+http://103.102.27.173:84/Willow-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="218" tvg-name="ZEE BANGLA" tvg-logo="http://103.102.27.171/app/uploads/channels/zee_bangla_1789894434.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",ZEE BANGLA
+http://103.102.27.173:84/ZEE-BANGLA-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="219" tvg-name="STAR JALSHA" tvg-logo="http://103.102.27.171/app/uploads/channels/star_jalsha_1789894281.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",STAR JALSHA
+http://103.102.27.173:84/STAR-JALSHA-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/colors-bangla-hd.png", Colors Bangla HD
+http://103.102.27.173:84/COLORS-BANGLA-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://ottking.top/cdn/image/colors%20bangla%20cinema.png", COLORS BANGLA CINEMA
+http://103.102.27.173:84/Colors-bangla-cinema/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/zee-bangla-soner.png", Zee-Bangla-Cinema
+http://103.102.27.173:84/Zee-Bangla-Cinema/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/enter-10-bangla.png", ENTERR 10
+http://103.102.27.173:84/ENTERR-10/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/sony-8.png", SONY AATH
+http://103.102.27.173:84/SONY-AATH/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/%E0%A6%9C%E0%A6%B2%E0%A6%B8-movies-hd.png", JALSHA MOVIES HD
+http://103.102.27.173:84/JALSHA-MOVIES-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/sun-%E0%A6%AC%E0%A6%B2.png", SUN BANGLA HD
+http://103.102.27.173:84/SUN-BANGLA-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="227" tvg-name="JALSHA MOVIES SD" tvg-logo="http://103.102.27.171/app/uploads/channels/jalsha_movies_sd_1789894137.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",JALSHA MOVIES SD
+http://103.102.27.173:84/tvfeed1008/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="183" tvg-name="BTV" tvg-logo="http://103.102.27.171/app/uploads/channels/btv_1789913443.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",BTV
+http://103.102.27.173:84/BTV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://portal.caretelbd.com/uploads/tv_image/sm/somoy-tv.png", SOMOY TV HD
+http://103.102.27.173:84/SOMOY-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/jamuna-tv.png", Jamuna TV
+http://103.102.27.173:84/Jamuna-TV/tracks-v1a1/mono.m3u8
+
+
+EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/ekhon-tv.png", Ekhon TV
+http://103.102.27.173:84/Ekhon-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/ekatoor-tv.png", Ekatoor TV
+http://103.102.27.173:84/Ekatoor-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/news-24.png", NEWS24 TV
+http://103.102.27.173:84/NEWS24-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/dbc-news.png", DBC NEWS
+http://103.102.27.173:84/DBC-NEWS/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/ntv.png", NTV
+http://103.102.27.173:84/NTV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/bangla-vision.png", BANGLA VISON
+http://103.102.27.173:84/Bangla-Vision/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/depto-tv.png", Deepto TV
+http://103.102.27.173:84/Deepto-TV-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/macranga-tv.png", Maasranga TV
+http://103.102.27.173:84/Massranga-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/atn-bangla.png", ATN BANGLA
+http://103.102.27.173:84/ATN-BANGLA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/rtv.png", RTV
+http://103.102.27.173:84/RTV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/nagorik-tv.png", NAGORIK TV
+http://103.102.27.173:84/NAGORIK-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/my-tv.png", My TV
+http://103.102.27.173:84/MY-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/boishaki-tv.png", Boishaki TV
+http://103.102.27.173:84/Boishaki-tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/channel-24.png", Channel 24 HD
+http://103.102.27.173:84/channel-24/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/global-tv.png", Global TV
+http://103.102.27.173:84/global-tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/nexus-tv.png", Nexus TV
+http://103.102.27.173:84/Nexus-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/channel-i.png", Channel i HD
+http://103.102.27.173:84/Channel-I-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/channel-9.png", CHANNEL 9 HD
+http://103.102.27.173:84/CHANNEL-9-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/satv.png", SATV
+http://103.102.27.173:84/SA-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/desh-tv.png", Desh TV
+http://103.102.27.173:84/Desh-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/ekushey-tv.png", Ekushey TV
+http://103.102.27.173:84/Ekushey-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/atn-news.png", ATN NEWS
+http://103.102.27.173:84/ATN-NEWS/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/ananda-tv.png", Ananda TV
+http://103.102.27.173:84/Ananda-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/asian-tv.png", Asian TV
+http://103.102.27.173:84/Asian-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/mohona-tv.png", Mohona TV
+http://103.102.27.173:84/Mohona-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="211" tvg-name="Channel S" tvg-logo="http://103.102.27.171/app/uploads/channels/channel_s_1789912626.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Channel S
+http://103.102.27.173:84/Channel-S/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="212" tvg-name="Channel 16" tvg-logo="http://103.102.27.171/app/uploads/channels/channel_16_1789912610.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Channel 16
+http://103.102.27.173:84/Channel-16/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="213" tvg-name="Independent TV" tvg-logo="http://103.102.27.171/app/uploads/channels/independent_tv_1789912594.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Independent TV
+http://103.102.27.173:84/Independent-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="214" tvg-name="Green TV" tvg-logo="http://103.102.27.171/app/uploads/channels/green_tv_1789912493.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Green TV
+http://103.102.27.173:84/Green-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="215" tvg-name="STAR NEWS" tvg-logo="http://103.102.27.171/app/uploads/channels/star_news_1789912472.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",STAR NEWS
+http://103.102.27.173:84/STAR-NEWS/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="216" tvg-name="BIJOY TV" tvg-logo="http://103.102.27.171/app/uploads/channels/bijoy_tv_1789912362.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",BIJOY TV
+http://103.102.27.173:84/BIJOY.TV.HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="217" tvg-name="Channel 1" tvg-logo="http://103.102.27.171/app/uploads/channels/channel_1_1789912336.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Channel 1
+http://103.102.27.173:84/Channel-1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="217" tvg-name="Channel 1" tvg-logo="http://103.102.27.171/app/uploads/channels/movies_24_1791292033.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",MOVIES 24
+http://103.102.27.173:84/tvfeed1005/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="217" tvg-name="Channel 1" tvg-logo="http://103.102.27.171/app/uploads/channels/gaan-bangla_1794900757.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Gaan-bangla
+http://103.102.27.173:84/Gaan-bangla/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="217" tvg-name="Channel 1" tvg-logo="http://103.102.27.171/app/uploads/channels/bangla-tv_1796560100.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Bangla-TV
+http://103.102.27.173:84/Bangla-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="217" tvg-name="Channel 1" tvg-logo="http://103.102.27.171/app/uploads/channels/movie-bangla_1796560167.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Movie-Bangla
+http://103.102.27.173:84/Movie-Bangla/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="228" tvg-name="Sony Sab" tvg-logo="http://103.102.27.171/app/uploads/channels/sony_sab_1789897049.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Sony Sab
+http://103.102.27.173:84/tvfeed1006/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/star-gold-hd.png", STAR GOLD HD
+http://103.102.27.173:84/STAR-GOLD-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/star-plus-hd.png", STAR PLUS HD
+http://103.102.27.173:84/STAR-PLUS-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/zee-cinema-hd.png", Zee Cinema HD
+http://103.102.27.173:84/ZEE-CINEMA-HD/tracks-v1a1/mono.m3u8
+
+http://103.102.27.173:84/STAR-PLUS-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/zee-cinema-hd.png", Zee Cinema HD
+http://103.102.27.173:84/ZEE-CINEMA-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/colors-tv.png", COLORS HD
+http://103.102.27.173:84/COLORS-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/sony-max-hd.png", Sony Max HD
+http://103.102.27.173:84/SONY-MAX-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/sony-hd.png", Sony Entertainmnt HD
+http://103.102.27.173:84/SONY-ENT-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/zee-tv-hd.png", ZEE TV HD
+http://103.102.27.173:84/ZEE-TV-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/sony-sab-hd.png", SONY SAB HD
+http://103.102.27.173:84/SonySab/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/colors-cineplex-hd-6fy0x1h11tu7.png", COLORS CINEPLEX HD
+http://103.102.27.173:84/COLORS-CINEPLEX-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/zee-action.png", Zee Action
+http://103.102.27.173:84/Zee-Action/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="240" tvg-name="Hum Sitarey" tvg-logo="http://103.102.27.171/app/uploads/channels/hum_sitarey_1789896822.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Hum Sitarey
+http://103.102.27.173:84/Hum-Sitarey/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="241" tvg-name="Sony Max 1" tvg-logo="http://103.102.27.171/app/uploads/channels/sony_max_1_1789896799.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Sony Max 1
+http://103.102.27.173:84/Sony-Max-1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="242" tvg-name="Goldmines Movies" tvg-logo="http://103.102.27.171/app/uploads/channels/goldmines_movies_1789896783.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Goldmines Movies
+http://103.102.27.173:84/Goldmines-Movies/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/zee-anmol.png", Zee Anmol
+http://103.102.27.173:84/Zee-Anmol/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/picturs-hd.png", PICTURS HD
+http://103.102.27.173:84/PICTURS-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/star-gold-2-hd.png", STAR GOLD 2 HD
+http://103.102.27.173:84/STAR-GOLD-2-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="246" tvg-name="MTV" tvg-logo="http://103.102.27.171/app/uploads/channels/mtv_1789896709.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",MTV
+http://103.102.27.173:84/MTV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/hum-tv.png", HUM TV
+http://103.102.27.173:84/HUM-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/zing.png", ZING
+http://103.102.27.173:84/ZING/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="280" tvg-name="Star Bharat" tvg-logo="http://103.102.27.171/app/uploads/channels/star_bharat_1789897359.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Star Bharat
+http://103.102.27.173:84/Star-Bharat/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="291" tvg-name="Zee Cafe" tvg-logo="http://103.102.27.171/app/uploads/channels/zee_cafe_1790094205.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Zee Cafe
+http://103.102.27.173:84/Zee-Cafe/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="296" tvg-name="Sony Max 2" tvg-logo="http://103.102.27.171/app/uploads/channels/sony_max_2_1790100149.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Sony Max 2
+http://103.102.27.173:84/Sony-max-2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="297" tvg-name="STAR GOLD SELECT" tvg-logo="http://103.102.27.171/app/uploads/channels/star_gold_select_1790100257.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",STAR GOLD SELECT
+http://103.102.27.173:84/STAR-GOLD-select-hd/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="298" tvg-name="And TV Hindi" tvg-logo="http://103.102.27.171/app/uploads/channels/and_tv_hindi_1790100337.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",And TV Hindi
+http://103.102.27.173:84/And-tv-hindi/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/nick-bangla.png", NICK BANGLA
+http://103.102.27.173:84/NICK-BANGLA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="258" tvg-name="SONIC BANGLA" tvg-logo="http://103.102.27.171/app/uploads/channels/sonic_bangla_1789894701.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",SONIC BANGLA
+http://103.102.27.173:84/SONIC-BANGLA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/cartoon-network.png", CARTOON NETWORK
+http://103.102.27.173:84/CARTOON-NETWORK/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/duranto-tv.png", Duronto TV
+http://103.102.27.173:84/Duronto-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/pogo-tv.png", POGO
+http://103.102.27.173:84/POGO/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="262" tvg-name="BAL BHARAT" tvg-logo="http://103.102.27.171/app/uploads/channels/bal_bharat_1789894662.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",BAL BHARAT
+http://103.102.27.173:84/BAL-BHARAT/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/disney-hd.png", Disney HD
+http://103.102.27.173:84/Disney-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/disney-jr.png", Disney JR
+http://103.102.27.173:84/Disney-JR/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/discovery-kids.png", Discovery Kids
+http://103.102.27.173:84/Discovery-Kids/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/hungama-tv.png", HUNGAMA
+http://103.102.27.173:84/HUNGAMA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="293" tvg-name="SUPER HUNGAMA" tvg-logo="http://103.102.27.171/app/uploads/channels/super_hungama_1790099908.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",SUPER HUNGAMA
+http://103.102.27.173:84/Super-hungama/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="293" tvg-name="SUPER HUNGAMA" tvg-logo="http://103.102.27.171/app/uploads/channels/disney_sd_1791272471.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Disney SD
+http://103.102.27.173:84/Disney/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="293" tvg-name="SUPER HUNGAMA" tvg-logo="http://103.102.27.171/app/uploads/channels/nick_jr_1794900567.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",NICK Jr
+http://103.102.27.173:84/NICK-jr/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="293" tvg-name="SUPER HUNGAMA" tvg-logo="http://103.102.27.171/app/uploads/channels/zb-catun_1794900799.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",ZB-catun
+http://103.102.27.173:84/ZB-catun/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="293" tvg-name="SUPER HUNGAMA" tvg-logo="http://103.102.27.171/app/uploads/channels/sony-yay_1796560265.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Sony-Yay
+http://103.102.27.173:84/Sony-Yay/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/discovery-bangla.png", DISCOVERY BANGLA
+http://103.102.27.173:84/DISCOVERY-BANGLA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/animal-planet-hd.png", ANIMAL PLANET HD
+http://103.102.27.173:84/ANIMAL-PLANET-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/sony-bbc-earth-hd.png", SONY BBC EARTH HD
+http://103.102.27.173:84/SONY-BBC-EARTH-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/history-tv-18-hd.png", History tv 18 hd
+http://103.102.27.173:84/HISTORY-TV-18-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/nat-geo-bangla.png", NATGEO BANGLA HD
+http://103.102.27.173:84/NATGEO-BANGLA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/natgeo-wild-hd.png", NATGEO WILD HD
+http://103.102.27.173:84/NATGEO-WILD-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="292" tvg-name="Investigation Discovery" tvg-logo="http://103.102.27.171/app/uploads/channels/investigation_discovery_1790094279.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Investigation Discovery
+http://103.102.27.173:84/Investigation-Discovery/index.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/cdn/image/Peace-TV.png", PEACE TV BANGLA
+http://103.102.27.173:84/PEACE-TV-BANGLA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://ottking.top/cdn/image/madani-tv.png", Madani TV
+http://103.102.27.173:84/Madani-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/makkah-tv.png", Makkah Live
+http://103.102.27.173:84/Makkah-Live/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/medina-live.png", Medina Live
+http://103.102.27.173:84/Medina-Live/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="271" tvg-name="Waz 24/7" tvg-logo="http://103.102.27.171/app/uploads/channels/waz_247_1789897699.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Waz 24/7
+http://103.102.27.173:84/Waz/247/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/iqra-bangla.png", Iqra Bangla
+http://103.102.27.173:84/Iqra-Bangla/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="294" tvg-name="Islamic tv" tvg-logo="http://103.102.27.171/app/uploads/channels/islamic_tv_1790099973.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Islamic tv
+http://103.102.27.173:84/Islamic-tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="229" tvg-name="STAR MOVIES" tvg-logo="http://103.102.27.171/app/uploads/channels/star_movies_1790322657.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",LOTUS-TV
+http://103.102.27.173:84/LOTUS-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/star-movie-selected.png", STAR MOVIES HD
+http://103.102.27.173:84/STAR-MOVIES-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/star-movies-select-hd.png", STAR MOVIES SELECT HD
+http://103.102.27.173:84/STAR-MOVIES-SELECT-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="https://ottking.top/app/uploads/tv_image/sony-pix-hd.png", SonyPix HD
+http://103.102.27.173:84/SonyPix-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/romedy-now.png", ROMEDY NOW
+http://103.102.27.173:84/ROMEDY-NOW/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/movies-now-hd.png", MOVIES NOW HD
+http://103.102.27.173:84/MOVIES-NOW-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/mnx-hd.png", MNX HD
+http://103.102.27.173:84/MNX-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="255" tvg-name="AND XPLORE" tvg-logo="http://103.102.27.171/app/uploads/channels/and_xplore_1789898092.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",AND XPLORE
+http://103.102.27.173:84/AND-XPLORE/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/axn-tv.png", AXN HD
+http://103.102.27.173:84/AXN-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png" tvg-logo="http://103.102.27.173/app/uploads/tv_image/sm/hbo.png", HBO
+http://103.102.27.173:84/HBO/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="299" tvg-name="MN PLUS" tvg-logo="http://103.102.27.171/app/uploads/channels/mn_plus_1790100418.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",MN PLUS
+http://103.102.27.173:84/Mn-plus/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="279" tvg-name="Jago News" tvg-logo="http://103.102.27.171/app/uploads/channels/jago_news_1789897400.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Jago News
+http://103.102.27.173:84/Jago-News/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="287" tvg-name="Tara Bangla" tvg-logo="http://103.102.27.171/app/uploads/channels/tara_bangla_1789893831.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Tara Bangla
+http://103.102.27.173:84/TERA-BANGLA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="288" tvg-name="Sananda TV" tvg-logo="http://103.102.27.171/app/uploads/channels/sananda_tv_1789890224.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Sananda TV
+http://103.102.27.173/web/Sananda-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="289" tvg-name="Prime TV" tvg-logo="http://103.102.27.171/app/uploads/channels/prime_tv_1789961076.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Prime TV
+http://103.102.27.173:84/Prime-TV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="295" tvg-name="Srk TV" tvg-logo="http://103.102.27.171/app/uploads/channels/srk_tv_1790100053.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Srk TV
+http://103.102.27.173:84/Srk-tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="282" tvg-name="Sangeet Bangla" tvg-logo="http://103.102.27.171/app/uploads/channels/sangeet_bangla_1789897182.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Sangeet Bangla
+http://103.102.27.173:84/Sangeet-Bangla/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="283" tvg-name="OTT-KING Music" tvg-logo="http://103.102.27.171/app/uploads/channels/ott-king_music_1789897228.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",OTT-KING Music
+http://103.102.27.173:84/OTT-KING-TV-music/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="284" tvg-name="9XM" tvg-logo="http://103.102.27.171/app/uploads/channels/9xm_1789897138.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",9XM
+http://103.102.27.173:84/9XM-MUSIC/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="285" tvg-name="9X JALWA" tvg-logo="http://103.102.27.171/app/uploads/channels/9x_jalwa_1789897941.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",9X JALWA
+http://103.102.27.173:84/9X-JALWA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="286" tvg-name="Music India" tvg-logo="http://103.102.27.171/app/uploads/channels/music_india_1789897107.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Music India
+http://103.102.27.173:84/Music-India/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="286" tvg-name="Music India" tvg-logo="http://103.102.27.171/app/uploads/channels/yrf-music_1794901105.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Yrf-Music
+http://103.102.27.173:84/yrf-Music/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="286" tvg-name="Music India" tvg-logo="http://103.102.27.171/app/uploads/channels/b4u-music_1794900946.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",B4u-Music
+http://103.102.27.173:84/B4u-Music/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="286" tvg-name="Music India" tvg-logo="http://103.102.27.171/app/uploads/channels/joomusic_1794900921.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",jooMusic
+http://103.102.27.173:84/jooMusic/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="286" tvg-name="Music India" tvg-logo="http://103.102.27.171/app/uploads/channels/dw-news-hd_1794900891.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",DW-NEWS-HD
+http://103.102.27.173:84/DW-NEWS-HD/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="286" tvg-name="Music India" tvg-logo="http://103.102.27.171/app/uploads/channels/al-jazeera_1794900858.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Al-Jazeera
+http://103.102.27.173:84/Al-Jazeera/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="286" tvg-name="Music India" tvg-logo="http://103.102.27.171/app/uploads/channels/bbc-news_1794900824.png" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",BBC-NEWS
+http://103.102.27.173:84/BBC-NEWS/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="286" tvg-name="Music India" tvg-logo="http://103.102.27.171/app/uploads/channels/geo-news_1796560308.jpg" group-title="OTT-KING" group-logo="https://ottking.top/download/logo.png",Geo-News
+http://103.102.27.173:84/Geo-News/tracks-v1a1/mono.m3u8
+
+
+
 #EXTINF:-1 tvg-id="353" tvg-logo="http://103.175.242.10/assets/images/Me%20TV1731468257.png",Me TV
 http://103.175.242.10:8080/metv/index.m3u8
 #EXTINF:-1 tvg-id="299" tvg-logo="http://103.175.242.10/assets/images/Movie%20Bangla1731406643.png",Movie Bangla
