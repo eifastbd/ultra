@@ -14,7 +14,7 @@
 
 
 #EXTINF:-1 tvg-id="67" tvg-name="T Sports HD" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-13/images_8b38d691dfaf072e6c964dea814a44ba_playmist_t_sports_hd400x400.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T Sports HD
-https://tvsen5.aynaott.com/Tndtrtnudrnur/index.m3u8
+http://103.209.196.22:84/feed1001/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/IFgAG_o_AdtX4IauErKIzuFGCj0m4QyH81Q1Uq8H-2Si9ul3vmXkLihDUnn6-QI3xiMZech0AQ=s900-c-k-c0x00ffffff-no-rj" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Tsport
 http://103.16.24.4:8083/19.m3u8
 #EXTINF:-1 group-title="Sports" group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://cdn.smartads.in/images/product/television/Star-Sports-1-HD.png" ,STAR-SPORTS-1
