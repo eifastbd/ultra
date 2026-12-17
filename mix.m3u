@@ -485,9 +485,8 @@ https://iptv.porosh.com.bd/tmp_hls/1ecfb463472ec9115b10c292ef8bc986/index.m3u8
 https://iptv.porosh.com.bd/tmp_hls/28f248e9279ac845995c4e9f8af35c2b/index.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://porosh.com.bd/upload/tv/tv_1777835390_6658.jpeg",GOLDEN TELEVISION
 https://dish.porosh.com.bd/hls/gtv.m3u8
-
-
-
+#EXTINF:-1 group-title="PRO✅" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLiv-2jBI68n9pMdTM7fgAiCo5cBzd0RtEkx2LbzDq4g&s=10",Ptv Bangla
+http://14.96.244.82:5001/live/3518.m3u8
 
 
 
