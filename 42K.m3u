@@ -173,8 +173,8 @@ http://data4.cineplexbd.net:8079/Tv%20Series/Bangla%20Tv%20Series/Bishaash%20%28
 https://pixeldrain.net/api/file/zMjkQ7pY?download
 #EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/BFM03wUQNuI/sddefault.jpg" group-title="⏰4K⏰",Dhamaal-4
 https://pixeldrain.net/api/file/6gV5bXfM?download
-
-
+#EXTINF:-1, group-title="⏰4K⏰",tvg-logo="http://cineplexbd.net/uploads/1797493914_jzPwsojjFStf5lR5Nm07w2hH56G.jpg",Doomsday
+http://vod.cineplexbd.net:8081/movies/English%20Movies/2026/Avengers%20Doomsday%20%282026%29%201080P/Avengers_%20Doomsday-1080P.mp4/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://m.media-amazon.com/images/M/MV5BYzRmNjdiOWQtODY0MC00NTE4LWE2MjEtNjVkNDJkNjYwOTI1XkEyXkFqcGc@._V1_.jpg" group-title="Avengers movies",Peddi (2026)
 https://pixeldrain.net/api/file/nEV31Fae?download
 #EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://m.media-amazon.com/images/M/MV5BNDBmY2M5ODAtOTU0Yi00MTY5LTk2MGQtZDc1Mjg4MWEzNjkzXkEyXkFqcGc@._V1_.jpg" group-title="Avengers movies",Ranabaali.2026
