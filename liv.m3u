@@ -10,6 +10,7 @@
 
 
 #EXTINF: -1 tvg-id="78" tvg-logo="https://tatalogo.pages.dev/78.png" group-title="Sports", Star Sports 1 HD
+http://103.151.60.249:8000/play/bvzp/index.m3u8?token=w.1797731389.yQXS-obkKg5q9qpxkZR-4P
 http://103.205.132.29:8081/Star-sports-1/index.m3u8?token=sbox
 #EXTINF: -1 tvg-id="235" tvg-logo="https://tatalogo.pages.dev/235.png" group-title="Sports", Star Sports 2 HD
 http://tv.cloudcdn.me:80/live.ts?channelId=298&uid=7133&deviceMac=00:1A:79:F2:0F:96
