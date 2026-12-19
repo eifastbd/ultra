@@ -15,7 +15,401 @@
 
 
 
-
+#EXTM3U
+#EXTINF:-1 tvg-id="b1lz" tvg-chno="1" tvg-logo="https://bdixbd.net/logos/Unite8%20SD1.jpg?v=1796453448635" group-title="💠WIFI 💠",Unite8 SD1
+https://bdixbd.net/play/b1lz/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b3gz" tvg-chno="2" tvg-logo="https://bdixbd.net/logos/PTV-SPORTS-HD.png?v=1796144504633" group-title="💠WIFI 💠",PTV-SPORTS-HD
+https://bdixbd.net/play/b3gz/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bw71" tvg-chno="3" tvg-logo="https://bdixbd.net/logos/Enterr10%20Bangla.png?v=1796144505588" group-title="💠WIFI 💠",Enterr10 Bangla
+https://bdixbd.net/play/bw71/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="be1s" tvg-chno="4" tvg-logo="https://bdixbd.net/logos/Bein%20Sport%202.png?v=1796453448635" group-title="💠WIFI 💠",Bein Sport 1
+https://bdixbd.net/play/be1s/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bqp1" tvg-chno="5" tvg-logo="https://bdixbd.net/logos/Bein%20Sport%202.png?v=1796453448635" group-title="💠WIFI 💠",Bein Sport 2
+https://bdixbd.net/play/bqp1/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bu0z" tvg-chno="6" tvg-logo="https://bdixbd.net/logos/Sony%20Sports%20Ten%201.png?v=1796144505608" group-title="💠WIFI 💠",Sony Sports  Ten 1
+https://bdixbd.net/play/bu0z/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="brk2" tvg-chno="7" tvg-logo="https://bdixbd.net/logos/Sony%20Sports%202.jpg?v=1796455607138" group-title="💠WIFI 💠",Sony Sports 2
+https://bdixbd.net/play/brk2/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bylj" tvg-chno="8" tvg-logo="https://bdixbd.net/logos/Al%20Jazeera.png?v=1796144505628" group-title="💠WIFI 💠",Al Jazeera
+https://bdixbd.net/play/bylj/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="by7c" tvg-chno="9" tvg-logo="https://bdixbd.net/logos/CNN.png?v=1796144505963" group-title="💠WIFI 💠",CNN
+https://bdixbd.net/play/by7c/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bg3n" tvg-chno="10" tvg-logo="https://bdixbd.net/logos/HBO%20HD.png?v=1796144506029" group-title="💠WIFI 💠",HBO HD
+https://bdixbd.net/play/bg3n/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="birj" tvg-chno="11" tvg-logo="https://bdixbd.net/logos/SRK%20TV.jpg?v=1796144506160" group-title="💠WIFI 💠",SRK TV
+https://bdixbd.net/play/birj/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b9rz" tvg-chno="12" tvg-logo="https://bdixbd.net/logos/Ten%20Cricket.png?v=1796144506173" group-title="💠WIFI 💠",Ten Cricket
+https://bdixbd.net/play/b9rz/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bkde" tvg-chno="13" tvg-logo="https://bdixbd.net/logos/WWE%2024%207.png?v=1796144506450" group-title="💠WIFI 💠",WWE 24*7
+https://bdixbd.net/play/bkde/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b2d5" tvg-chno="14" tvg-logo="https://bdixbd.net/logos/BBC%20World.png?v=1796453448635" group-title="💠WIFI 💠",BBC World
+https://bdixbd.net/play/b2d5/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bkb1" tvg-chno="15" tvg-logo="https://bdixbd.net/logos/ThePapare%201.png?v=1796144506687" group-title="💠WIFI 💠",ThePapare 1
+https://bdixbd.net/play/bkb1/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bzpm" tvg-chno="16" tvg-logo="https://bdixbd.net/logos/ThePapare%202.png?v=1796144506924" group-title="💠WIFI 💠",ThePapare 2
+https://bdixbd.net/play/bzpm/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bnf6" tvg-chno="17" tvg-logo="https://bdixbd.net/logos/Star%20Plus.png?v=1796144506946" group-title="💠WIFI 💠",Star Plus
+https://bdixbd.net/play/bnf6/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bjz2" tvg-chno="18" tvg-logo="https://bdixbd.net/logos/Bein%20Xtra.png?v=1797101622637" group-title="💠WIFI 💠",Bein Xtra
+https://bdixbd.net/play/bjz2/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="blui" tvg-chno="19" tvg-logo="https://bdixbd.net/logos/Hum%20Sitary.jpg?v=1796455181260" group-title="💠WIFI 💠",Hum Sitary
+https://bdixbd.net/play/blui/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b826" tvg-chno="20" tvg-logo="https://bdixbd.net/logos/Star%20Sports%202%20DL.jpg?v=1796455607138" group-title="💠WIFI 💠",Star Sports 2 DL
+https://bdixbd.net/play/b826/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bwah" tvg-chno="21" tvg-logo="https://bdixbd.net/logos/Star%20Jalsha.png?v=1796144507631" group-title="💠WIFI 💠",Star Jalsha
+https://bdixbd.net/play/bwah/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bxfx" tvg-chno="22" tvg-logo="https://bdixbd.net/logos/History%2018.png?v=1796144507729" group-title="💠WIFI 💠",History 18
+https://bdixbd.net/play/bxfx/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="befu" tvg-chno="23" tvg-logo="https://bdixbd.net/logos/Cartoon%20Network.png?v=1796144507796" group-title="💠WIFI 💠",Cartoon Network
+https://bdixbd.net/play/befu/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bnz9" tvg-chno="24" tvg-logo="https://bdixbd.net/logos/Zee%20Bangla%20E.png?v=1796453448635" group-title="💠WIFI 💠",Zee Bangla E
+https://bdixbd.net/play/bnz9/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bb6y" tvg-chno="25" tvg-logo="https://bdixbd.net/logos/Zee%20Cinema%20HD.png?v=1796268269317" group-title="💠WIFI 💠",Zee Cinema HD
+https://bdixbd.net/play/bb6y/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bj15" tvg-chno="26" tvg-logo="https://bdixbd.net/logos/Disney%20Jr.png?v=1796455265117" group-title="💠WIFI 💠",Disney Jr
+https://bdixbd.net/play/bj15/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bsft" tvg-chno="27" tvg-logo="https://bdixbd.net/logos/Nickelodeon.png?v=1796144509419" group-title="💠WIFI 💠",Nickelodeon
+https://bdixbd.net/play/bsft/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bzjq" tvg-chno="28" tvg-logo="https://bdixbd.net/logos/Disney%20International.png?v=1796144509708" group-title="💠WIFI 💠",Disney International
+https://bdixbd.net/play/bzjq/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bzhm" tvg-chno="29" tvg-logo="https://bdixbd.net/logos/Pogo.png?v=1796144509969" group-title="💠WIFI 💠",Pogo
+https://bdixbd.net/play/bzhm/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b2n8" tvg-chno="30" tvg-logo="https://bdixbd.net/logos/Eurosport%20HD.png?v=1796453448522" group-title="💠WIFI 💠",Eurosport
+https://bdixbd.net/play/b2n8/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bf0w" tvg-chno="31" tvg-logo="https://bdixbd.net/logos/Sun%20Bangla%20HD.png?v=1796144511040" group-title="💠WIFI 💠",Sun Bangla HD
+https://bdixbd.net/play/bf0w/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bwje" tvg-chno="32" tvg-logo="https://bdixbd.net/logos/Sony%20SAB.png?v=1796453448633" group-title="💠WIFI 💠",Sony Sab
+https://bdixbd.net/play/bwje/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bjpl" tvg-chno="33" tvg-logo="https://bdixbd.net/logos/Travelxp%20HD.png?v=1796144511301" group-title="💠WIFI 💠",Travelxp HD
+https://bdixbd.net/play/bjpl/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b444" tvg-chno="34" tvg-logo="https://bdixbd.net/logos/TEN%203.png?v=1796144511312" group-title="💠WIFI 💠",TEN 3
+https://bdixbd.net/play/b444/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b8sx" tvg-chno="35" tvg-logo="https://bdixbd.net/logos/Zee%20TV.png?v=1796144511383" group-title="💠WIFI 💠",Zee TV
+https://bdixbd.net/play/b8sx/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b1tp" tvg-chno="36" tvg-logo="https://bdixbd.net/logos/Star%20Gold%202%20HD.png?v=1796144511436" group-title="💠WIFI 💠",Star Gold 2 HD
+https://bdixbd.net/play/b1tp/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bg64" tvg-chno="37" tvg-logo="https://bdixbd.net/logos/Eurosport%20HD.png?v=1796453448522" group-title="💠WIFI 💠",Eurosport HD
+https://bdixbd.net/play/bg64/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bbt8" tvg-chno="38" tvg-logo="https://bdixbd.net/logos/SONY%20MAX%20HD%20-%20Rs%2019.00.jpg?v=1796455607138" group-title="💠WIFI 💠",SONY MAX HD - Rs 19.00
+https://bdixbd.net/play/bbt8/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b62l" tvg-chno="39" tvg-logo="https://bdixbd.net/logos/Sony%20Pix.png?v=1796457063553" group-title="💠WIFI 💠",Sony Pix
+https://bdixbd.net/play/b62l/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b7jc" tvg-chno="40" tvg-logo="https://bdixbd.net/logos/Zee%20Cinema%20HD.png?v=1796268269317" group-title="💠WIFI 💠",Zee Cinema HD
+https://bdixbd.net/play/b7jc/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bpu8" tvg-chno="41" tvg-logo="https://bdixbd.net/logos/SKYNET%20SPORTS.png?v=1796144511670" group-title="💠WIFI 💠",SKYNET SPORTS
+https://bdixbd.net/play/bpu8/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bvg4" tvg-chno="42" tvg-logo="https://bdixbd.net/logos/Star%20Sports%20Select%201%20HD.png?v=1796144511684" group-title="💠WIFI 💠",Star Sports Select 1 HD
+https://bdixbd.net/play/bvg4/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bqii" tvg-chno="43" tvg-logo="https://bdixbd.net/logos/Star%20Sports%20Select%202%20HD.png?v=1796144511736" group-title="💠WIFI 💠",Star Sports Select 2 HD
+https://bdixbd.net/play/bqii/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b0x4" tvg-chno="44" tvg-logo="https://bdixbd.net/logos/TEN%205%20HD.png?v=1796144511760" group-title="💠WIFI 💠",TEN 5 HD
+https://bdixbd.net/play/b0x4/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bqak" tvg-chno="45" tvg-logo="https://bdixbd.net/logos/STar%20Spor%203.jpg?v=1796455607138" group-title="💠WIFI 💠",STar Spor 3
+https://bdixbd.net/play/bqak/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bi0h" tvg-chno="46" tvg-logo="https://bdixbd.net/logos/sun%20tv%20tamil.jpg?v=1796453448521" group-title="💠WIFI 💠",sun tv tamil
+https://bdixbd.net/play/bi0h/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bzk2" tvg-chno="47" tvg-logo="https://bdixbd.net/logos/star%20gold%20hd.png?v=1796453448521" group-title="💠WIFI 💠",star gold hd
+https://bdixbd.net/play/bzk2/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="ba8x" tvg-chno="48" tvg-logo="https://bdixbd.net/logos/Star%20Sports%201%20Hindi%20-%20Rs%2019.00.jpg?v=1796455607138" group-title="💠WIFI 💠",Star Sports 1 Hindi - Rs 19.00
+https://bdixbd.net/play/ba8x/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="by39" tvg-chno="49" tvg-logo="https://bdixbd.net/logos/KSA%20Sport%201.jpg?v=1796453448521" group-title="💠WIFI 💠",KSA Sport 1
+https://bdixbd.net/play/by39/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bl5k" tvg-chno="50" tvg-logo="https://bdixbd.net/logos/Animal%20Planet.png?v=1796268269459" group-title="💠WIFI 💠",Animal Planet
+https://bdixbd.net/play/bl5k/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b6l2" tvg-chno="51" tvg-logo="https://bdixbd.net/logos/Discovery%20HD.png?v=1797099405523" group-title="💠WIFI 💠",Discovery HD
+https://bdixbd.net/play/b6l2/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bk2f" tvg-chno="52" tvg-logo="https://bdixbd.net/logos/star%20gold%20romance.png?v=1796453448521" group-title="💠WIFI 💠",Star Gold Romance
+https://bdixbd.net/play/bk2f/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b164" tvg-chno="53" tvg-logo="https://bdixbd.net/logos/Discovery%20Science.png?v=1796144514455" group-title="💠WIFI 💠",Discovery Science
+https://bdixbd.net/play/b164/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bd9n" tvg-chno="54" tvg-logo="https://bdixbd.net/logos/HITS%20MOVIES.png?v=1796144512156" group-title="💠WIFI 💠",HITS MOVIES
+https://bdixbd.net/play/bd9n/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b0th" tvg-chno="55" tvg-logo="https://bdixbd.net/logos/SUPER%20HIT.png?v=1796453448521" group-title="💠WIFI 💠",SUPER HIT
+https://bdixbd.net/play/b0th/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b88c" tvg-chno="56" tvg-logo="https://bdixbd.net/logos/Hits.png?v=1796144512404" group-title="💠WIFI 💠",Hits
+https://bdixbd.net/play/b88c/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bkbo" tvg-chno="57" tvg-logo="https://bdixbd.net/logos/Channel%201.png?v=1796453448521" group-title="💠WIFI 💠",Channel 1
+https://bdixbd.net/play/bkbo/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bn04" tvg-chno="58" tvg-logo="https://bdixbd.net/logos/Nat%20Geo%20Wild%20HD.png?v=1796268269536" group-title="💠WIFI 💠",Nat Geo Wild HD
+https://bdixbd.net/play/bn04/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bcio" tvg-chno="59" tvg-logo="https://bdixbd.net/logos/Nick.png?v=1796144512909" group-title="💠WIFI 💠",Nick
+https://bdixbd.net/play/bcio/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bkdd" tvg-chno="60" tvg-logo="https://bdixbd.net/logos/Sony%20SET%20HD.jpg?v=1796453448521" group-title="💠WIFI 💠",Sony SET HD
+https://bdixbd.net/play/bkdd/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="baiv" tvg-chno="61" tvg-logo="https://bdixbd.net/logos/Star%20Movies%20HD.png?v=1796453448520" group-title="💠WIFI 💠",Star Movies HD
+https://bdixbd.net/play/baiv/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bt9z" tvg-chno="62" tvg-logo="https://bdixbd.net/logos/Star%20Movies%20Select%20HD.png?v=1796453448520" group-title="💠WIFI 💠",Star Movies Select HD
+https://bdixbd.net/play/bt9z/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b7tj" tvg-chno="63" tvg-logo="https://bdixbd.net/logos/STAR%20Plus%20HD.png?v=1796144512923" group-title="💠WIFI 💠",STAR Plus HD
+https://bdixbd.net/play/b7tj/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bsc1" tvg-chno="64" tvg-logo="https://bdixbd.net/logos/bangla%20cinema.png?v=1796453448636" group-title="💠WIFI 💠",BANGLA CINEMA
+https://bdixbd.net/play/bsc1/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bnw9" tvg-chno="65" tvg-logo="https://bdixbd.net/logos/Ruposhi%20Bangla.png?v=1796453448520" group-title="💠WIFI 💠",Ruposhi Bangla
+https://bdixbd.net/play/bnw9/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b7ub" tvg-chno="66" tvg-logo="https://bdixbd.net/logos/Colors%20Bangla%20HD.png?v=1796144512937" group-title="💠WIFI 💠",Colors Bangla HD
+https://bdixbd.net/play/b7ub/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bks3" tvg-chno="67" tvg-logo="https://bdixbd.net/logos/Zee%20Bangla%20HD.png?v=1796144513194" group-title="💠WIFI 💠",Zee Bangla HD
+https://bdixbd.net/play/bks3/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b7x1" tvg-chno="68" tvg-logo="https://bdixbd.net/logos/Zee%20Bangla%20HD.png?v=1796144513194" group-title="💠WIFI 💠",Zee Bangla HD
+https://bdixbd.net/play/b7x1/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bnbe" tvg-chno="69" tvg-logo="https://bdixbd.net/logos/Jalsha%20Movies%20HD.png?v=1796144513206" group-title="💠WIFI 💠",Jalsha Movies HD
+https://bdixbd.net/play/bnbe/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bx4i" tvg-chno="70" tvg-logo="https://bdixbd.net/logos/Colors%20HD.png?v=1796454965612" group-title="💠WIFI 💠",Colors HD
+https://bdixbd.net/play/bx4i/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bhg2" tvg-chno="71" tvg-logo="https://bdixbd.net/logos/Colors%20Infinity%20HD.png?v=1796144513640" group-title="💠WIFI 💠",Colors Infinity HD
+https://bdixbd.net/play/bhg2/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b723" tvg-chno="72" tvg-logo="https://bdixbd.net/logos/Sony%20Aath.png?v=1796144513655" group-title="💠WIFI 💠",Sony Aath
+https://bdixbd.net/play/b723/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bspl" tvg-chno="73" tvg-logo="https://bdixbd.net/logos/Sonic.jpg?v=1796453448520" group-title="💠WIFI 💠",Sonic
+https://bdixbd.net/play/bspl/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="btc0" tvg-chno="74" tvg-logo="https://bdixbd.net/logos/Movies%20Now%20HD.jpg?v=1796455607136" group-title="💠WIFI 💠",Movies Now HD
+https://bdixbd.net/play/btc0/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bqqy" tvg-chno="75" tvg-logo="https://bdixbd.net/logos/Star%20Jalsha%20HD%20-%20Rs%2025.00.jpg?v=1796455024141" group-title="💠WIFI 💠",Star Jalsha HD - Rs 25.00
+https://bdixbd.net/play/bqqy/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b3wv" tvg-chno="76" tvg-logo="https://bdixbd.net/logos/Gazi%20Tv%20HD.png?v=1796365900965" group-title="💠WIFI 💠",Gazi Tv HD
+https://bdixbd.net/play/b3wv/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bk0c" tvg-chno="77" tvg-logo="https://bdixbd.net/logos/T%20Sports%20HD.png?v=1796365900582" group-title="💠WIFI 💠",T Sports HD
+https://bdixbd.net/play/bk0c/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bedi" tvg-chno="78" tvg-logo="https://bdixbd.net/logos/Star%20Bangla.png?v=1796453448635" group-title="💠WIFI 💠",Star Bangla
+https://bdixbd.net/play/bedi/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b7zx" tvg-chno="79" tvg-logo="https://bdixbd.net/logos/Nick%20Jr..png?v=1796453448520" group-title="💠WIFI 💠",Nick Jr.
+https://bdixbd.net/play/b7zx/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bvzp" tvg-chno="80" tvg-logo="https://bdixbd.net/logos/0001_TSPORTS.png?v=1797011427296" group-title="💠WIFI 💠",0001_TSPORTS
+https://bdixbd.net/play/bvzp/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b2e2" tvg-chno="81" group-title="💠WIFI 💠",NEXUS TV ENC1
+https://bdixbd.net/play/b2e2/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b0yp" tvg-chno="82" group-title="💠WIFI 💠",Channel 24HD
+https://bdixbd.net/play/b0yp/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b9d4" tvg-chno="83" tvg-logo="https://bdixbd.net/logos/EKHON%20TV.png?v=1796834318879" group-title="💠WIFI 💠",EKHON TV
+https://bdixbd.net/play/b9d4/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b853" tvg-chno="84" tvg-logo="https://bdixbd.net/logos/GLOBAL%20TV%20HD.png?v=1796834313651" group-title="💠WIFI 💠",GLOBAL TV HD
+https://bdixbd.net/play/b853/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bqoh" tvg-chno="85" tvg-logo="https://bdixbd.net/logos/STAR%20NEWS%20HD.png?v=1796834309416" group-title="💠WIFI 💠",STAR NEWS HD
+https://bdixbd.net/play/bqoh/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bj26" tvg-chno="86" group-title="💠WIFI 💠",BTV Chattagram
+https://bdixbd.net/play/bj26/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b501" tvg-chno="87" tvg-logo="https://bdixbd.net/logos/SA%20TV%20HD.png?v=1796834306656" group-title="💠WIFI 💠",SA TV HD
+https://bdixbd.net/play/b501/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bspe" tvg-chno="88" group-title="💠WIFI 💠",asiantvHD
+https://bdixbd.net/play/bspe/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="be59" tvg-chno="89" tvg-logo="https://bdixbd.net/logos/BTV%20HD.png?v=1796834300089" group-title="💠WIFI 💠",BTV HD
+https://bdixbd.net/play/be59/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bd3e" tvg-chno="90" tvg-logo="https://bdixbd.net/logos/BTV%20NEWS%20HD.jpg?v=1797011381358" group-title="💠WIFI 💠",BTV NEWS HD
+https://bdixbd.net/play/bd3e/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bo5y" tvg-chno="91" tvg-logo="https://bdixbd.net/logos/BijoyTV.png?v=1796834304553" group-title="💠WIFI 💠",BijoyTV
+https://bdixbd.net/play/bo5y/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bali" tvg-chno="92" tvg-logo="https://bdixbd.net/logos/Boishakhi%20TV.png?v=1796834302255" group-title="💠WIFI 💠",Boishakhi TV
+https://bdixbd.net/play/bali/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bbmq" tvg-chno="93" tvg-logo="https://bdixbd.net/logos/Rtv%20HD.png?v=1796834301946" group-title="💠WIFI 💠",Rtv HD
+https://bdixbd.net/play/bbmq/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="ba6g" tvg-chno="94" tvg-logo="https://bdixbd.net/logos/SANGSAD%20TV%20HD.png?v=1797011382389" group-title="💠WIFI 💠",SANGSAD TV HD
+https://bdixbd.net/play/ba6g/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="btyv" tvg-chno="95" tvg-logo="https://bdixbd.net/logos/ATN%20Bangla.png?v=1796834300494" group-title="💠WIFI 💠",ATN Bangla
+https://bdixbd.net/play/btyv/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bnoj" tvg-chno="96" tvg-logo="https://bdixbd.net/logos/BanglaTV%20HD.png?v=1796834309054" group-title="💠WIFI 💠",BanglaTV HD
+https://bdixbd.net/play/bnoj/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b3fm" tvg-chno="97" tvg-logo="https://bdixbd.net/logos/Bangla%20Vision.png?v=1796834312219" group-title="💠WIFI 💠",Bangla Vision
+https://bdixbd.net/play/b3fm/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b89v" tvg-chno="98" group-title="💠WIFI 💠",Channel I HD
+https://bdixbd.net/play/b89v/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bg5a" tvg-chno="99" tvg-logo="https://bdixbd.net/logos/Ekattor%20TV%20HD.png?v=1796834306339" group-title="💠WIFI 💠",Ekattor TV HD
+https://bdixbd.net/play/bg5a/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bzp5" tvg-chno="100" group-title="💠WIFI 💠",NTV HD EN-1
+https://bdixbd.net/play/bzp5/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bi5f" tvg-chno="101" tvg-logo="https://bdixbd.net/logos/DBC%20NEWS.png?v=1796834307135" group-title="💠WIFI 💠",DBC NEWS
+https://bdixbd.net/play/bi5f/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b3c3" tvg-chno="102" tvg-logo="https://bdixbd.net/logos/News%2024%20HD.png?v=1796834308085" group-title="💠WIFI 💠",NEWS24HD
+https://bdixbd.net/play/b3c3/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bn1j" tvg-chno="103" tvg-logo="https://bdixbd.net/logos/Desh%20TV.png?v=1796834302498" group-title="💠WIFI 💠",Desh TV
+https://bdixbd.net/play/bn1j/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bvg8" tvg-chno="104" tvg-logo="https://bdixbd.net/logos/Mohona%20TV.png?v=1796834303908" group-title="💠WIFI 💠",Mohona TV
+https://bdixbd.net/play/bvg8/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="baey" tvg-chno="105" tvg-logo="https://bdixbd.net/logos/ATN%20News.png?v=1796834303519" group-title="💠WIFI 💠",ATN News
+https://bdixbd.net/play/baey/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bgfd" tvg-chno="106" tvg-logo="https://bdixbd.net/logos/Ananda%20TV.png?v=1796834311651" group-title="💠WIFI 💠",Ananda TV
+https://bdixbd.net/play/bgfd/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b2x8" tvg-chno="107" tvg-logo="https://bdixbd.net/logos/Ekushey%20TV.png?v=1796834300751" group-title="💠WIFI 💠",Ekushey TV
+https://bdixbd.net/play/b2x8/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bnpk" tvg-chno="108" group-title="💠WIFI 💠",Jamuna Television
+https://bdixbd.net/play/bnpk/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bwkj" tvg-chno="109" tvg-logo="https://bdixbd.net/logos/MYTV%20HD.png?v=1796834302786" group-title="💠WIFI 💠",MYTV HD
+https://bdixbd.net/play/bwkj/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b6pc" tvg-chno="110" tvg-logo="https://bdixbd.net/logos/Channel%20S.png?v=1796834317880" group-title="💠WIFI 💠",Channel S
+https://bdixbd.net/play/b6pc/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bakw" tvg-chno="111" tvg-logo="https://bdixbd.net/logos/BTV%20HD.png?v=1796834300089" group-title="💠WIFI 💠",BTV HD
+https://bdixbd.net/play/bakw/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bb1n" tvg-chno="112" tvg-logo="https://bdixbd.net/logos/ATN%20Bangla.png?v=1796834300494" group-title="💠WIFI 💠",ATN Bangla
+https://bdixbd.net/play/bb1n/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bl17" tvg-chno="113" group-title="💠WIFI 💠",Channel I HD
+https://bdixbd.net/play/bl17/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bzf8" tvg-chno="114" tvg-logo="https://bdixbd.net/logos/Ekushey%20TV.png?v=1796834300751" group-title="💠WIFI 💠",Ekushey TV
+https://bdixbd.net/play/bzf8/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b4tp" tvg-chno="115" tvg-logo="https://bdixbd.net/logos/NTV.png?v=1796834300961" group-title="💠WIFI 💠",NTV
+https://bdixbd.net/play/b4tp/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="blv4" tvg-chno="116" tvg-logo="https://bdixbd.net/logos/Rtv%20HD.png?v=1796834301946" group-title="💠WIFI 💠",Rtv HD
+https://bdixbd.net/play/blv4/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b8qb" tvg-chno="117" tvg-logo="https://bdixbd.net/logos/Boishakhi%20TV.png?v=1796834302255" group-title="💠WIFI 💠",Boishakhi TV
+https://bdixbd.net/play/b8qb/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b6sk" tvg-chno="118" tvg-logo="https://bdixbd.net/logos/Desh%20TV.png?v=1796834302498" group-title="💠WIFI 💠",Desh TV
+https://bdixbd.net/play/b6sk/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bfmq" tvg-chno="119" tvg-logo="https://bdixbd.net/logos/MYTV%20HD.png?v=1796834302786" group-title="💠WIFI 💠",MYTV HD
+https://bdixbd.net/play/bfmq/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bgcd" tvg-chno="120" tvg-logo="https://bdixbd.net/logos/ATN%20News.png?v=1796834303519" group-title="💠WIFI 💠",ATN News
+https://bdixbd.net/play/bgcd/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bmpx" tvg-chno="121" tvg-logo="https://bdixbd.net/logos/Mohona%20TV.png?v=1796834303908" group-title="💠WIFI 💠",Mohona TV
+https://bdixbd.net/play/bmpx/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b77h" tvg-chno="122" tvg-logo="https://bdixbd.net/logos/BijoyTV.png?v=1796834304553" group-title="💠WIFI 💠",BijoyTV
+https://bdixbd.net/play/b77h/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bzkc" tvg-chno="123" group-title="💠WIFI 💠",ITV24
+https://bdixbd.net/play/bzkc/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bis3" tvg-chno="124" tvg-logo="https://bdixbd.net/logos/Maasranga%20TV%20HD.png?v=1796834304780" group-title="💠WIFI 💠",Maasranga TV HD
+https://bdixbd.net/play/bis3/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bt63" tvg-chno="125" group-title="💠WIFI 💠",CHANNEL NINE BD
+https://bdixbd.net/play/bt63/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bx2p" tvg-chno="126" group-title="💠WIFI 💠",Channel 24HD
+https://bdixbd.net/play/bx2p/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bbpx" tvg-chno="127" tvg-logo="https://bdixbd.net/logos/Ekattor%20TV%20HD.png?v=1796834306339" group-title="💠WIFI 💠",Ekattor TV HD
+https://bdixbd.net/play/bbpx/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b10y" tvg-chno="128" group-title="💠WIFI 💠",asiantvHD
+https://bdixbd.net/play/b10y/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bdfl" tvg-chno="129" tvg-logo="https://bdixbd.net/logos/SA%20TV%20HD.png?v=1796834306656" group-title="💠WIFI 💠",SA TV HD
+https://bdixbd.net/play/bdfl/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b4q3" tvg-chno="130" tvg-logo="https://bdixbd.net/logos/Gaan%20Bangla%20HD.png?v=1796834306845" group-title="💠WIFI 💠",Gaan Bangla HD
+https://bdixbd.net/play/b4q3/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="ba48" tvg-chno="131" group-title="💠WIFI 💠",Jamuna Television
+https://bdixbd.net/play/ba48/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="br3a" tvg-chno="132" tvg-logo="https://bdixbd.net/logos/DBC%20NEWS.png?v=1796834307135" group-title="💠WIFI 💠",DBC NEWS
+https://bdixbd.net/play/br3a/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bsrb" tvg-chno="133" tvg-logo="https://bdixbd.net/logos/News%2024%20HD.png?v=1796834308085" group-title="💠WIFI 💠",News 24 HD
+https://bdixbd.net/play/bsrb/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bxl0" tvg-chno="134" tvg-logo="https://bdixbd.net/logos/BanglaTV%20HD.png?v=1796834309054" group-title="💠WIFI 💠",BanglaTV HD
+https://bdixbd.net/play/bxl0/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b3p9" tvg-chno="135" tvg-logo="https://bdixbd.net/logos/STAR%20NEWS%20HD.png?v=1796834309416" group-title="💠WIFI 💠",STAR NEWS HD
+https://bdixbd.net/play/b3p9/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="biym" tvg-chno="136" group-title="💠WIFI 💠",UDP 229.2.1.32:3000
+https://bdixbd.net/play/biym/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b380" tvg-chno="137" tvg-logo="https://bdixbd.net/logos/Ananda%20TV.png?v=1796834311651" group-title="💠WIFI 💠",Ananda TV
+https://bdixbd.net/play/b380/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b59h" tvg-chno="138" tvg-logo="https://bdixbd.net/logos/Bangla%20Vision.png?v=1796834312219" group-title="💠WIFI 💠",Bangla Vision
+https://bdixbd.net/play/b59h/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b8dc" tvg-chno="139" group-title="💠WIFI 💠",UDP 229.2.1.37:3000
+https://bdixbd.net/play/b8dc/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bvwc" tvg-chno="140" tvg-logo="https://bdixbd.net/logos/GLOBAL%20TV%20HD.png?v=1796834313651" group-title="💠WIFI 💠",GLOBAL TV HD
+https://bdixbd.net/play/bvwc/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bxn6" tvg-chno="141" tvg-logo="https://bdixbd.net/logos/NEXUS%20TV.png?v=1796834313914" group-title="💠WIFI 💠",NEXUS TV
+https://bdixbd.net/play/bxn6/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bnmi" tvg-chno="142" tvg-logo="https://bdixbd.net/logos/Channel%20S.png?v=1796834317880" group-title="💠WIFI 💠",Channel S
+https://bdixbd.net/play/bnmi/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bq48" tvg-chno="143" tvg-logo="https://bdixbd.net/logos/EKHON%20TV.png?v=1796834318879" group-title="💠WIFI 💠",EKHON TV
+https://bdixbd.net/play/bq48/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b8x0" tvg-chno="144" tvg-logo="https://bdixbd.net/logos/Live.png?v=1796834319459" group-title="💠WIFI 💠",Live
+https://bdixbd.net/play/b8x0/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="biq2" tvg-chno="145" group-title="💠WIFI 💠",Live2
+https://bdixbd.net/play/biq2/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bg69" tvg-chno="146" group-title="💠WIFI 💠",Live4
+https://bdixbd.net/play/bg69/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bc8t" tvg-chno="147" group-title="💠WIFI 💠",Live6
+https://bdixbd.net/play/bc8t/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b2bv" tvg-chno="148" group-title="💠WIFI 💠",Live8
+https://bdixbd.net/play/b2bv/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b1ap" tvg-chno="149" group-title="💠WIFI 💠",Live10
+https://bdixbd.net/play/b1ap/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b5vm" tvg-chno="150" group-title="💠WIFI 💠",Live12
+https://bdixbd.net/play/b5vm/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bgvl" tvg-chno="151" group-title="💠WIFI 💠",Live14
+https://bdixbd.net/play/bgvl/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="baq5" tvg-chno="152" tvg-logo="https://bdixbd.net/logos/ZEE%20ANMOL%20CINEMA.png?v=1796834319889" group-title="💠WIFI 💠",ZEE ANMOL CINEMA
+https://bdixbd.net/play/baq5/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="byod" tvg-chno="153" tvg-logo="https://bdixbd.net/logos/COLORS%20CINEPLEX%20SUPERHITS.png?v=1796834320741" group-title="💠WIFI 💠",COLORS CINEPLEX SUPERHITS
+https://bdixbd.net/play/byod/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b68e" tvg-chno="154" tvg-logo="https://bdixbd.net/logos/Movie%20Plus.png?v=1796834321678" group-title="💠WIFI 💠",Movie Plus
+https://bdixbd.net/play/b68e/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bhlc" tvg-chno="155" tvg-logo="https://bdixbd.net/logos/Manoranjan%20Movies.png?v=1796834321695" group-title="💠WIFI 💠",Manoranjan Movies
+https://bdixbd.net/play/bhlc/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bt4r" tvg-chno="156" tvg-logo="https://bdixbd.net/logos/GOLDMINES%20MOVIES.png?v=1796834322031" group-title="💠WIFI 💠",GOLDMINES MOVIES
+https://bdixbd.net/play/bt4r/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bgh6" tvg-chno="157" tvg-logo="https://bdixbd.net/logos/STAR%20GOLD%20THRILLS.png?v=1796834322291" group-title="💠WIFI 💠",STAR GOLD THRILLS
+https://bdixbd.net/play/bgh6/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="blvx" tvg-chno="158" tvg-logo="https://bdixbd.net/logos/Manoranjan%20TV.png?v=1796834322339" group-title="💠WIFI 💠",Manoranjan TV
+https://bdixbd.net/play/blvx/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="ber9" tvg-chno="159" tvg-logo="https://bdixbd.net/logos/Big%20Magic.png?v=1796834322349" group-title="💠WIFI 💠",Big Magic
+https://bdixbd.net/play/ber9/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b7ao" tvg-chno="160" group-title="💠WIFI 💠",Kidzone Pakistan
+https://bdixbd.net/play/b7ao/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bb8n" tvg-chno="161" tvg-logo="https://bdixbd.net/logos/LotusTV.png?v=1796834323221" group-title="💠WIFI 💠",LotusTV
+https://bdixbd.net/play/bb8n/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bk5g" tvg-chno="162" tvg-logo="https://bdixbd.net/logos/9X%20JHAKAAS.png?v=1796834323232" group-title="💠WIFI 💠",9X JHAKAAS
+https://bdixbd.net/play/bk5g/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bbe4" tvg-chno="163" tvg-logo="https://bdixbd.net/logos/Sangeet%20Bangla.png?v=1796834323245" group-title="💠WIFI 💠",Sangeet Bangla
+https://bdixbd.net/play/bbe4/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b0z3" tvg-chno="164" tvg-logo="https://bdixbd.net/logos/9XM.png?v=1796834323297" group-title="💠WIFI 💠",9XM
+https://bdixbd.net/play/b0z3/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b4yc" tvg-chno="165" tvg-logo="https://bdixbd.net/logos/ALL%20TIME%20MOVIES.jpg?v=1796834323669" group-title="💠WIFI 💠",ALL TIME MOVIES
+https://bdixbd.net/play/b4yc/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b7pa" tvg-chno="166" tvg-logo="https://bdixbd.net/logos/Goldmines%202.png?v=1796834352616" group-title="💠WIFI 💠",Goldmines 2
+https://bdixbd.net/play/b7pa/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bou9" tvg-chno="167" group-title="💠WIFI 💠",Goldmines Bollywood
+https://bdixbd.net/play/bou9/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bbzu" tvg-chno="168" tvg-logo="https://bdixbd.net/logos/Dangal%202.png?v=1796834378435" group-title="💠WIFI 💠",Dangal 2
+https://bdixbd.net/play/bbzu/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bbyk" tvg-chno="169" tvg-logo="https://bdixbd.net/logos/B4U%20KADAK.png?v=1796834380693" group-title="💠WIFI 💠",B4U KADAK
+https://bdixbd.net/play/bbyk/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b04c" tvg-chno="170" tvg-logo="https://bdixbd.net/logos/Planet%20Fun.png?v=1796834384013" group-title="💠WIFI 💠",Planet Fun
+https://bdixbd.net/play/b04c/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bd18" tvg-chno="171" tvg-logo="https://bdixbd.net/logos/POP%20TV.png?v=1796834384477" group-title="💠WIFI 💠",POP TV
+https://bdixbd.net/play/bd18/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="beu2" tvg-chno="172" tvg-logo="https://bdixbd.net/logos/INPLUS%20Pakistan.png?v=1796834384895" group-title="💠WIFI 💠",INPLUS Pakistan
+https://bdixbd.net/play/beu2/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bqoc" tvg-chno="173" tvg-logo="https://bdixbd.net/logos/Capital%20TV.png?v=1796834388526" group-title="💠WIFI 💠",Capital TV
+https://bdixbd.net/play/bqoc/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="boxr" tvg-chno="174" group-title="💠WIFI 💠",HKS-HD
+https://bdixbd.net/play/boxr/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="blgm" tvg-chno="175" group-title="💠WIFI 💠",HKSTV Travel channel
+https://bdixbd.net/play/blgm/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bwcz" tvg-chno="176" group-title="💠WIFI 💠",HKS  Style
+https://bdixbd.net/play/bwcz/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bcak" tvg-chno="177" group-title="💠WIFI 💠",UDP 229.2.1.150:3000
+https://bdixbd.net/play/bcak/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bre8" tvg-chno="178" group-title="💠WIFI 💠",FASHIONTV HD B/FTV.COM
+https://bdixbd.net/play/bre8/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b1hj" tvg-chno="179" group-title="💠WIFI 💠",FASHIONTV India
+https://bdixbd.net/play/b1hj/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bfa2" tvg-chno="180" group-title="💠WIFI 💠",UDP 229.2.1.153:3000
+https://bdixbd.net/play/bfa2/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b6yz" tvg-chno="181" tvg-logo="https://bdixbd.net/logos/MAIBOLI.png?v=1796834389188" group-title="💠WIFI 💠",MAIBOLI
+https://bdixbd.net/play/b6yz/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b3mt" tvg-chno="182" tvg-logo="https://bdixbd.net/logos/DHAMAAL.png?v=1796834391363" group-title="💠WIFI 💠",DHAMAAL
+https://bdixbd.net/play/b3mt/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bza0" tvg-chno="183" tvg-logo="https://bdixbd.net/logos/SHEMAROO%20TV.png?v=1796834391775" group-title="💠WIFI 💠",SHEMAROO TV
+https://bdixbd.net/play/bza0/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b4xy" tvg-chno="184" tvg-logo="https://bdixbd.net/logos/Music%20India.png?v=1796834391789" group-title="💠WIFI 💠",Music India
+https://bdixbd.net/play/b4xy/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bsmp" tvg-chno="185" tvg-logo="https://bdixbd.net/logos/MASTIII.png?v=1796834393701" group-title="💠WIFI 💠",MASTIII
+https://bdixbd.net/play/bsmp/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b57l" tvg-chno="186" tvg-logo="https://bdixbd.net/logos/9X%20JALWA.png?v=1796834394339" group-title="💠WIFI 💠",9X JALWA
+https://bdixbd.net/play/b57l/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b7xx" tvg-chno="187" group-title="💠WIFI 💠",UDP 229.2.1.162:3000
+https://bdixbd.net/play/b7xx/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="baa2" tvg-chno="188" tvg-logo="https://bdixbd.net/logos/TV9%20Bangla.png?v=1796834395287" group-title="💠WIFI 💠",TV9 Bangla
+https://bdixbd.net/play/baa2/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bl0q" tvg-chno="189" group-title="💠WIFI 💠",UDP 229.2.1.164:3000
+https://bdixbd.net/play/bl0q/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b6wm" tvg-chno="190" tvg-logo="https://bdixbd.net/logos/Goldmines%20Action.jpg?v=1796834395785" group-title="💠WIFI 💠",Goldmines Action
+https://bdixbd.net/play/b6wm/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bno1" tvg-chno="191" tvg-logo="https://bdixbd.net/logos/Goldmines.png?v=1796834399926" group-title="💠WIFI 💠",Goldmines
+https://bdixbd.net/play/bno1/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b26p" tvg-chno="192" tvg-logo="https://bdixbd.net/logos/Kerala%20Vision.png?v=1796834401178" group-title="💠WIFI 💠",Kerala Vision
+https://bdixbd.net/play/b26p/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bdkp" tvg-chno="193" tvg-logo="https://bdixbd.net/logos/Shemaroo%20Bollywood.png?v=1796834401662" group-title="💠WIFI 💠",Shemaroo Bollywood
+https://bdixbd.net/play/bdkp/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="busn" tvg-chno="194" tvg-logo="https://bdixbd.net/logos/Shemaroo%20Comedy.jpg?v=1796834402055" group-title="💠WIFI 💠",Shemaroo Comedy
+https://bdixbd.net/play/busn/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bot3" tvg-chno="195" group-title="💠WIFI 💠",UDP 229.2.1.170:3000
+https://bdixbd.net/play/bot3/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bfll" tvg-chno="196" tvg-logo="https://bdixbd.net/logos/9X%20TASHAN.png?v=1796834402462" group-title="💠WIFI 💠",9X TASHAN
+https://bdixbd.net/play/bfll/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b8nd" tvg-chno="197" tvg-logo="https://bdixbd.net/logos/MKN%20News.png?v=1796834402620" group-title="💠WIFI 💠",MKN News
+https://bdixbd.net/play/b8nd/index.m3u8?token=GBRw8054UZCGuq3x
 
 #EXTINF:-1 group-title="BD BANGLA" tvg-logo="https://fcnchbd.xyz/iptv/logo/peacetv.png",PEACE TV BANGLA
 http://172.19.17.34:80/live/1234/1234/124.m3u8
