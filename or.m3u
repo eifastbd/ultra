@@ -9,8 +9,8 @@
 
 
 
-
-
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/IFgAG_o_AdtX4IauErKIzuFGCj0m4QyH81Q1Uq8H-2Si9ul3vmXkLihDUnn6-QI3xiMZech0AQ=s900-c-k-c0x00ffffff-no-rj" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Tsports     
+http://103.205.132.29:8081/T-Sports-FHD/index.m3u8?token=scn
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports1.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-1
 #http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
 http://103.205.132.29:8081/Star-sports-1/index.m3u8?token=scn
@@ -26,27 +26,19 @@ http://103.205.132.29:8081/Star-select-2/index.m3u8?token=scn
 http://103.205.132.29:8081/Sony-sports-2/index.m3u8?token=scn
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonysports3.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony-sports-3
 http://103.205.132.29:8081/Sony-sports-3/index.m3u8?token=scn
-
 http://103.205.132.29:8081/TEN-SPORTS/index.m3u8?token=scn
-
-
-http://103.205.132.29:8081/T-Sports-FHD/index.m3u8?token=scn
-
-http://103.205.132.29:8081/Eurosport-HD/index.m3u8?token=scn
-
-http://103.205.132.29:8081/Willow-TV/index.m3u8?token=scn
-
-
+#EXTINF:-1 tvg-id="65" tvg-name="PTV" tvg-logo="https://i.postimg.cc/zB0GG09t/ptv-sports.png" group-title="Sports",PTV
 http://103.205.132.29:8081/PTV/index.m3u8?token=scn
-
+#EXTINF:-1 tvg-id="66" tvg-name="Unite Sports 1" tvg-logo="https://i.postimg.cc/cJgxdQT1/sm-unite8-sports1.webp" group-title="Sports",Unite Sports 1
+http://103.205.132.29:8081/United-sports-1/index.m3u8?token=scn
+#EXTINF:-1 tvg-id="502" group-title="Sports" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/Unite8Sports1HD_Thumbnail_01551a7d-fa59-451c-aba5-9fbc451cf299.png",Unite8 Sports 1 HD
+http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
+http://103.205.132.29:8081/Eurosport-HD/index.m3u8?token=scn
+http://103.205.132.29:8081/Willow-TV/index.m3u8?token=scn
 http://103.205.132.29:8081/Sony-sports-4/index.m3u8?token=scn
-
-
 http://103.205.132.29:8081/United-sports-1/index.m3u8?token=scn
-
-http://103.205.132.29:8081/United-sports-1/index.m3u8?token=scn
-
 http://103.205.132.29:8081/WWE-24/7/index.m3u8?token=scn
+
 
 
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonyaath.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony 8
