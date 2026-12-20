@@ -75,10 +75,6 @@ http://maxotts.maxdigitaltv.com/x-media/C240/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C241/master.m3u8
 #EXTINF:-1 tvg-id="MegaTV.np@HD" tvg-logo="https://i.ibb.co/jk9cGN5q/Mega-TV-HD.jpg" group-title="Nepal",Mega TV HD
 http://maxotts.maxdigitaltv.com/x-media/C242/master.m3u8
-#EXTINF:-1 tvg-id="SuperSportsNews.al@HD" tvg-logo="https://i.ibb.co/wh4x8fQC/Super-Sport-Albania-svg.png" group-title="Sports",Super Sports News
-http://maxotts.maxdigitaltv.com/x-media/C243/master.m3u8
-#EXTINF:-1 tvg-id="SuperSport4.al@HD" tvg-logo="https://i.imgur.com/ZF70zIL.png" group-title="Sports",SuperSport 4
-http://maxotts.maxdigitaltv.com/x-media/C244/master.m3u8
 #EXTINF:-1 tvg-id="SuperSport2.al@HD" tvg-logo="https://i.imgur.com/yXXCTh9.png" group-title="Sports",SuperSport 2
 http://maxotts.maxdigitaltv.com/x-media/C245/master.m3u8
 #EXTINF:-1 tvg-id="aurLifeHD.pk" tvg-logo="https://i.imgur.com/GfWLn3O.jpg" group-title="Entertainment",aurLife HD
@@ -98,10 +94,6 @@ http://maxotts.maxdigitaltv.com/x-media/C258/master.m3u8
 #EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports",ESPN 2
 http://maxotts.maxdigitaltv.com/x-media/C259/master.m3u8
 
-#EXTINF:-1 tvg-id="StarSports1.in@HD" tvg-logo="https://i.imgur.com/E5jjKHI.png" group-title="Sports",Star Sports 1 HD
-http://maxotts.maxdigitaltv.com/x-media/C283/master.m3u8
-
-
 #EXTINF:-1 tvg-id="WWENetwork.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png" group-title="Sports",WWE Network
 http://maxotts.maxdigitaltv.com/x-media/C490/master.m3u8
 
@@ -118,36 +110,21 @@ http://maxotts.maxdigitaltv.com/x-media/C212/master.m3u8
 
 #EXTINF:-1 group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/starsports2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", Star-sports-2
 https://tvsen7.aynaott.com/ssport2hd/index.m3u8
-#EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_5704c544bcbe25521134b299a0298be7_playmist_ptv_sports_400x400.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",PTV Sports HD
-http://cccoooeee.com:80/live/2AVDHSB/DP3YEBK/1404537.ts
-#EXTINF:-1 tvg-logo="https://media.licdn.com/dms/image/v2/C560BAQEkzy6nAcsyag/company-logo_200_200/company-logo_200_200/0/1630662269264?e=2147483647&v=beta&t=Xyxc5WJFZRKGMmHUyjXuUmOmYGO9bgGLbkwV9uyduxo" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",S Cricket 
-http://cccoooeee.com:80/live/2AVDHSB/DP3YEBK/1404522.ts
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W1z5BGPZ/20240823_024712.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",A Sports HD
 http://maxotts.maxdigitaltv.com/x-media/C213/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/DzDHjCJm/20240823_024249.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Sports 1
-https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=281630.m3u8
-#EXTINF:-1 group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/united2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", Unite8-sports-2
-https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=281669.m3u8
-#EXTINF:-1 group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/starsports3.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", Star-sports-3
-https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=281633.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/65fsWLS1/20240823_024136.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony Ten 1
-https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=281640.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/65fsWLS1/20240823_024136.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony Ten 2
-https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=281639.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/W4tx7R4Q/20240823_024232.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony Ten 5
-https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=281629.m3u8
+
 
 #EXTINF:-1 group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://cdn.smartads.in/images/product/television/Star-Sports-1-HD.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Sports 1 Hindi SD
-http://cccoooeee.com:80/live/2AVDHSB/DP3YEBK/1404528.ts
+http://maxotts.maxdigitaltv.com/x-media/C283/master.m3u8
 #EXTINF:-1 group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://cdn.smartads.in/images/product/television/Star-Sports-HD2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Sports 2 HD
 http://cccoooeee.com:80/live/2AVDHSB/DP3YEBK/1404530.ts
 #EXTINF:-1 group-logo="https://img.magnific.com/premium-vector/professional-tv-channel-logo-design-concept-vector-illustration_875240-1836.jpg?semt=ais_test_b&w=740&q=80" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/75/Star_Sports_3_2018.png/revision/latest/scale-to-width-down/250?cb=20180915054739" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Sports 3 SD
 http://cccoooeee.com:80/live/2AVDHSB/DP3YEBK/1404531.ts
 #EXTINF:-1 group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/starselect1.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", Star-select-1
-http://cccoooeee.com:80/live/2AVDHSB/DP3YEBK/1404532.ts
+http://maxotts.maxdigitaltv.com/x-media/C243/master.m3u8
 #EXTINF:-1 group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/starselect2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", Star-select-2
-http://cccoooeee.com:80/live/2AVDHSB/DP3YEBK/1404533.ts
-
+http://maxotts.maxdigitaltv.com/x-media/C244/master.m3u8
 #EXTINF: -1 tvg-id="235" tvg-logo="https://tatalogo.pages.dev/235.png" group-title="Sports", Star Sports 2 HD
 http://tv.cloudcdn.me:80/live.ts?channelId=298&uid=7133&deviceMac=00:1A:79:F2:0F:96
 
