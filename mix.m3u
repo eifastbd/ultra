@@ -963,18 +963,13 @@ https://new.rkdy-playlist.workers.dev/p1/live/481526.m3u8?token=RKDYIPTV&key=rkd
 
 #EXTINF:-1 group-title="Kid" group-logo="https://www.shutterstock.com/image-vector/kids-text-logo-movie-editable-260nw-2536104593.jpg" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/77877.jfif", Motu Patlu
 https://new.rkdy-playlist.workers.dev/p1/live/481521.m3u8?token=RKDYIPTV&key=rkdyiptv{sq4mk1x4pww0h3ml}
-#EXTINF:-1 group-title="Kid" group-logo="https://www.shutterstock.com/image-vector/kids-text-logo-movie-editable-260nw-2536104593.jpg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjs2eH6CYT869Yd85bQupLqm0w8P6Fb8K2T5faQufWxQ&s=10",DORA
-https://183.giatvcdn.com/giatvplayout7/giatv-212535/playlist.m3u8
-#EXTINF:-1 group-title="Kid" group-logo="https://www.shutterstock.com/image-vector/kids-text-logo-movie-editable-260nw-2536104593.jpg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRf79pHZ5CZYFxDeQzCmXUUUt_EeilTF6ILS4sRFjqQw&s=10",Oggy
-https://183.giatvcdn.com/giatvplayout7/giatv-212276/playlist.m3u8
+
+
 #EXTINF:-1 group-title="Kid" group-logo="https://www.shutterstock.com/image-vector/kids-text-logo-movie-editable-260nw-2536104593.jpg" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/77883.png", OGGY AND THE COCKRA
 https://new.rkdy-playlist.workers.dev/p1/live/481527.m3u8?token=RKDYIPTV&key=rkdyiptv{sq4mk1x4pww0h3ml}
-#EXTINF:-1 group-title="Kid" group-logo="https://www.shutterstock.com/image-vector/kids-text-logo-movie-editable-260nw-2536104593.jpg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVcVlXJinWQj14bb6XbtyyKDIBEgzB1HZAuAmYoYIyeA&s=10",Ninja Hattori
-https://183.giatvcdn.com/giatvplayout7/giatv-212254/playlist.m3u8
-#EXTINF:-1 group-title="Kid" group-logo="https://www.shutterstock.com/image-vector/kids-text-logo-movie-editable-260nw-2536104593.jpg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVqpm7g-G76G3iAvtOx0y2aPrzX13TIT5K_ktfbqhVuw&s=10",Shiva
-https://183.giatvcdn.com/giatvplayout7/giatv-212277/playlist.m3u8
-#EXTINF:-1 group-title="Kid" group-logo="https://www.shutterstock.com/image-vector/kids-text-logo-movie-editable-260nw-2536104593.jpg" tvg-logo="https://image.tmdb.org/t/p/w342/7qJEhLlky9aZq0LdkXt98YLbITI.jpg",Shin Chan
-https://183.giatvcdn.com/giatvplayout7/giatv-210780/playlist.m3u8
+
+
+
 #EXTINF:-1 group-title="Kid" group-logo="https://www.shutterstock.com/image-vector/kids-text-logo-movie-editable-260nw-2536104593.jpg" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/78131.jfif", Shinchan
 https://new.rkdy-playlist.workers.dev/p1/live/481784.m3u8?token=RKDYIPTV&key=rkdyiptv{sq4mk1x4pww0h3ml}
 #EXTINF:-1 group-title="Kid" group-logo="https://www.shutterstock.com/image-vector/kids-text-logo-movie-editable-260nw-2536104593.jpg" tvg-logo="http://tv.fusion4k.cc/stalker_portal/misc/logos/320/77881.jpg", Roll No 21
@@ -1015,9 +1010,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212697/playlist.m3u8
 https://playout.vidiyo.com/api/v1/streams/f99e880b7985a81935fb9819108aaead32efcef9ef18844339c06fe25131a72b/master.m3u8
 #EXTINF:-1 group-title="Kid" group-logo="https://www.shutterstock.com/image-vector/kids-text-logo-movie-editable-260nw-2536104593.jpg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPAbLkfGY3GNU6F7z4B1mzxn7Q0_b5queLQiFNmlWGhw&s=10",Gopal Bhar
 https://playout.vidiyo.com/api/v1/streams/c1a13d9ffbf62c613fe2e912fe97b4c36ff09aee4825964bc793902995880388/master.m3u8
-#EXTINF:-1 group-title="Kid" group-logo="https://www.shutterstock.com/image-vector/kids-text-logo-movie-editable-260nw-2536104593.jpg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPAbLkfGY3GNU6F7z4B1mzxn7Q0_b5queLQiFNmlWGhw&s=10",Gopal Bhar
-https://183.giatvcdn.com/giatvplayout7/giatv-212178/playlist.m3u8
-#EXTINF:-1 group-title="Kid" group-logo="https://www.shutterstock.com/image-vector/kids-text-logo-movie-editable-260nw-
 
 #EXTINF:-1 tvg-id="22602" tvg-logo="https://dtil.tmsimg.com/assets/s157576_ld_h15_aa.png" group-title="PRO✅",Cartoon Network👻
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1037,7 +1029,7 @@ https://login.bheem.tv/bpk-tv/22646/output/index.mpd?
 https://login.bheem.tv/bpk-tv/22096/output/index.mpd
 
 #EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_608bd1c995275bd65872dae5b2be9ba0_playmist_duronto_tv_400x400.jpg" group-title="PRO✅",Duronto TV👻
-http://103.114.11.37:8081/Duronto/index.m3u8?token=sbox
+http://103.205.132.29:8081/Duronto/index.m3u8?token=sbox
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nXKXaGE0SkjvhnbFKc0dUWh1uwo.jpg" group-title="PRO✅",Motu Patlu👻
 https://183.giatvcdn.com/giatvplayout7/giatv-212241/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/Doraemon_character.png" group-title="PRO✅",Doraemon👻
@@ -1070,9 +1062,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210780/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-212238/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDcL72Ue20YBaFuwHDTp3eaPfqTxSurXn-eMbHS5Db5w&s=10" group-title="PRO✅",SCOOBY👻
 https://183.giatvcdn.com/giatvplayout7/giatv-212534/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://ssh101.com/img/monitvhd.jpg" group-title="PRO✅",Monitvhd
+#EXTINF:-1 tvg-logo="https://ssh101.com/img/monitvhd.jpg" group-title="PRO✅",Monitvhd👻
 https://183.giatvcdn.com/ssh101/ssh101/monitvhd/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://ssh101.com/img/simptestnews.jpg" group-title="PRO✅",Simptestnews
+#EXTINF:-1 tvg-logo="https://ssh101.com/img/simptestnews.jpg" group-title="PRO✅",Simptestnews👻
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScw9-BPoolplgP74mOFT2qy83jxK5iKQ-xr7er76yQKg&s=10" group-title="PRO✅",DISNEY👻
 https://183.giatvcdn.com/giatvplayout7/giatv-212532/playlist.m3u8
@@ -1092,19 +1084,16 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212049/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-212020/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1794968236" group-title="PRO✅",Tom And Jerry👻
 https://183.giatvcdn.com/giatvplayout7/giatv-212013/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://assets-prod.services.toffeelive.com/ny6W-JQBv9knK3AHujXC/posters/7e7c2afe-a663-4c09-983a-2d0fa0f1ca9a.webp" group-title="PRO✅",Pogo👻
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
 #EXTVLCOPT:http-referrer=https://pro-torongoplus.vercel.app/
 #EXTVLCOPT:http-header=Origin: https://pro-torongoplus.vercel.app
 https://global.iptv-stock.workers.dev/live-stream/pogo.m3u8
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/SONY_YAY_2022_Logo.png/250px-SONY_YAY_2022_Logo.png"  group-title="PRO✅",Sony YAY 1👻
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
 #EXTVLCOPT:http-referrer=https://pro-torongoplus.vercel.app/
 #EXTVLCOPT:http-header=Origin: https://pro-torongoplus.vercel.app
 https://bscl.iptv-stock.workers.dev/hls/sony_yay_d8vp2xm7qc1nw5z_720/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/SONY_YAY_2022_Logo.png/250px-SONY_YAY_2022_Logo.png"  group-title="PRO✅",Sony YAY 2👻
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
 #EXTVLCOPT:http-referrer=https://pro-torongoplus.vercel.app/
