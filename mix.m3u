@@ -45,6 +45,10 @@ https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/btv_world_720/index.m3u8
 #EXTINF:-1 tvg-id="SangsadTV.bd@SD" tvg-logo="https://i.imgur.com/jkouxLg.png" group-title="PRO✅",Sangsad TV🇧🇩
 https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_shangshad/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Shakil1294/pcv/main/logo/somoy_tv.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Somoy TV
+http://172.19.17.3:8090/hls/somoytv.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Shakil1294/pcv/main/logo/btv.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", BTV HD
+http://172.19.17.3:8090/hls/BTVNationalHD.m3u8
 #EXTINF:-1 tvg-name="Somoy Tv" tvg-logo="https://i.postimg.cc/Qxn4JFNV/20250529-071147.png" group-title="PRO✅",Somoy Tv🇧🇩
 https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 #EXTINF:-1 tvg-name="Jamuna" tvg-logo="https://i.postimg.cc/L4D0hyrt/P-071035.png" group-title="PRO✅",Jamuna🇧🇩
