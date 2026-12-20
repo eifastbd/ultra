@@ -41,10 +41,6 @@ http://maxotts.maxdigitaltv.com/x-media/C15/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C16/master.m3u8
 #EXTINF:-1 tvg-id="DangalTV.in@SD" tvg-logo="https://i.ibb.co/Vn0yYpt/Dangal-TVLogo.png" group-title="Entertainment",Dangal
 http://maxotts.maxdigitaltv.com/x-media/C17/master.m3u8
-#EXTINF:-1 tvg-id="SkySportsNews.uk@HD" tvg-logo="https://i.ibb.co/pjxwyrDg/Sky-Sports-News.jpg" group-title="News",SKY Sports News
-http://maxotts.maxdigitaltv.com/x-media/C18/master.m3u8
-#EXTINF:-1 tvg-id="SkySportsNews.uk@HD" tvg-logo="https://i.ibb.co/MyWhph5g/Sky-Sports-News.webp" group-title="News",SKY Sports News
-http://maxotts.maxdigitaltv.com/x-media/C18/master.m3u8
 #EXTINF:-1 tvg-id="BhojpuriCinema.in@SD" tvg-logo="https://i.ibb.co/zTk3YQLq/Bhojpuri-Cinema-logo.png" group-title="Movies",Bhojpuri Cinema
 http://maxotts.maxdigitaltv.com/x-media/C19/master.m3u8
 #EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-logo="https://i.ibb.co/VphWsdyW/B4-U-Bhojpuri.png" group-title="Movies",B4U Bhojpuri
@@ -53,14 +49,6 @@ http://maxotts.maxdigitaltv.com/x-media/C20/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C21/master.m3u8
 #EXTINF:-1 tvg-id="AP1TV.np@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c6/AP1_TV_LOGO.png" group-title="Nepal",AP1 TV
 http://maxotts.maxdigitaltv.com/x-media/C22/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.23
-http://maxotts.maxdigitaltv.com/x-media/C23/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.24
-http://maxotts.maxdigitaltv.com/x-media/C24/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.25
-http://maxotts.maxdigitaltv.com/x-media/C25/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.26
-http://maxotts.maxdigitaltv.com/x-media/C26/master.m3u8
 #EXTINF:-1 tvg-id="Aastha.in" tvg-logo="https://i.imgur.com/IqgrV92.png"  group-title="Religious",Aastha TV
 http://maxotts.maxdigitaltv.com/x-media/C27/master.m3u8
 #EXTINF:-1 tvg-id="SanskarTV.in" tvg-logo="https://dtil.tmsimg.com/assets/s143713_ld_h15_aa.png?lock=720x540" group-title="Religious",Sanskar TV
