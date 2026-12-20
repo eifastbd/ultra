@@ -39,8 +39,6 @@ http://103.205.132.29:8081/Sony-sports-4/index.m3u8?token=scn
 http://103.205.132.29:8081/United-sports-1/index.m3u8?token=scn
 http://103.205.132.29:8081/WWE-24/7/index.m3u8?token=scn
 
-
-
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonyaath.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony 8
 http://103.205.132.29:8081/Sony-8/index.m3u8?token=scn
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starjalsha.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Jalsha
@@ -63,28 +61,20 @@ http://103.205.132.29:8081/Star-Movies/index.m3u8?token=scn
 http://103.205.132.29:8081/Star-movies-select/index.m3u8?token=scn
 
 
-
-
-
 http://103.205.132.29:8081/Massranga/index.m3u8?token=scn
 
 http://103.205.132.29:8081/ZEE-Bangla/index.m3u8?token=scn
 
 http://103.205.132.29:8081/Z-Cinema/index.m3u8?token=scn
 
-
 http://103.205.132.29:8081/Duronto/index.m3u8?token=scn
-
 
 http://103.205.132.29:8081/Enterr10bangla/index.m3u8?token=scn
 
 
-
-
-
-
 #EXTINF:-1 , Star Gold Select
-http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox
+http://103.205.132.29:8081/StarGoldSelect/index.m3u8?token=scn
+
 
 
 #EXTINF:-1,Discovery KIDS
