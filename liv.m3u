@@ -71,6 +71,13 @@ https://bdixbd.net/play/b7zx/index.m3u8?token=GBRw8054UZCGuq3x
 #EXTINF:-1 tvg-id="bvzp" tvg-chno="80" tvg-logo="https://bdixbd.net/logos/0001_TSPORTS.png?v=1797011427296" group-title="💠WIFI 💠",0001_TSPORTS
 https://bdixbd.net/play/bvzp/index.m3u8?token=GBRw8054UZCGuq3x
 
+#EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_5704c544bcbe25521134b299a0298be7_playmist_ptv_sports_400x400.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",PTV Sports HD
+
+
+#EXTINF:-1 tvg-id="SonySportsTen3Hindi.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony Sports Ten 3 Hindi
+
+
+
 #EXTINF: -1 tvg-id="235" tvg-logo="https://tatalogo.pages.dev/235.png" group-title="Sports", Star Sports 2 HD
 http://tv.cloudcdn.me:80/live.ts?channelId=298&uid=7133&deviceMac=00:1A:79:F2:0F:96
 
@@ -895,54 +902,24 @@ http://cccoooeee.com:80/live/2AVDHSB/DP3YEBK/1404532.ts
 http://cccoooeee.com:80/live/2AVDHSB/DP3YEBK/1404533.ts
 #EXTINF:-1 tvg-logo="https://www.prensario.net/Multimedios/imgs/2004_750.jpg?v=11&utm_source=chatgpt.com" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Trace Sports 
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-20/images_5704c544bcbe25521134b299a0298be7_playmist_ptv_sports_400x400.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",PTV Sports HD
-http://str24.l9574.com/601.stream/index.m3u8
-#EXTINF:-1 tvg-logo="https://fcnchbd.xyz/iptv/logo/spts.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",TEN SPORTS HD
-http://str24.l9574.com/610.stream/index.m3u8
-#EXTINF:-1 tvg-id="SonySportsTen1.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1/images/LOGO_HD/image.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony Sports Ten 1
-https://drk6xq0vhn.gpcdn.net/live/ten_1_hd_720/index.m3u8
-#EXTINF:-1 tvg-id="SonySportsTen2.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_2/images/LOGO_HD/image.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony Sports Ten 2 
-https://drk6xq0vhn.gpcdn.net/live/ten_2_hd_720/index.m3u8
-#EXTINF:-1 tvg-id="SonySportsTen3Hindi.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony Sports Ten 3 Hindi
-https://drk6xq0vhn.gpcdn.net/live/ten_5_hd_720/index.m3u8
-#EXTINF:-1 tvg-logo="https://fcnchbd.xyz/iptv/logo/spss2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",STAR SPORTS 2 HD
-https://tvsen7.aynaott.com/ssport2hd/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://cdn-1.webcatalog.io/catalog/magentasport/magentasport-icon-unplated.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Magenta Sports 1
-http://f5944e6a.edemist.com/iptv/9EMB9V8Z6Z8CB7/31578/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/eleven-sports-1.png?utm_source=chatgpt.com" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Eleven Sports 1
 http://vpzj3gcw.virelloso.top/iptv/W7QS9MQ998T25T/20068/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/441hHtgZ/20250120_193746.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Bein Sports 1
-http://host.phorious.art/validation/377?deviceMac=10:27:BE:25:67:80&split=33da9c80155413830543e27c8520ba99&smart=1
 #EXTINF:-1 tvg-logo="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/football-logo-design-template-bebebf8ff1c25b66b504d37afaee99f0_screen.jpg?ts=1686017774" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",M-Sports
 http://27.124.71.27/T-Sports/index.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/28/Screenshot_2026-06-09_233511.png/revision/latest?cb=20260609181015" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",UNITE8 SPORTS 2 
-http://202.70.146.135:8000/play/a126/index.m3u8
-#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/Tf3GP8uGY_.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", TUDN 🇲🇽 Mexico
-http://177.10.184.60:8002/play/a013/index.m3u8
-#EXTINF:-1 tvg-logo="https://imglink.cc/cdn/Kvj2fsr4S8.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲", DAZN 1 HD
-http://50.7.120.34:8080/DAZN1/index.m3u8
 #EXTINF:-1 group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",ESPN 2 HD
 http://46.151.196.223:14438/.ts
 #EXTINF:-1 group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",SeSanta Sports
 http://178.134.1.158:8081/foodnetwork/index.m3u8
-#EXTINF:-1 group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Russian Sp
-http://195.201.243.254/stream8/index.m3u8
-#EXTINF:-1 group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",QazSport HD
-http://195.201.243.254/stream10/index.m3u8
 #EXTINF:-1 group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Fox sport 1
 http://185.56.109.251/FoxSport/playlist.m3u8
 #EXTINF:-1 group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Fox sport 2
 http://185.56.109.251/FoxSport2/playlist.m3u8
 #EXTINF:-1 group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Fox sport 3
 http://185.56.109.251/FoxSport3/playlist.m3u8
-#EXTINF:-1 group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",ESPN extra
-http://hls1.sua.tv:80/live/espnextrafhd/s.m3u8
-#EXTINF:-1  tvg-logo="" provider="fb:M3U_World_4K" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Fuel TV (1080p)
-https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8#fb:M3U_World_4K
-#EXTINF:-1  tvg-logo="" provider="fb:M3U_World_4K" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",FUEL TV (1080p)
-https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/ts-us-e2-n1/playlist/rakutenAA-fueltvemeaen/playlist.m3u8#fb:M3U_World_4K
-
+#EXTINF:-1  tvg-logo=""" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Fuel TV (1080p)
+https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="3167764d-9154-4dda-a0cc-713ca5dee5d3" tvg-logo="https://s3.aynaott.com/storage/b54495ee3cdd53ddaa19d1f98120f488" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",KTV Sport Plus
 https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="79ce27a8-bbfa-4661-a6ff-e6006e1510a3" tvg-logo="https://s3.aynaott.com/storage/748d28752dcf95740561f1ac39e15fc3" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",SPORTS FIRST TV
