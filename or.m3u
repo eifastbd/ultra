@@ -11,11 +11,505 @@
 
 
 
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports1.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-1
+http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
+
+http://103.151.60.162:2122/play/bnqe/web.m3u8?device=web-bnnyy0gb&token=w.1796525592.TNhwckLeBYB6LOJEWHk1o3
+
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-2
+http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports3.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-3
+http://103.114.11.37:8081/Star-sports-3/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starselect1.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-select-1
+http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starselect2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-select-2
+http://103.114.11.37:8081/Star-select-2/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonysports2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony-sports-2
+http://103.114.11.37:8081/Sony-sports-2/index.m3u8?token=sboc
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonysports3.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony-sports-3
+http://103.114.11.37:8081/Sony-sports-3/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonyaath.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony 8
+http://103.114.11.37:8081/Sony-8/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starjalsha.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Jalsha
+http://103.114.11.37:8081/Star-Jalsha/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colorsbangla.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Colors bangla
+http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colorsbanglacinema.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Colors Bangla Cinema
+http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/jalshamovies.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Jalsha MOVIES
+http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starplus.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Plus HD
+http://103.114.11.37:8081/Star-Plus-HD/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colors-hd.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Colors HD
+http://103.114.11.37:8081/Colors-HD/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/star-gold.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Gold
+http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starmovies.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Movies HD
+http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox
+#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starmoviesselect.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Movies Select
+http://103.114.11.37:8081/Star-movies-select/index.m3u8?token=sbox
+
+#EXTINF:-1 ,Maasranga
+http://103.114.11.37:8081/Maasranga/index.m3u8?token=sbox
+#EXTINF:-1 ,Zee Bangla
+http://103.114.11.37:8081/ZEE-Bangla/index.m3u8?token=sbox
+#EXTINF:-1 ,Zee Cinema HD
+http://103.114.11.37:8081/Z-Cinema/index.m3u8?token=sbox
+#EXTINF:-1 , Duronto
+http://103.114.11.37:8081/Duronto/index.m3u8?token=sbox
+#EXTINF:-1 ,Enterr10bangla
+http://103.114.11.37:8081/Enterr10bangla/index.m3u8?token=sbox
+#EXTINF:-1 , Star-sports-3
+http://103.114.11.37:8081/Star-sports-3/index.m3u8?token=sbox
+#EXTINF:-1 , TEN SPORTS
+http://103.114.11.37:8081/TEN-SPORTS/index.m3u8?token=sbox
+#EXTINF:-1 , T Sports HD
+http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
+#EXTINF:-1 , Eurosport
+http://103.114.11.37:8081/Eurosport-HD/index.m3u8?token=sbox
+#EXTINF:-1 , Willow
+http://103.114.11.37:8081/Willow-TV/index.m3u8?token=sbox
+#EXTINF:-1 , Sony-sports-2
+http://103.114.11.37:8081/Sony-sports-2/index.m3u8?token=sbox
+#EXTINF:-1 , PTV
+http://103.114.11.37:8081/PTV/index.m3u8?token=sbox
+#EXTINF:-1 , Sony Ten Sports 4 
+http://103.114.11.37:8081/Sony-sports-4/index.m3u8?token=sbox
+#EXTINF:-1 , Unite8-sports-1
+http://103.114.11.37:8081/Unite8-sports-1/index.m3u8?token=sbox
+#EXTINF:-1 , WWE Network
+http://103.114.11.37:8081/WWE-24/7/index.m3u8?token=sbox
+#EXTINF:-1 , Star Gold Select
+http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox
+
+
+#EXTINF:-1,Discovery KIDS
+https://bdix.ottking.top:8082/Discovery-Kids/index.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/CARTOON%20NETWORK1745033414.png",Cartoon Networ HD
+https://bdix.ottking.top:8082/cartoon_network_sd/index.m3u8?token=ottking_247_7
+#EXTINF:-1,Disny-Channel-Hindi
+https://bdix.ottking.top:8082/Disny-Channel-Hindi/video.m3u8?token=ottking_247_7
+
+
+#EXTINF:-1, Islamic tv
+https://bdix.ottking.top:8082/Islamic-TV/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Madani Tv
+https://bdix.ottking.top:8082/MADANI-TV/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Star News
+https://bdix.ottking.top:8082/Star-News/index.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4WwOEQBojotoLpvMF2JhV1MWm9SwWDAj-9DM3mwfkhw&s",LTv
+http://138.252.145.236:8082/LTV/index.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kO8uM2Iwy-Ydtu6i3Gsku6Q2dskadTbtOUIEZ7BvGdNWQ=s900-c-k-c0x00ffffff-no-rj",GAAN BANGLA
+https://bdix.ottking.top:8082/gaan_bangla_tv/index.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzBFxNLxCVm42e70gZrnyPMtqQ3piIxLnst-pNg7QZ-VnhzqA83dsxumwtFhBw77Pwf-YntlyB86rQWqIdoIrxe5Oe5aoMKS6lqjhFFL47Aql1u5UUs8dhquSy8dIko7xmfKwo61hWPKX0w6L80OTZQSWg7JTAVhBjZn2MS_B8V9K6EGv-500KIDb054e/s1434/sami%20logo%205.jpeg",Sami TV
+https://bdix.ottking.top:8082/Sami-TV/tracks-v1a1/mono.m3u8?token=Sami-TV
+#EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://ltv.com.lb/static/media/LTV-logo_Approved04-1-1536x1411.d7ea77f48eb8047fe322.png",LTv
+https://cdn.streamlane.tv/hls/ltv/master.m3u8
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4WwOEQBojotoLpvMF2JhV1MWm9SwWDAj-9DM3mwfkhw&s", Ltv
+https://bdix.ottking.top:8082/LTV/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Ltv-Waz-24/7
+https://bdix.ottking.top:8082/Ltv-Waz-24/7/index.m3u8?token=ottking_247_7
+#EXTINF:-1, Channel 1
+https://bdix.ottking.top:8082/Channel-1/video.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/08/Prime-Tv-Jagobd.png",Prime tv
+https://bdix.ottking.top:8082/Prime-TV/video.m3u8?token=ottking_247_7
+#EXTINF:-1, OTT-KING-TV-music
+https://bdix.ottking.top:8082/OTT-KING-TV-music/video.m3u8?token=ottking_247_7
+#EXTINF:-1,WWe
+https://bdix.ottking.top:8082/WWe/video.m3u8?token=ottking_247_7
+#EXTINF:-1,Zee Bangla HD
+https://bdix.ottking.top:8082/ZEE-BANGLA-HD/index.m3u8?token=ottking_247_7
+#EXTINF:-1, Lotus
+https://bdix.ottking.top:8082/LOTUS-TV/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Sun bangla
+https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Bangla_HD/hls_fta/Sun_Bangla_HD.m3u8
+#EXTINF:-1, Mnx
+https://bdix.ottking.top:8082/MNX-HD/index.m3u8?token=ottking_247_7
+#EXTINF:-1, sony max 1
+https://bdix.ottking.top:8082/Sony-Max-1/index.m3u8?token=ottking_247_7
+#EXTINF:-1, sonyAath
+https://bdix.ottking.top:8082/SONY_AAT/index.m3u8?token=ottking_247_7
+#EXTINF:-1, jalshaMovies
+https://bdix.ottking.top:8082/Jalsha_movies/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Colors Bangla
+https://bdix.ottking.top:8082/Colors-Bangla-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Sangeet Bangla
+https://bdix.ottking.top:8082/Sangeet-bangla/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Nagorik_TV
+https://bdix.ottking.top:8082/NAGORIK-TV/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Zee-Bangla-Cinema
+https://bdix.ottking.top:8082/Zee-Bangla-Cinema/video.m3u8?token=ottking_247_7
+#EXTINF:-1, COLORS-BANGLA-CINEMA
+https://bdix.ottking.top:8082/COLORS-BANGLA-CINEMA/video.m3u8?token=ottking_247_7
+#EXTINF:-1, sony_max_hd
+https://bdix.ottking.top:8082/sony_max_hd/video.m3u8?token=ottking_247_7
+#EXTINF:-1, STAR-GOLD-SELECT-HD
+https://bdix.ottking.top:8082/STAR-GOLD-SELECT-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Zee-Action
+https://bdix.ottking.top:8082/Zee-Action/video.m3u8?token=ottking_247_7
+#EXTINF:-1, SONY-SAB
+https://bdix.ottking.top:8082/SONY-SAB/video.m3u8?token=ottking_247_7
+#EXTINF:-1, STAR-PLUS-HD
+https://bdix.ottking.top:8082/STAR-PLUS-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, COLORS-HD
+https://bdix.ottking.top:8082/COLORS-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, COLORS-CINEPLEX-HD
+https://bdix.ottking.top:8082/COLORS-CINEPLEX-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, sonyentertainmnt_hd
+https://bdix.ottking.top:8082/sonyentertainmnt_hd/video.m3u8?token=ottking_247_7
+#EXTINF:-1, And-TV-hindi
+https://bdix.ottking.top:8082/And-TV-hindi/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Zee-Anmol
+https://bdix.ottking.top:8082/Zee-Anmol/video.m3u8?token=ottking_247_7
+#EXTINF:-1, ZEE-TV-HD
+https://bdix.ottking.top:8082/ZEE-TV-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Zee-Cafe
+https://bdix.ottking.top:8082/Zee-Cafe/video.m3u8?token=ottking_247_7
+#EXTINF:-1, MN-PLUS
+https://bdix.ottking.top:8082/MN-PLUS/video.m3u8?token=ottking_247_7
+#EXTINF:-1, SONY-MAX-2
+https://bdix.ottking.top:8082/SONY-MAX-2/video.m3u8?token=ottking_247_7
+#EXTINF:-1, SONY-BBC-EARTH-HD
+https://bdix.ottking.top:8082/SONY-BBC-EARTH-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, SONY-PIX-HD
+https://bdix.ottking.top:8082/SONY-PIX-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Star-Bharat
+https://bdix.ottking.top:8082/Star-Bharat/video.m3u8?token=ottking_247_7
+#EXTINF:-1, TLC
+https://bdix.ottking.top:8082/TLC/video.m3u8?token=ottking_247_7
+#EXTINF:-1, ANIMAL-PLANET-HD
+https://bdix.ottking.top:8082/ANIMAL-PLANET-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Discovery-Science
+https://bdix.ottking.top:8082/Discovery-Science/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Discovery-Turbo
+https://bdix.ottking.top:8082/Discovery-Turbo/video.m3u8?token=ottking_247_7
+#EXTINF:-1, NATGEO-HD
+https://bdix.ottking.top:8082/NATGEO-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, discovery-bangla
+https://bdix.ottking.top:8082/discovery-bangla/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Willow-TV
+https://bdix.ottking.top:8082/Willow-TV/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Ten-Cricket
+https://bdix.ottking.top:8082/Ten-Cricket/video.m3u8?token=ottking_247_7
+
+
+#EXTINF:-1 tvg-id="DisneyChannel.in@HD",Disney Channel HD (1080p)
+https://bdix.ottking.top:8082/Disney-HD/index.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/DURANTA%20TV1745043400.png",Duranta TV
+https://bdix.ottking.top:8082/Duronto-TV/index.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="Kids" tvg-logo="http://198.195.239.50/img/channels/SONY%20AATH.png",Sony Aart
+https://bdix.ottking.top:8082/SONY_AAT/index.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/BAL%20BHARAT1745041576.png",Etv Bal Bharat Bangla
+https://bdix.ottking.top:8082/BAL-BHARAT/video.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/SONIC1745041154.png",Sonic Bangla
+https://bdix.ottking.top:8082/SONIC-BANGLA/index.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/NICK1745041451.png",Nick Bangla
+https://bdix.ottking.top:8082/Nick-Bangla/index.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/SONY%20YAY1745045046.png",Sony Yay
+https://bdix.ottking.top:8082/Sony-YAY/index.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/HUNGAMA1745041551.png",Hungama
+https://bdix.ottking.top:8082/Hangama/index.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/SUPER%20HUNGAMA1745044022.png",Super Hunngama
+https://bdix.ottking.top:8082/SUPER-HUNGAMA/video.m3u8?token=ottking_247_7
+#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/POGO1745041515.png",Pogo
+https://bdix.ottking.top:8082/POGO/index.m3u8?token=ottking_247_7
+#EXTINF:-1, STAR-SPORTS-2-HD
+https://bdix.ottking.top:8082/STAR-SPORTS-2-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, STAR-SPORTS-SELECT-2-HD
+https://bdix.ottking.top:8082/STAR-SPORTS-SELECT-2-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, SONY-SPORTS-3
+https://bdix.ottking.top:8082/SONY-SPORTS-3/video.m3u8?token=ottking_247_7
+#EXTINF:-1, sony_sports_1_hd
+https://bdix.ottking.top:8082/sony_sports_1_hd/video.m3u8?token=ottking_247_7
+#EXTINF:-1, STAR-GOLD-2-HD
+https://bdix.ottking.top:8082/STAR-GOLD-2-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, STAR-GOLD-HD
+https://bdix.ottking.top:8082/STAR-GOLD-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, MTV
+https://bdix.ottking.top:8082/MTV/video.m3u8?token=ottking_247_7
+#EXTINF:-1, ZING
+https://bdix.ottking.top:8082/ZING/video.m3u8?token=ottking_247_7
+#EXTINF:-1, STAR-MOVIES-HD
+https://bdix.ottking.top:8082/STAR-MOVIES-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, STAR-MOVIES-SELECT-HD
+https://bdix.ottking.top:8082/STAR-MOVIES-SELECT-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, MOVIES-NOW-HD
+https://bdix.ottking.top:8082/MOVIES-NOW-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, ROMEDY-NOW
+https://bdix.ottking.top:8082/ROMEDY-NOW/video.m3u8?token=ottking_247_7
+#EXTINF:-1, LOVE-NATURE
+https://bdix.ottking.top:8082/LOVE-NATURE/video.m3u8?token=ottking_247_7
+#EXTINF:-1, NATGEO WILD HD
+https://bdix.ottking.top:8082/NATGEO-WILD-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, HISTORY TV
+https://bdix.ottking.top:8082/HISTORY-TV-18-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, Music India
+https://bdix.ottking.top:8082/Music-India/video.m3u8?token=ottking_247_7
+#EXTINF:-1, AXN HD
+https://bdix.ottking.top:8082/AXN-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1, 9XM MUSIC
+https://bdix.ottking.top:8082/9XM-MUSIC/video.m3u8?token=ottking_247_7
+
+
+https://bdstream.bdstreamhubiptv.workers.dev/Nagorik_Tv.m3u8
+
+#EXTINF:-1 group-title="💠WIFI💠" tvg-logo="",Bein 1
+https://s3.itcnbd.live/server-5/stream/aW1nL3BsYXkucGhwP3N0cmVhbT0xMDE.m3u8
+FjZjlkZjJiMzVmNGMzYTIxMDE1NjY1ZWUxODA3ZGFhNzY0OS1mYTNhZTIwNWY2NDk2ZDhkODdmN2JkY2QtMTc5NTE3Njc0NS0xNzk1MTY1OTQ1JnJlbW90ZT1ub19jaGVja19pcA.m3u8
+
+
+
+#EXTINF:-1 group-title="💠WIFI💠" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg?utm_source=chatgpt.com",Matribhumi 
+http://27.124.71.27/T-Sports/index.m3u8
 
 
 
 
-#EXTM3U
+
+
+
+
+#EXTINF:-1 tvg-name="NK" group-title="Indian Bangla News",NK
+https://amg01218-republictvfast-amg01218c1-samsung-in-1918.playouts.now.amagi.tv/playlist/amg01218-republictvfast-rbangla-samsungin/playlist.m3u8
+
+
+#EXTINF:-1 tvg-name="Mr Bean Animated" group-title="CARTOON Drama",Mr Bean Animated
+https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
+#EXTINF:-1 tvg-name="RT NEWS USA" group-title="NEWS INTERNASIONAL",RT NEWS USA
+https://rt-glb.rttv.com/live/rtnews/playlist.m3u8?v=1
+#EXTINF:-1 tvg-name="DW English" group-title="NEWS INTERNASIONAL",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8?v=1
+#EXTINF:-1 tvg-name="Kolkata TV" group-title="Indian Bangla News",Kolkata TV
+https://cdn.ottlive.co.in/kolkatatv/index.m3u8
+#EXTINF:-1 tvg-name="RTNEWS GLOBAL" group-title="NEWS INTERNASIONAL",RTNEWS GLOBAL
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8?v=1
+#EXTINF:-1 tvg-name="B4U Kadak" group-title="Hindi Movies",B4U Kadak
+https://cdn-2.pishow.tv/live/227/master.m3u8
+
+
+
+#EXTINF:-1 tvg-name="Deepto TV" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Deepto TV
+https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
+#EXTINF:-1 tvg-name="Jago News 24" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Jago News 24
+https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Green TV" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Green TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/chunks.m3u8
+#EXTINF:-1 tvg-name="Iqra Bangla" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Iqra Bangla
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8
+#EXTINF:-1 tvg-name="Ekhon" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Ekhon
+https://stream.ottplus.live/live/ekhon_tv_abr/index.m3u8
+#EXTINF:-1 tvg-name="Nexus" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Nexus
+https://stream.ottplus.live/live/nexus_tv_abr/index.m3u8
+#EXTINF:-1 tvg-name="Mohona Tv" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Mohona Tv
+https://stream.ottplus.live/live/mohona_tv_abr/index.m3u8
+#EXTINF:-1 tvg-name="Bijoy Tv" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Bijoy Tv
+https://stream.ottplus.live/live/bijoy_tv_abr/index.m3u8
+#EXTINF:-1 tvg-name="Zee Bangla HD" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Zee Bangla HD
+https://stream.ottplus.bd/live/zee_bangla_abr/live/zee_bangla_720/chunks.m3u8
+#EXTINF:-1 tvg-name="Sony Aath" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Aath
+https://stream.ottplus.live/live/sony_aath_abr/index.m3u8
+#EXTINF:-1 tvg-name="Zee Bangla Cinema" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Zee Bangla Cinema
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/master2.m3u8
+#EXTINF:-1 tvg-name="& Tv" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",& Tv
+https://stream.ottplus.live/live/and_tv_hd_abr/index.m3u8
+#EXTINF:-1 tvg-name="& Picture" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",& Picture
+https://stream.ottplus.bd/live/and_picture_hd_abr/index.m3u8
+#EXTINF:-1 tvg-name="Zee Tv" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Zee Tv
+https://stream.ottplus.live/live/zee_tv_hd_abr/index.m3u8
+#EXTINF:-1 tvg-name="Zee Cinema HD" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Zee Cinema HD
+https://stream.ottplus.live/live/zee_cinema_hd_abr/index.m3u8
+#EXTINF:-1 tvg-name="Zee Bollywood" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Zee Bollywood
+https://stream.ottplus.live/live/zee_bollywood_abr/index.m3u8
+#EXTINF:-1 tvg-name="HUM TV" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",HUM TV
+https://stream.ottplus.live/live/hum_tv_abr/index.m3u8
+#EXTINF:-1 tvg-name="Sony Television" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Television
+https://stream.ottplus.live/live/sony_ent_sd_abr/index.m3u8
+#EXTINF:-1 tvg-name="Sony Television HD" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Television HD
+https://stream.ottplus.live/live/sony_ent_hd_abr/index.m3u8
+#EXTINF:-1 tvg-name="Sony Max HD" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Max HD
+https://stream.ottplus.bd/live/max_hd_abr/live/max_hd_720/chunks.m3u8
+#EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Max 2
+https://stream.ottplus.bd/live/max_2_abr/live/max_2_720/chunks.m3u8
+#EXTINF:-1 tvg-name="Sony Sab HD" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Sab HD
+https://stream.ottplus.bd/live/sub_hd_abr/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Kids" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Discovery Kids
+https://stream.ottplus.live/live/discovery_kids_abr/index.m3u8
+#EXTINF:-1 tvg-name="Pogo" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Pogo
+https://stream.ottplus.live/live/pogo_sd_abr/index.m3u8
+#EXTINF:-1 tvg-name="Zoom" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Zoom
+https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+#EXTINF:-1 tvg-name="Music India" tvg-logo="https://i.postimg.cc/k58BGR2j/Music-India.webp" group-title="Music",Music India
+https://cdn-2.pishow.tv/live/226/master.m3u8
+#EXTINF:-1 tvg-name="GOpal bhar" tvg-logo="https://i.pinimg.com/474x/2a/bf/aa/2abfaa1ca167aacc7822de45c7558226.jpg" group-title="Kids",GOpal bhar
+https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8
+#EXTINF:-1 tvg-name="Sangeet Bangla" tvg-logo="https://tvpro.techeasylife.com/#EXTINF:-1%20tvg-name=" group-title="Music",Sangeet Bangla
+https://cdn-4.pishow.tv/live/1143/master.m3u8
+#EXTINF:-1 tvg-name="RTV" tvg-logo="https://i.postimg.cc/KvyttBcz/RTV-(400x400).jpg" group-title="Entertainment",RTV
+https://tvsen5.aynaott.com/RtvHD/index.m3u8
+#EXTINF:-1 tvg-name="T Sports" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Sports",T Sports
+https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
+#EXTINF:-1 tvg-name="Ananda TV" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Entertainment",Ananda TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="G TV" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Entertainment",G TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Iran News" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="International",Iran News
+https://dev-live.livetvstream.co.uk/LS-63503-4/chunklist_b1196000.m3u8
+#EXTINF:-1 tvg-name="Anime" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Kids",Anime
+https://live20.bozztv.com/giatvplayout7/giatv-209624/index.m3u8
+#EXTINF:-1 tvg-name="Peace TV" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="International",Peace TV
+https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8?sid=s7AaNdTzDE2912wNcPLejQ
+#EXTINF:-1 tvg-name="Travel XP " tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Adventure",Travel XP 
+https://travelxp-travelxp-1-nz.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Travel XP " tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Adventure",Travel XP 
+https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Joo music" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Entertainment",Joo music
+https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony aath" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Entertainment",Sony aath
+https://s2.itcnbd.live/server-2/stream/sonyaath.m3u8
+#EXTINF:-1 tvg-name="Somoy TV" tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/03d33e123989497.Y3JvcCw5MDAsNzAzLDAsOTg.jpg" group-title="Entertainment",Somoy TV
+https://s1.itcnbd.live/somoy/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Star jalsha" tvg-logo="https://i.pinimg.com/1200x/fb/81/ea/fb81ea77d70e3e57ce09ef50bd91710a.jpg" group-title="Entertainment",Star jalsha
+https://s3.itcnbd.live/server-4/stream/aHR0cDovLzE3Mi4xOS4xNy4yMzA6ODA5MC9obHMvU3RhckphbHNoYUhELm0zdTg.m3u8
+#EXTINF:-1 tvg-name="Ekhon TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/08/ekhontv.jpg" group-title="Live TV",Ekhon TV
+https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8
+#EXTINF:-1 tvg-name="ZB Cartoon" group-title="Kids",ZB Cartoon
+https://server.zillarbarta.com/zbmusic/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="ZB Cartoon" group-title="Kids",ZB Cartoon
+https://server.zillarbarta.com/ZBCINEMA/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Channel I" group-title="Live TV",Channel I
+https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
+#EXTINF:-1 tvg-name="Etv" group-title="Live TV",Etv
+
+#EXTINF:-1 tvg-name="DBC News HD" group-title="Live TV",DBC News HD
+https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
+#EXTINF:-1 tvg-name="ATN News HD" group-title="Live TV",ATN News HD
+https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
+#EXTINF:-1 tvg-name="Ptv Sports" group-title="Live TV",Ptv Sports
+https://tvsen7.aynascope.net/zY3hJ7pQ2vM5gD8s/index.m3u8
+#EXTINF:-1 tvg-name="Bein Sports 1" group-title="Live TV",Bein Sports 1
+https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8
+#EXTINF:-1 tvg-name="Bleav" group-title="Live TV",Bleav
+https://linear-493.frequency.stream/dist/glewedtv/493/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-name="The weather channel" group-title="Live TV",The weather channel
+https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
+#EXTINF:-1 tvg-name="Sports TV" group-title="Live TV",Sports TV
+https://cdn-6.pishow.tv/live/13/master.m3u8
+#EXTINF:-1 tvg-name="Ntv HD" group-title="Live TV",Ntv HD
+https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
+#EXTINF:-1 tvg-name="Banglavision HD" group-title="Live TV",Banglavision HD
+https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8
+#EXTINF:-1 tvg-name="RTV HD" group-title="Live TV",RTV HD
+https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8
+#EXTINF:-1 tvg-name="ATN Bangla HD" group-title="Live TV",ATN Bangla HD
+https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
+#EXTINF:-1 tvg-name="Desh TV HD" group-title="Live TV",Desh TV HD
+https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
+#EXTINF:-1 tvg-name="Boishakhi tv HD" group-title="Live TV",Boishakhi tv HD
+https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
+#EXTINF:-1 tvg-name="Channel 9 HD" group-title="Live TV",Channel 9 HD
+https://tvsen6.aynaott.com/kajlsd57jnkdf/index.m3u8
+#EXTINF:-1 tvg-name="Asian Tv" group-title="Live TV",Asian Tv
+https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8
+#EXTINF:-1 tvg-name="SATV HD" group-title="Live TV",SATV HD
+https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
+#EXTINF:-1 tvg-name="Bangla Tv HD" group-title="Live TV",Bangla Tv HD
+https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
+#EXTINF:-1 tvg-name="Mohona tv HD" group-title="Live TV",Mohona tv HD
+https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8
+#EXTINF:-1 tvg-name="Nexus Television HD" group-title="Live TV",Nexus Television HD
+https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
+#EXTINF:-1 tvg-name="Bijoy tv" group-title="Live TV",Bijoy tv
+https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
+#EXTINF:-1 tvg-name="Global TV HD" group-title="Live TV",Global TV HD
+https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
+#EXTINF:-1 tvg-name="My TV HD" group-title="Live TV",My TV HD
+https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
+#EXTINF:-1 tvg-name="Ananda TV HD" group-title="Live TV",Ananda TV HD
+https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
+#EXTINF:-1 tvg-name="BTV News HD" group-title="Live TV",BTV News HD
+https://tvsen6.aynaott.com/AQLYTPfXtjm5x7zj7AsM/index.m3u8
+#EXTINF:-1 tvg-name="BTV Chattogram" group-title="Live TV",BTV Chattogram
+https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
+#EXTINF:-1 tvg-name="BTV News HD" group-title="Live TV",BTV News HD
+https://tvsen6.aynaott.com/opREbXLqJ2HFYPCXTJBa/index.m3u8
+#EXTINF:-1 tvg-name="Ruposhi Bangla TV" group-title="Live TV",Ruposhi Bangla TV
+https://tvsen6.aynaott.com/a4L7Tcqv/index.m3u8
+#EXTINF:-1 tvg-name="Sangeet bangla (Mobile Only)" group-title="Live TV",Sangeet bangla (Mobile Only)
+https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
+#EXTINF:-1 tvg-name="CNN Live" group-title="Live TV",CNN Live
+https://tvsen6.aynaott.com/cnn/index.m3u8
+#EXTINF:-1 tvg-name="Al jajeera" group-title="Live TV",Al jajeera
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-name="Somoy TV" group-title="Live TV",Somoy TV
+https://tvsen7.aynaott.com/Sports4/index.m3u8
+#EXTINF:-1 tvg-name="BTV News" group-title="Live TV",BTV News
+https://tvsen6.aynaott.com/tV8mB2zP7rX4kL1w/index.m3u8
+#EXTINF:-1 tvg-name="Abnurdu" group-title="Live TV",Abnurdu
+https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
+#EXTINF:-1 tvg-name="India today" group-title="Live TV",India today
+https://feeds.intoday.in/hltapps/api/master.m3u8
+#EXTINF:-1 tvg-name="R Bangla Hindi" group-title="Live TV",R Bangla Hindi
+https://tvsen6.aynaott.com/faGd3tuq/index.m3u8
+#EXTINF:-1 tvg-name="News India" group-title="Live TV",News India
+https://tvsen6.aynaott.com/TaVfw58T/index.m3u8
+#EXTINF:-1 tvg-name="Accu weather" group-title="Live TV",Accu weather
+https://amg00684-accuweather-accuweather-plex-jbd2s.amagi.tv/playlist/amg00684-accuweather-accuweather-plex/playlist.m3u8
+#EXTINF:-1 tvg-name="fox weather" group-title="Live TV",fox weather
+https://247wlive.foxweather.com/stream/index.m3u8
+#EXTINF:-1 tvg-name="Weather spy" group-title="Live TV",Weather spy
+https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="trt world HD" group-title="Live TV",trt world HD
+https://tvsen7.aynaott.com/TRTWorldHD/index.m3u8
+#EXTINF:-1 tvg-name="wison TV" group-title="Live TV",wison TV
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:-1 tvg-name="Fifa+" group-title="Live TV",Fifa+
+https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-name="Enter 10 Bangla" group-title="Live TV",Enter 10 Bangla
+https://live-bangla.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-name="Zee 24 Ghonta" group-title="Live TV",Zee 24 Ghonta
+https://tvsen6.aynaott.com/DpPnXP9r/index.m3u8
+#EXTINF:-1 tvg-name="Talk Sports" group-title="Live TV",Talk Sports
+https://tvsen6.aynaott.com/talkSPORT/index.m3u8
+#EXTINF:-1 tvg-name="Hindi Movies" group-title="Live TV",Hindi Movies
+https://vods2.aynaott.com/hindimovies/index.m3u8
+#EXTINF:-1 tvg-name="Republic Bangla" group-title="Live TV",Republic Bangla
+https://tvsen5.aynaott.com/qRHda6ax/index.m3u8
+#EXTINF:-1 tvg-name="Goldmines Bollywood" group-title="Live TV",Goldmines Bollywood
+https://tvsen6.aynaott.com/55xNrLdf/index.m3u8
+#EXTINF:-1 tvg-name="Durdorshon" group-title="Live TV",Durdorshon
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
+#EXTINF:-1 tvg-name="Calcutta news" group-title="Live TV",Calcutta news
+https://tvsen6.aynaott.com/kolkatatv/index.m3u8
+#EXTINF:-1 tvg-name="Goal TV" group-title="Live TV",Goal TV
+https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
+#EXTINF:-1 tvg-name="EV9 Bangla" group-title="Live TV",EV9 Bangla
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-name="Madani TV" group-title="Live TV",Madani TV
+https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
+#EXTINF:-1 tvg-name="Sports One" group-title="Live TV",Sports One
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Zee Bangla " group-title="Zee bangla ",Zee Bangla 
+https://s3.itcnbd.live/channel/5ddddd6f407f0574.m3u8
+
+
+
+
+https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8
+#EXTINF:-1 tvg-name="Deepto Tv" group-title="Live TV",Deepto Tv
+https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
+#EXTINF:-1 tvg-name="Ekattor tv HD" group-title="Live TV",Ekattor tv HD
+https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
+#EXTINF:-1 tvg-name="Jamuna TV" group-title="Live TV",Jamuna TV
+https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8
+#EXTINF:-1 tvg-name="News 24 Hd" group-title="Live TV",News 24 Hd
+https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
+#EXTINF:-1 tvg-name="Channel 24 Hd" group-title="Live TV",Channel 24 Hd
+https://tvsen6.aynaott.com/YrVDF8gu/index.m3u8
+
+
+
+
+
 #EXTINF:-1 tvg-id="b1lz" tvg-chno="1" tvg-logo="https://bdixbd.net/logos/Unite8%20SD1.jpg?v=1796453448635" group-title="💠WIFI 💠",Unite8 SD1
 https://bdixbd.net/play/b1lz/index.m3u8?token=GBRw8054UZCGuq3x
 #EXTINF:-1 tvg-id="b3gz" tvg-chno="2" tvg-logo="https://bdixbd.net/logos/PTV-SPORTS-HD.png?v=1796144504633" group-title="💠WIFI 💠",PTV-SPORTS-HD
@@ -715,79 +1209,6 @@ http://172.19.17.34:80/live/1234/1234/87.m3u8
 
 
 
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports1.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-1
-http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
-
-http://103.151.60.162:2122/play/bnqe/web.m3u8?device=web-bnnyy0gb&token=w.1796525592.TNhwckLeBYB6LOJEWHk1o3
-
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-2
-http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports3.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-3
-http://103.114.11.37:8081/Star-sports-3/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starselect1.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-select-1
-http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starselect2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-select-2
-http://103.114.11.37:8081/Star-select-2/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonysports2.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony-sports-2
-http://103.114.11.37:8081/Sony-sports-2/index.m3u8?token=sboc
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonysports3.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony-sports-3
-http://103.114.11.37:8081/Sony-sports-3/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonyaath.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony 8
-http://103.114.11.37:8081/Sony-8/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starjalsha.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Jalsha
-http://103.114.11.37:8081/Star-Jalsha/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colorsbangla.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Colors bangla
-http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colorsbanglacinema.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Colors Bangla Cinema
-http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/jalshamovies.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Jalsha MOVIES
-http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starplus.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Plus HD
-http://103.114.11.37:8081/Star-Plus-HD/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/colors-hd.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Colors HD
-http://103.114.11.37:8081/Colors-HD/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/star-gold.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Gold
-http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starmovies.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Movies HD
-http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox
-#EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starmoviesselect.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Movies Select
-http://103.114.11.37:8081/Star-movies-select/index.m3u8?token=sbox
-
-#EXTINF:-1 ,Maasranga
-http://103.114.11.37:8081/Maasranga/index.m3u8?token=sbox
-#EXTINF:-1 ,Zee Bangla
-http://103.114.11.37:8081/ZEE-Bangla/index.m3u8?token=sbox
-#EXTINF:-1 ,Zee Cinema HD
-http://103.114.11.37:8081/Z-Cinema/index.m3u8?token=sbox
-#EXTINF:-1 , Duronto
-http://103.114.11.37:8081/Duronto/index.m3u8?token=sbox
-#EXTINF:-1 ,Enterr10bangla
-http://103.114.11.37:8081/Enterr10bangla/index.m3u8?token=sbox
-#EXTINF:-1 , Star-sports-3
-http://103.114.11.37:8081/Star-sports-3/index.m3u8?token=sbox
-#EXTINF:-1 , TEN SPORTS
-http://103.114.11.37:8081/TEN-SPORTS/index.m3u8?token=sbox
-#EXTINF:-1 , T Sports HD
-http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
-#EXTINF:-1 , Eurosport
-http://103.114.11.37:8081/Eurosport-HD/index.m3u8?token=sbox
-#EXTINF:-1 , Willow
-http://103.114.11.37:8081/Willow-TV/index.m3u8?token=sbox
-#EXTINF:-1 , Sony-sports-2
-http://103.114.11.37:8081/Sony-sports-2/index.m3u8?token=sbox
-#EXTINF:-1 , PTV
-http://103.114.11.37:8081/PTV/index.m3u8?token=sbox
-#EXTINF:-1 , Sony Ten Sports 4 
-http://103.114.11.37:8081/Sony-sports-4/index.m3u8?token=sbox
-#EXTINF:-1 , Unite8-sports-1
-http://103.114.11.37:8081/Unite8-sports-1/index.m3u8?token=sbox
-#EXTINF:-1 , WWE Network
-http://103.114.11.37:8081/WWE-24/7/index.m3u8?token=sbox
-#EXTINF:-1 , Star Gold Select
-http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox
-
-
-
 
 #EXTINF:0,9X JALWA
 http://103.168.8.174:9999/stream/channelid/10403967?profile=pass
@@ -1063,178 +1484,6 @@ http://103.168.8.174:9999/stream/channelid/349686087?profile=pass
 
 
 
-
-#EXTINF:-1 tvg-id="DisneyChannel.in@HD",Disney Channel HD (1080p)
-https://bdix.ottking.top:8082/Disney-HD/index.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/DURANTA%20TV1745043400.png",Duranta TV
-https://bdix.ottking.top:8082/Duronto-TV/index.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="Kids" tvg-logo="http://198.195.239.50/img/channels/SONY%20AATH.png",Sony Aart
-https://bdix.ottking.top:8082/SONY_AAT/index.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/BAL%20BHARAT1745041576.png",Etv Bal Bharat Bangla
-https://bdix.ottking.top:8082/BAL-BHARAT/video.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/SONIC1745041154.png",Sonic Bangla
-https://bdix.ottking.top:8082/SONIC-BANGLA/index.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/NICK1745041451.png",Nick Bangla
-https://bdix.ottking.top:8082/Nick-Bangla/index.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/SONY%20YAY1745045046.png",Sony Yay
-https://bdix.ottking.top:8082/Sony-YAY/index.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/HUNGAMA1745041551.png",Hungama
-https://bdix.ottking.top:8082/Hangama/index.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/SUPER%20HUNGAMA1745044022.png",Super Hunngama
-https://bdix.ottking.top:8082/SUPER-HUNGAMA/video.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/POGO1745041515.png",Pogo
-https://bdix.ottking.top:8082/POGO/index.m3u8?token=ottking_247_7
-#EXTINF:-1,Discovery KIDS
-https://bdix.ottking.top:8082/Discovery-Kids/index.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/CARTOON%20NETWORK1745033414.png",Cartoon Networ HD
-https://bdix.ottking.top:8082/cartoon_network_sd/index.m3u8?token=ottking_247_7
-#EXTINF:-1,Disny-Channel-Hindi
-https://bdix.ottking.top:8082/Disny-Channel-Hindi/video.m3u8?token=ottking_247_7
-
-
-#EXTINF:-1, Islamic tv
-https://bdix.ottking.top:8082/Islamic-TV/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Madani Tv
-https://bdix.ottking.top:8082/MADANI-TV/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Star News
-https://bdix.ottking.top:8082/Star-News/index.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4WwOEQBojotoLpvMF2JhV1MWm9SwWDAj-9DM3mwfkhw&s",LTv
-http://138.252.145.236:8082/LTV/index.m3u8
-#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kO8uM2Iwy-Ydtu6i3Gsku6Q2dskadTbtOUIEZ7BvGdNWQ=s900-c-k-c0x00ffffff-no-rj",GAAN BANGLA
-https://bdix.ottking.top:8082/gaan_bangla_tv/index.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzBFxNLxCVm42e70gZrnyPMtqQ3piIxLnst-pNg7QZ-VnhzqA83dsxumwtFhBw77Pwf-YntlyB86rQWqIdoIrxe5Oe5aoMKS6lqjhFFL47Aql1u5UUs8dhquSy8dIko7xmfKwo61hWPKX0w6L80OTZQSWg7JTAVhBjZn2MS_B8V9K6EGv-500KIDb054e/s1434/sami%20logo%205.jpeg",Sami TV
-https://bdix.ottking.top:8082/Sami-TV/tracks-v1a1/mono.m3u8?token=Sami-TV
-#EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://ltv.com.lb/static/media/LTV-logo_Approved04-1-1536x1411.d7ea77f48eb8047fe322.png",LTv
-https://cdn.streamlane.tv/hls/ltv/master.m3u8
-#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4WwOEQBojotoLpvMF2JhV1MWm9SwWDAj-9DM3mwfkhw&s", Ltv
-https://bdix.ottking.top:8082/LTV/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Ltv-Waz-24/7
-https://bdix.ottking.top:8082/Ltv-Waz-24/7/index.m3u8?token=ottking_247_7
-#EXTINF:-1, Channel 1
-https://bdix.ottking.top:8082/Channel-1/video.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="Bangladesh" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/08/Prime-Tv-Jagobd.png",Prime tv
-https://bdix.ottking.top:8082/Prime-TV/video.m3u8?token=ottking_247_7
-#EXTINF:-1, OTT-KING-TV-music
-https://bdix.ottking.top:8082/OTT-KING-TV-music/video.m3u8?token=ottking_247_7
-#EXTINF:-1,WWe
-https://bdix.ottking.top:8082/WWe/video.m3u8?token=ottking_247_7
-#EXTINF:-1,Zee Bangla HD
-https://bdix.ottking.top:8082/ZEE-BANGLA-HD/index.m3u8?token=ottking_247_7
-#EXTINF:-1, Lotus
-https://bdix.ottking.top:8082/LOTUS-TV/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Sun bangla
-https://d1iwj24qiokrul.cloudfront.net/live/media/Sun_Bangla_HD/hls_fta/Sun_Bangla_HD.m3u8
-#EXTINF:-1, Mnx
-https://bdix.ottking.top:8082/MNX-HD/index.m3u8?token=ottking_247_7
-#EXTINF:-1, sony max 1
-https://bdix.ottking.top:8082/Sony-Max-1/index.m3u8?token=ottking_247_7
-#EXTINF:-1, sonyAath
-https://bdix.ottking.top:8082/SONY_AAT/index.m3u8?token=ottking_247_7
-#EXTINF:-1, jalshaMovies
-https://bdix.ottking.top:8082/Jalsha_movies/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Colors Bangla
-https://bdix.ottking.top:8082/Colors-Bangla-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Sangeet Bangla
-https://bdix.ottking.top:8082/Sangeet-bangla/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Nagorik_TV
-https://bdix.ottking.top:8082/NAGORIK-TV/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Zee-Bangla-Cinema
-https://bdix.ottking.top:8082/Zee-Bangla-Cinema/video.m3u8?token=ottking_247_7
-#EXTINF:-1, COLORS-BANGLA-CINEMA
-https://bdix.ottking.top:8082/COLORS-BANGLA-CINEMA/video.m3u8?token=ottking_247_7
-#EXTINF:-1, sony_max_hd
-https://bdix.ottking.top:8082/sony_max_hd/video.m3u8?token=ottking_247_7
-#EXTINF:-1, STAR-GOLD-SELECT-HD
-https://bdix.ottking.top:8082/STAR-GOLD-SELECT-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Zee-Action
-https://bdix.ottking.top:8082/Zee-Action/video.m3u8?token=ottking_247_7
-#EXTINF:-1, SONY-SAB
-https://bdix.ottking.top:8082/SONY-SAB/video.m3u8?token=ottking_247_7
-#EXTINF:-1, STAR-PLUS-HD
-https://bdix.ottking.top:8082/STAR-PLUS-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, COLORS-HD
-https://bdix.ottking.top:8082/COLORS-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, COLORS-CINEPLEX-HD
-https://bdix.ottking.top:8082/COLORS-CINEPLEX-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, sonyentertainmnt_hd
-https://bdix.ottking.top:8082/sonyentertainmnt_hd/video.m3u8?token=ottking_247_7
-#EXTINF:-1, And-TV-hindi
-https://bdix.ottking.top:8082/And-TV-hindi/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Zee-Anmol
-https://bdix.ottking.top:8082/Zee-Anmol/video.m3u8?token=ottking_247_7
-#EXTINF:-1, ZEE-TV-HD
-https://bdix.ottking.top:8082/ZEE-TV-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Zee-Cafe
-https://bdix.ottking.top:8082/Zee-Cafe/video.m3u8?token=ottking_247_7
-#EXTINF:-1, MN-PLUS
-https://bdix.ottking.top:8082/MN-PLUS/video.m3u8?token=ottking_247_7
-#EXTINF:-1, SONY-MAX-2
-https://bdix.ottking.top:8082/SONY-MAX-2/video.m3u8?token=ottking_247_7
-#EXTINF:-1, SONY-BBC-EARTH-HD
-https://bdix.ottking.top:8082/SONY-BBC-EARTH-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, SONY-PIX-HD
-https://bdix.ottking.top:8082/SONY-PIX-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Star-Bharat
-https://bdix.ottking.top:8082/Star-Bharat/video.m3u8?token=ottking_247_7
-#EXTINF:-1, TLC
-https://bdix.ottking.top:8082/TLC/video.m3u8?token=ottking_247_7
-#EXTINF:-1, ANIMAL-PLANET-HD
-https://bdix.ottking.top:8082/ANIMAL-PLANET-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Discovery-Science
-https://bdix.ottking.top:8082/Discovery-Science/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Discovery-Turbo
-https://bdix.ottking.top:8082/Discovery-Turbo/video.m3u8?token=ottking_247_7
-#EXTINF:-1, NATGEO-HD
-https://bdix.ottking.top:8082/NATGEO-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, discovery-bangla
-https://bdix.ottking.top:8082/discovery-bangla/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Willow-TV
-https://bdix.ottking.top:8082/Willow-TV/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Ten-Cricket
-https://bdix.ottking.top:8082/Ten-Cricket/video.m3u8?token=ottking_247_7
-#EXTINF:-1, STAR-SPORTS-2-HD
-https://bdix.ottking.top:8082/STAR-SPORTS-2-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, STAR-SPORTS-SELECT-2-HD
-https://bdix.ottking.top:8082/STAR-SPORTS-SELECT-2-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, SONY-SPORTS-3
-https://bdix.ottking.top:8082/SONY-SPORTS-3/video.m3u8?token=ottking_247_7
-#EXTINF:-1, sony_sports_1_hd
-https://bdix.ottking.top:8082/sony_sports_1_hd/video.m3u8?token=ottking_247_7
-#EXTINF:-1, STAR-GOLD-2-HD
-https://bdix.ottking.top:8082/STAR-GOLD-2-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, STAR-GOLD-HD
-https://bdix.ottking.top:8082/STAR-GOLD-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, MTV
-https://bdix.ottking.top:8082/MTV/video.m3u8?token=ottking_247_7
-#EXTINF:-1, ZING
-https://bdix.ottking.top:8082/ZING/video.m3u8?token=ottking_247_7
-#EXTINF:-1, STAR-MOVIES-HD
-https://bdix.ottking.top:8082/STAR-MOVIES-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, STAR-MOVIES-SELECT-HD
-https://bdix.ottking.top:8082/STAR-MOVIES-SELECT-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, MOVIES-NOW-HD
-https://bdix.ottking.top:8082/MOVIES-NOW-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, ROMEDY-NOW
-https://bdix.ottking.top:8082/ROMEDY-NOW/video.m3u8?token=ottking_247_7
-#EXTINF:-1, LOVE-NATURE
-https://bdix.ottking.top:8082/LOVE-NATURE/video.m3u8?token=ottking_247_7
-#EXTINF:-1, NATGEO WILD HD
-https://bdix.ottking.top:8082/NATGEO-WILD-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, HISTORY TV
-https://bdix.ottking.top:8082/HISTORY-TV-18-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, Music India
-https://bdix.ottking.top:8082/Music-India/video.m3u8?token=ottking_247_7
-#EXTINF:-1, AXN HD
-https://bdix.ottking.top:8082/AXN-HD/video.m3u8?token=ottking_247_7
-#EXTINF:-1, 9XM MUSIC
-https://bdix.ottking.top:8082/9XM-MUSIC/video.m3u8?token=ottking_247_7
-
-
-https://bdstream.bdstreamhubiptv.workers.dev/Nagorik_Tv.m3u8
-
-#EXTINF:-1 group-title="💠WIFI💠" tvg-logo="",Bein 1
-https://s3.itcnbd.live/server-5/stream/aW1nL3BsYXkucGhwP3N0cmVhbT0xMDE.m3u8
-FjZjlkZjJiMzVmNGMzYTIxMDE1NjY1ZWUxODA3ZGFhNzY0OS1mYTNhZTIwNWY2NDk2ZDhkODdmN2JkY2QtMTc5NTE3Njc0NS0xNzk1MTY1OTQ1JnJlbW90ZT1ub19jaGVja19pcA.m3u8
 
 
 
@@ -1957,247 +2206,6 @@ https://amg00718-outdoorchannela-outdoortvnz-samsungnz-lylq4.amagi.tv/ts-eu-w1-n
 
 
 
-#EXTINF:-1 group-title="💠WIFI💠" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg?utm_source=chatgpt.com",Matribhumi 
-http://27.124.71.27/T-Sports/index.m3u8
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-name="NK" group-title="Indian Bangla News",NK
-https://amg01218-republictvfast-amg01218c1-samsung-in-1918.playouts.now.amagi.tv/playlist/amg01218-republictvfast-rbangla-samsungin/playlist.m3u8
-
-
-#EXTINF:-1 tvg-name="Mr Bean Animated" group-title="CARTOON Drama",Mr Bean Animated
-https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
-#EXTINF:-1 tvg-name="RT NEWS USA" group-title="NEWS INTERNASIONAL",RT NEWS USA
-https://rt-glb.rttv.com/live/rtnews/playlist.m3u8?v=1
-#EXTINF:-1 tvg-name="DW English" group-title="NEWS INTERNASIONAL",DW English
-https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8?v=1
-#EXTINF:-1 tvg-name="Kolkata TV" group-title="Indian Bangla News",Kolkata TV
-https://cdn.ottlive.co.in/kolkatatv/index.m3u8
-#EXTINF:-1 tvg-name="RTNEWS GLOBAL" group-title="NEWS INTERNASIONAL",RTNEWS GLOBAL
-https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8?v=1
-#EXTINF:-1 tvg-name="B4U Kadak" group-title="Hindi Movies",B4U Kadak
-https://cdn-2.pishow.tv/live/227/master.m3u8
-
-
-
-#EXTINF:-1 tvg-name="Deepto TV" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Deepto TV
-https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
-#EXTINF:-1 tvg-name="Jago News 24" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Jago News 24
-https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Green TV" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Green TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/chunks.m3u8
-#EXTINF:-1 tvg-name="Iqra Bangla" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Iqra Bangla
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8
-#EXTINF:-1 tvg-name="Ekhon" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Ekhon
-https://stream.ottplus.live/live/ekhon_tv_abr/index.m3u8
-#EXTINF:-1 tvg-name="Nexus" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Nexus
-https://stream.ottplus.live/live/nexus_tv_abr/index.m3u8
-#EXTINF:-1 tvg-name="Mohona Tv" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Mohona Tv
-https://stream.ottplus.live/live/mohona_tv_abr/index.m3u8
-#EXTINF:-1 tvg-name="Bijoy Tv" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Bijoy Tv
-https://stream.ottplus.live/live/bijoy_tv_abr/index.m3u8
-#EXTINF:-1 tvg-name="Zee Bangla HD" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Zee Bangla HD
-https://stream.ottplus.bd/live/zee_bangla_abr/live/zee_bangla_720/chunks.m3u8
-#EXTINF:-1 tvg-name="Sony Aath" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Aath
-https://stream.ottplus.live/live/sony_aath_abr/index.m3u8
-#EXTINF:-1 tvg-name="Zee Bangla Cinema" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Zee Bangla Cinema
-https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/master2.m3u8
-#EXTINF:-1 tvg-name="& Tv" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",& Tv
-https://stream.ottplus.live/live/and_tv_hd_abr/index.m3u8
-#EXTINF:-1 tvg-name="& Picture" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",& Picture
-https://stream.ottplus.bd/live/and_picture_hd_abr/index.m3u8
-#EXTINF:-1 tvg-name="Zee Tv" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Zee Tv
-https://stream.ottplus.live/live/zee_tv_hd_abr/index.m3u8
-#EXTINF:-1 tvg-name="Zee Cinema HD" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Zee Cinema HD
-https://stream.ottplus.live/live/zee_cinema_hd_abr/index.m3u8
-#EXTINF:-1 tvg-name="Zee Bollywood" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Zee Bollywood
-https://stream.ottplus.live/live/zee_bollywood_abr/index.m3u8
-#EXTINF:-1 tvg-name="HUM TV" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",HUM TV
-https://stream.ottplus.live/live/hum_tv_abr/index.m3u8
-#EXTINF:-1 tvg-name="Sony Television" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Television
-https://stream.ottplus.live/live/sony_ent_sd_abr/index.m3u8
-#EXTINF:-1 tvg-name="Sony Television HD" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Television HD
-https://stream.ottplus.live/live/sony_ent_hd_abr/index.m3u8
-#EXTINF:-1 tvg-name="Sony Max HD" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Max HD
-https://stream.ottplus.bd/live/max_hd_abr/live/max_hd_720/chunks.m3u8
-#EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Max 2
-https://stream.ottplus.bd/live/max_2_abr/live/max_2_720/chunks.m3u8
-#EXTINF:-1 tvg-name="Sony Sab HD" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Sony Sab HD
-https://stream.ottplus.bd/live/sub_hd_abr/index.m3u8
-#EXTINF:-1 tvg-name="Discovery Kids" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Discovery Kids
-https://stream.ottplus.live/live/discovery_kids_abr/index.m3u8
-#EXTINF:-1 tvg-name="Pogo" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Pogo
-https://stream.ottplus.live/live/pogo_sd_abr/index.m3u8
-#EXTINF:-1 tvg-name="Zoom" tvg-logo="https://imgur.com/79g2kMA.png" group-title="Live TV",Zoom
-https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-#EXTINF:-1 tvg-name="Music India" tvg-logo="https://i.postimg.cc/k58BGR2j/Music-India.webp" group-title="Music",Music India
-https://cdn-2.pishow.tv/live/226/master.m3u8
-#EXTINF:-1 tvg-name="GOpal bhar" tvg-logo="https://i.pinimg.com/474x/2a/bf/aa/2abfaa1ca167aacc7822de45c7558226.jpg" group-title="Kids",GOpal bhar
-https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8
-#EXTINF:-1 tvg-name="Sangeet Bangla" tvg-logo="https://tvpro.techeasylife.com/#EXTINF:-1%20tvg-name=" group-title="Music",Sangeet Bangla
-https://cdn-4.pishow.tv/live/1143/master.m3u8
-#EXTINF:-1 tvg-name="RTV" tvg-logo="https://i.postimg.cc/KvyttBcz/RTV-(400x400).jpg" group-title="Entertainment",RTV
-https://tvsen5.aynaott.com/RtvHD/index.m3u8
-#EXTINF:-1 tvg-name="T Sports" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Sports",T Sports
-https://tvsen5.aynaott.com/TnMn5kZz8aLm/index.m3u8
-#EXTINF:-1 tvg-name="Ananda TV" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Entertainment",Ananda TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="G TV" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Entertainment",G TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Iran News" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="International",Iran News
-https://dev-live.livetvstream.co.uk/LS-63503-4/chunklist_b1196000.m3u8
-#EXTINF:-1 tvg-name="Anime" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Kids",Anime
-https://live20.bozztv.com/giatvplayout7/giatv-209624/index.m3u8
-#EXTINF:-1 tvg-name="Peace TV" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="International",Peace TV
-https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8?sid=s7AaNdTzDE2912wNcPLejQ
-#EXTINF:-1 tvg-name="Travel XP " tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Adventure",Travel XP 
-https://travelxp-travelxp-1-nz.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Travel XP " tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Adventure",Travel XP 
-https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Joo music" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Entertainment",Joo music
-https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Sony aath" tvg-logo="https://i.postimg.cc/q7dfTm4G/download-(3).jpg" group-title="Entertainment",Sony aath
-https://s2.itcnbd.live/server-2/stream/sonyaath.m3u8
-#EXTINF:-1 tvg-name="Somoy TV" tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/03d33e123989497.Y3JvcCw5MDAsNzAzLDAsOTg.jpg" group-title="Entertainment",Somoy TV
-https://s1.itcnbd.live/somoy/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Star jalsha" tvg-logo="https://i.pinimg.com/1200x/fb/81/ea/fb81ea77d70e3e57ce09ef50bd91710a.jpg" group-title="Entertainment",Star jalsha
-https://s3.itcnbd.live/server-4/stream/aHR0cDovLzE3Mi4xOS4xNy4yMzA6ODA5MC9obHMvU3RhckphbHNoYUhELm0zdTg.m3u8
-#EXTINF:-1 tvg-name="Ekhon TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/08/ekhontv.jpg" group-title="Live TV",Ekhon TV
-https://tvsen6.aynaott.com/fbgZV3X17hwWcyfZ4pdb/index.m3u8
-#EXTINF:-1 tvg-name="ZB Cartoon" group-title="Kids",ZB Cartoon
-https://server.zillarbarta.com/zbmusic/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="ZB Cartoon" group-title="Kids",ZB Cartoon
-https://server.zillarbarta.com/ZBCINEMA/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Channel I" group-title="Live TV",Channel I
-https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
-#EXTINF:-1 tvg-name="Etv" group-title="Live TV",Etv
-https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8
-#EXTINF:-1 tvg-name="Deepto Tv" group-title="Live TV",Deepto Tv
-https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
-#EXTINF:-1 tvg-name="Ekattor tv HD" group-title="Live TV",Ekattor tv HD
-https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
-#EXTINF:-1 tvg-name="Jamuna TV" group-title="Live TV",Jamuna TV
-https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8
-#EXTINF:-1 tvg-name="News 24 Hd" group-title="Live TV",News 24 Hd
-https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
-#EXTINF:-1 tvg-name="Channel 24 Hd" group-title="Live TV",Channel 24 Hd
-https://tvsen6.aynaott.com/YrVDF8gu/index.m3u8
-#EXTINF:-1 tvg-name="DBC News HD" group-title="Live TV",DBC News HD
-https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
-#EXTINF:-1 tvg-name="ATN News HD" group-title="Live TV",ATN News HD
-https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
-#EXTINF:-1 tvg-name="Ptv Sports" group-title="Live TV",Ptv Sports
-https://tvsen7.aynascope.net/zY3hJ7pQ2vM5gD8s/index.m3u8
-#EXTINF:-1 tvg-name="Bein Sports 1" group-title="Live TV",Bein Sports 1
-https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8
-#EXTINF:-1 tvg-name="Bleav" group-title="Live TV",Bleav
-https://linear-493.frequency.stream/dist/glewedtv/493/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-name="The weather channel" group-title="Live TV",The weather channel
-https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
-#EXTINF:-1 tvg-name="Sports TV" group-title="Live TV",Sports TV
-https://cdn-6.pishow.tv/live/13/master.m3u8
-#EXTINF:-1 tvg-name="Ntv HD" group-title="Live TV",Ntv HD
-https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
-#EXTINF:-1 tvg-name="Banglavision HD" group-title="Live TV",Banglavision HD
-https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8
-#EXTINF:-1 tvg-name="RTV HD" group-title="Live TV",RTV HD
-https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8
-#EXTINF:-1 tvg-name="ATN Bangla HD" group-title="Live TV",ATN Bangla HD
-https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
-#EXTINF:-1 tvg-name="Desh TV HD" group-title="Live TV",Desh TV HD
-https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
-#EXTINF:-1 tvg-name="Boishakhi tv HD" group-title="Live TV",Boishakhi tv HD
-https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
-#EXTINF:-1 tvg-name="Channel 9 HD" group-title="Live TV",Channel 9 HD
-https://tvsen6.aynaott.com/kajlsd57jnkdf/index.m3u8
-#EXTINF:-1 tvg-name="Asian Tv" group-title="Live TV",Asian Tv
-https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8
-#EXTINF:-1 tvg-name="SATV HD" group-title="Live TV",SATV HD
-https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
-#EXTINF:-1 tvg-name="Bangla Tv HD" group-title="Live TV",Bangla Tv HD
-https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
-#EXTINF:-1 tvg-name="Mohona tv HD" group-title="Live TV",Mohona tv HD
-https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8
-#EXTINF:-1 tvg-name="Nexus Television HD" group-title="Live TV",Nexus Television HD
-https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
-#EXTINF:-1 tvg-name="Bijoy tv" group-title="Live TV",Bijoy tv
-https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
-#EXTINF:-1 tvg-name="Global TV HD" group-title="Live TV",Global TV HD
-https://tvsen6.aynaott.com/y0q9eFAuquAtvTxRzUHq/index.m3u8
-#EXTINF:-1 tvg-name="My TV HD" group-title="Live TV",My TV HD
-https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
-#EXTINF:-1 tvg-name="Ananda TV HD" group-title="Live TV",Ananda TV HD
-https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
-#EXTINF:-1 tvg-name="BTV News HD" group-title="Live TV",BTV News HD
-https://tvsen6.aynaott.com/AQLYTPfXtjm5x7zj7AsM/index.m3u8
-#EXTINF:-1 tvg-name="BTV Chattogram" group-title="Live TV",BTV Chattogram
-https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
-#EXTINF:-1 tvg-name="BTV News HD" group-title="Live TV",BTV News HD
-https://tvsen6.aynaott.com/opREbXLqJ2HFYPCXTJBa/index.m3u8
-#EXTINF:-1 tvg-name="Ruposhi Bangla TV" group-title="Live TV",Ruposhi Bangla TV
-https://tvsen6.aynaott.com/a4L7Tcqv/index.m3u8
-#EXTINF:-1 tvg-name="Sangeet bangla (Mobile Only)" group-title="Live TV",Sangeet bangla (Mobile Only)
-https://tvsen6.aynaott.com/hT5jHczt/index.m3u8
-#EXTINF:-1 tvg-name="CNN Live" group-title="Live TV",CNN Live
-https://tvsen6.aynaott.com/cnn/index.m3u8
-#EXTINF:-1 tvg-name="Al jajeera" group-title="Live TV",Al jajeera
-https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-#EXTINF:-1 tvg-name="Somoy TV" group-title="Live TV",Somoy TV
-https://tvsen7.aynaott.com/Sports4/index.m3u8
-#EXTINF:-1 tvg-name="BTV News" group-title="Live TV",BTV News
-https://tvsen6.aynaott.com/tV8mB2zP7rX4kL1w/index.m3u8
-#EXTINF:-1 tvg-name="Abnurdu" group-title="Live TV",Abnurdu
-https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
-#EXTINF:-1 tvg-name="India today" group-title="Live TV",India today
-https://feeds.intoday.in/hltapps/api/master.m3u8
-#EXTINF:-1 tvg-name="R Bangla Hindi" group-title="Live TV",R Bangla Hindi
-https://tvsen6.aynaott.com/faGd3tuq/index.m3u8
-#EXTINF:-1 tvg-name="News India" group-title="Live TV",News India
-https://tvsen6.aynaott.com/TaVfw58T/index.m3u8
-#EXTINF:-1 tvg-name="Accu weather" group-title="Live TV",Accu weather
-https://amg00684-accuweather-accuweather-plex-jbd2s.amagi.tv/playlist/amg00684-accuweather-accuweather-plex/playlist.m3u8
-#EXTINF:-1 tvg-name="fox weather" group-title="Live TV",fox weather
-https://247wlive.foxweather.com/stream/index.m3u8
-#EXTINF:-1 tvg-name="Weather spy" group-title="Live TV",Weather spy
-https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="trt world HD" group-title="Live TV",trt world HD
-https://tvsen7.aynaott.com/TRTWorldHD/index.m3u8
-#EXTINF:-1 tvg-name="wison TV" group-title="Live TV",wison TV
-https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-#EXTINF:-1 tvg-name="Fifa+" group-title="Live TV",Fifa+
-https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-name="Enter 10 Bangla" group-title="Live TV",Enter 10 Bangla
-https://live-bangla.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-name="Zee 24 Ghonta" group-title="Live TV",Zee 24 Ghonta
-https://tvsen6.aynaott.com/DpPnXP9r/index.m3u8
-#EXTINF:-1 tvg-name="Talk Sports" group-title="Live TV",Talk Sports
-https://tvsen6.aynaott.com/talkSPORT/index.m3u8
-#EXTINF:-1 tvg-name="Hindi Movies" group-title="Live TV",Hindi Movies
-https://vods2.aynaott.com/hindimovies/index.m3u8
-#EXTINF:-1 tvg-name="Republic Bangla" group-title="Live TV",Republic Bangla
-https://tvsen5.aynaott.com/qRHda6ax/index.m3u8
-#EXTINF:-1 tvg-name="Goldmines Bollywood" group-title="Live TV",Goldmines Bollywood
-https://tvsen6.aynaott.com/55xNrLdf/index.m3u8
-#EXTINF:-1 tvg-name="Durdorshon" group-title="Live TV",Durdorshon
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
-#EXTINF:-1 tvg-name="Calcutta news" group-title="Live TV",Calcutta news
-https://tvsen6.aynaott.com/kolkatatv/index.m3u8
-#EXTINF:-1 tvg-name="Goal TV" group-title="Live TV",Goal TV
-https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
-#EXTINF:-1 tvg-name="EV9 Bangla" group-title="Live TV",EV9 Bangla
-https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-name="Madani TV" group-title="Live TV",Madani TV
-https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
-#EXTINF:-1 tvg-name="Sports One" group-title="Live TV",Sports One
-https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
-#EXTINF:-1 tvg-name="Zee Bangla " group-title="Zee bangla ",Zee Bangla 
-https://s3.itcnbd.live/channel/5ddddd6f407f0574.m3u8
 
 
 
