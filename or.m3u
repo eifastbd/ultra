@@ -468,18 +468,11 @@ https://tvsen7.aynaott.com/TRTWorldHD/index.m3u8
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-name="Fifa+" group-title="Live TV",Fifa+
 https://4397879b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWRlX0ZJRkFQbHVzR2VybWFuX0hMUw/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Enter 10 Bangla" group-title="Live TV",Enter 10 Bangla
 https://live-bangla.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-name="Zee 24 Ghonta" group-title="Live TV",Zee 24 Ghonta
-https://tvsen6.aynaott.com/DpPnXP9r/index.m3u8
-#EXTINF:-1 tvg-name="Talk Sports" group-title="Live TV",Talk Sports
-https://tvsen6.aynaott.com/talkSPORT/index.m3u8
 #EXTINF:-1 tvg-name="Hindi Movies" group-title="Live TV",Hindi Movies
 https://vods2.aynaott.com/hindimovies/index.m3u8
-#EXTINF:-1 tvg-name="Republic Bangla" group-title="Live TV",Republic Bangla
-https://tvsen5.aynaott.com/qRHda6ax/index.m3u8
-#EXTINF:-1 tvg-name="Goldmines Bollywood" group-title="Live TV",Goldmines Bollywood
-https://tvsen6.aynaott.com/55xNrLdf/index.m3u8
 #EXTINF:-1 tvg-name="Durdorshon" group-title="Live TV",Durdorshon
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8
 #EXTINF:-1 tvg-name="Calcutta news" group-title="Live TV",Calcutta news
@@ -492,23 +485,9 @@ https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 #EXTINF:-1 tvg-name="Sports One" group-title="Live TV",Sports One
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
-#EXTINF:-1 tvg-name="Zee Bangla " group-title="Zee bangla ",Zee Bangla 
-https://s3.itcnbd.live/channel/5ddddd6f407f0574.m3u8
-
-
-
-
-https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8
 #EXTINF:-1 tvg-name="Deepto Tv" group-title="Live TV",Deepto Tv
 https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
-#EXTINF:-1 tvg-name="Ekattor tv HD" group-title="Live TV",Ekattor tv HD
-https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
-#EXTINF:-1 tvg-name="Jamuna TV" group-title="Live TV",Jamuna TV
-https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8
-#EXTINF:-1 tvg-name="News 24 Hd" group-title="Live TV",News 24 Hd
-https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
-#EXTINF:-1 tvg-name="Channel 24 Hd" group-title="Live TV",Channel 24 Hd
-https://tvsen6.aynaott.com/YrVDF8gu/index.m3u8
+
 
 
 
