@@ -321,8 +321,6 @@ http://live-stream.amarbanglatv.in:8080/hls/amardigital/index.m3u8
 http://live-stream.amarbanglatv.in:8080/hls/montvbangla/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEwj2_BtwEhtsr4bnFEk9Rzc5Hh8u6tFQOYs_n3LEFYQ&s=10" group-title="PRO✅",Home TV
 http://live-stream.amarbanglatv.in:8080/hls/hometv/index.m3u8
-#EXTINF:-1 tvg-logo="https://jazzbaat24bangla.news/uploads/settings/2026/07/1f392c3c7434fb899bc1b151.png" group-title="PRO✅",SCN
-https://padmaonline.duckdns.org:8088/scnbangla/index.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/shows/2025-07-15/2507151796000.jpg?width=300" group-title="PRO✅",Ananda Barta
 https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQztARuqv2B_w37aKjjS1rzPoTPkuzRjTc4hpMO6YgpvA&s=10" group-title="PRO✅",JTV CLASSIC
@@ -347,8 +345,6 @@ http://live.dataplayer.in:8080/live/sunskytv2.m3u8
 http://live.dataplayer.in:8080/live/sunskytv3.m3u8
 #EXTINF:-1 tvg-logo="http://admin.sunskytv.com/thumb/586.png" group-title="PRO✅",Sunsky TV 4 
 http://live.dataplayer.in:8080/live/sunskytv4.m3u8
-#EXTINF:-1 tvg-logo="http://ott.playontv.in:8090/images/wM9PrGmOMl2R1ko2OeeDo0pGI_o2CMvgHszNz1IgfGd0saKvjOizqwrOpZoBqNpp.jpg" group-title="PRO✅",Click2 TV 
-http://live-stream.amarbanglatv.in:8080/hls/click2tv/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8cA9KkN5xowMLeLHmm_hkgs5Kmpw5b7XMen1T4JIx9A&s=10" group-title="PRO✅",Balurghat TV 
 http://94.136.188.21:8000/live/rctvdemo/index.m3u8
 #EXTINF:-1 tvg-logo="https://sanandanews.com/wp-content/uploads/2024/01/Untitled_design-removebg-preview.png" group-title="PRO✅",Sananda News
