@@ -1552,9 +1552,16 @@ https://server.zillarbarta.com/zillarbarta/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="019de785-3bac-72a7-b7ff-9d20d69bb27d" tvg-name="Nat Geo TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_25b786047244481532eb505dfba85580_playmist_nat_geo_tv_400x400.jpg" group-title="English, Channels",Nat Geo TV [PAID]
-https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
-
+#EXTINF:-1 tvg-id="019de785-3bac-72a7-b7ff-9d20d69bb27d" tvg-name="Nat Geo TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_25b786047244481532eb505dfba85580_playmist_nat_geo_tv_400x400.jpg" group-title="PRO✅",Nat Geo BD🦋
+https://bdix.ottking.top:8082/NATGEO-HD/video.m3u8?token=ottking_247_7
+#EXTINF:-1 tvg-id="019de785-3bb1-775b-9c32-aad40ee46faf" tvg-name="Discovery HD" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_e6222cfb0e0f7e22736f3496cc98a897_playmist_discovery_hd_400x400.jpg" group-title="PRO✅",Discovery BD🦋
+https://bdix.ottking.top:8082/discovery-bangla/video.m3u8?token=ottking_247_7
+#EXTINF:-1 tvg-id="019de785-3bb3-70ca-b613-205c5c22da6b" tvg-name="Discovery Science" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b4a182b0d66620e67de189fa25763c3e_playmist_discovery_science400x400.jpg" group-title="PRO✅",Discovery Science🦋
+https://bdix.ottking.top:8082/Discovery-Science/video.m3u8?token=ottking_247_7
+#EXTINF:-1 tvg-id="019de785-3bae-7f5e-a48a-e01313b0913f" tvg-name="Discovery Turbo" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_fc6169a315d90d5bdd68fdfe4e35d2c1_playmist_discovery_turbo_400x400.jpg" group-title="PRO✅",Discovery Turbo🦋
+https://bdix.ottking.top:8082/Discovery-Turbo/video.m3u8?token=ottking_247_7
+#EXTINF:-1 tvg-id="019de785-3bb5-776c-a07f-e00276c4629e" tvg-name="Animal Planet HD" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_a49ebd8c1eabd8e7cc20297a0fda92f5_playmist_animal_planet_hd_400x400.jpg" group-title="PRO✅",Animal Planet🦋
+https://bdix.ottking.top:8082/ANIMAL-PLANET-HD/video.m3u8?token=ottking_247_7
 #EXTINF:-1 tvg-id="22647" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Discovery%20Science.png" group-title="PRO✅",Discovery Science
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fd7754b16f8459f1b3ef2ffac4c2de28:7fbdfce2567136b26042962ca2e46fad
@@ -1579,20 +1586,10 @@ https://login.bheem.tv/bpk-tv/22076/output/index.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8aaf27b53099505a8307b7df2f61b46c:83692149a2e59a8aae8e39ed6a1f6325
 https://login.bheem.tv/bpk-tv/22052/output/index.mpd
-#EXTINF:-1 tvg-id="22052" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/AnimalPlanetHD_Transparent_d36c0ee3-3e3f-4e0c-b3b2-23bfb3c3c2b0.png" group-title="PRO✅",Animal Planet HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8aaf27b53099505a8307b7df2f61b46c:83692149a2e59a8aae8e39ed6a1f6325
-https://login.bheem.tv/bpk-tv/22052/output/index.mpd?
-#EXTINF:-1 tvg-id="22076" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY_HD/images/LOGO_HD/image.png" group-title="PRO✅",Investigation Discovery HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=30da751b70f05b5297d18d0c33c29f0c:86796e309d13495992282149f0957f74
-https://login.bheem.tv/bpk-tv/22076/output/index.mpd?
 #EXTINF:-1 tvg-id="22094" tvg-logo="https://cms.bheem.tv/v1/imageresize/w_1280/h_720/fill/%2Fmount%2Fimages%2Fteplay%2F639323d7e97311c2278a6a40%2Fen%2FLandscape%2FHYiJrwEaaDdMce71680856930.png" group-title="PRO✅",Bheem TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ea072aefcd425db8b131332605228b37:23f613713818e2974f2e6bafc10d5c3d
 https://login.bheem.tv/bpk-tv/22094/output/index.mpd?
-#EXTINF:-1 tvg-name="Discovery Hindi" tvg-logo="https://i.ibb.co/m61hzPR/20240803-101724.png" group-title="PRO✅",Discovery বাংলা🦋
-http://filex.me:8080/live/03098001921RDB/03098001921RDB/911152.ts
 #EXTINF:-1 tvg-id="3451" group-title="PRO✅" tvg-logo="https://tatalogo.pages.dev/130.png",Animal Planet HD
 http://27.124.71.27/Animal_Planet/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Hindi" tvg-logo="https://i.ibb.co/m61hzPR/20240803-101724.png" group-title="PRO✅",Discovery বাংলা🦋
@@ -1605,14 +1602,8 @@ https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4Kp2160.m3u8
 https://english-livebkali.cgtn.com/live/doccgtn_1.m3u8
 #EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/18097/logo/240x240/mobile_logo_297723001673195119.png" group-title="PRO✅",Discovery Pakistan🦋
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/discoverpakistan.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="1252" tvg-chno="405" tvg-name="bbc-earth" tvg-language="HIN" tvg-logo="https://assets.dishhomego.com.np/f_webp group-title="PRO✅",q_85,w_250/dhome/posters/90e71128-272c-4a02-b786-6322848bde60.jpg",BBC Earth🦋
-#EXTVLCOPT:http-user-agent=oxoo/1.3.9.d (Linux;Android 16) ExoPlayerLib/2.14.1
-https://sony.dongobd247.workers.dev/stream.m3u8?id=1000009252|referer=https://playyonogames.in/sliv/stream.m3u8?id=1000009252
 #EXTINF:-1 tvg-id="22c31d4b-491c-4eca-ac07-e9b1f131f5fd" tvg-name="Travel XP" tvg-logo="https://s3.aynaott.com/storage/a676d2f5ddf6e5f978b3d51876dceecf" group-title="PRO✅",Travel XP🦋
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
-#EXTINF:-1 tvg-id="22c31d4b-491c-4eca-ac07-e9b1f131f5fd" tvg-name="Travel XP" tvg-logo="https://s3.aynaott.com/storage/a676d2f5ddf6e5f978b3d51876dceecf" group-title="PRO✅",Travel XP Bangla🦋
-http://filex.me:8080/live/03098001921RDB/03098001921RDB/911156.ts
-
 #EXTINF:-1 tvg-id="ae2febd5-b25c-4977-a117-fc4fadcc44f6" tvg-name="Wild TV" tvg-logo="https://s3.aynaott.com/storage/597c839e577e81813e44812cedc50892" group-title="PRO✅",Wild TV🦋
 https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 #EXTINF:-1 tvg-id="fb4c9119-ad73-4e37-8091-b26126d200b9" tvg-name="Animal Planet HD" tvg-logo="https://s3.aynaott.com/storage/18d95033c5d53fc3b159141a842fdeac" group-title="PRO✅",Animal Planet🦋
@@ -1629,65 +1620,25 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwild-tcl/
 https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
 #EXTINF:-1 tvg-name="InTravel" tvg-logo="https://s3.aynaott.com/storage/b35e9c1bcde3e6876892a22f91a9c4b5" group-title="PRO✅",InTravel🌍
 https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/XqNnj4G9/20260917-203333.png" group-title="MOVIE 🍿",Star Movies HD
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/33618.ts
-#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2024-08/0312bb63186e1dd63c42f5bf6b7714cc.png" group-title="MOVIE 🍿",Star ACTION
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/31492.ts
-#EXTINF:-1 tvg-name="Sony PIX HD" tvg-logo="https://i.postimg.cc/Zq3bjfzc/20260917-185551.png" group-title="MOVIE 🍿",Sony PIX HD
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/96663.ts
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/rFnwp09G/20260917-185021.png" group-title="MOVIE 🍿",Sony Max HD
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/96664.ts
-#EXTINF:-1 tvg-logo="http://103.176.90.92/images/880235.png" group-title="MOVIE 🍿",AXN Movies
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/30961.ts
-#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-05/72d376f51855e885d4d094d6f697324e.png" group-title="MOVIE 🍿",ROCK ACTION
-http://leone62.com/live/MAGVU1A1Y8/MAGV11HAC9/111726.ts
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/1tsQBsHt/20260918-142129.png" group-title="Bangladesh",Colors HD 🔥
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/151074.ts
-#EXTINF:-1 tvg-logo="https://go4.pw/ASIA/INDIA/Zee_Cinema.png" group-title="MOVIE 🍿",Z Cinema
-http://markethelp1.com:80/live/sree1602/9196sree/230.ts
-#EXTINF:-1 tvg-name="MNX HD" tvg-logo="https://i.postimg.cc/jqhjGknR/20260917-184302.png" group-title="MOVIE 🍿",MNX HD
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/132017.ts
-
-#EXTINF:-1 tvg-name="National Geographic HD" tvg-logo="" group-title="PRO✅",National Geographic HINDI
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/33440.ts
-#EXTINF:-1 tvg-name="National Geographic HD" tvg-logo="" group-title="PRO✅",National Geographi বাংলা
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/132322.ts
-
-
-#EXTINF:-1 tvg-id="hum_masala" tvg-name="Hum Masala" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_52beceb4e6630503fb7bbae78c8e40b1_goplay_a2b8c319049127765bb9e0eea3f5.png",Hum Masala
+#EXTINF:-1 tvg-id="hum_masala" tvg-name="Hum Masala" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/mnemonics_52beceb4e6630503fb7bbae78c8e40b1_goplay_a2b8c319049127765bb9e0eea3f5.png",Hum Masala🦋
 https://drk6xq0vhn.gpcdn.net/hls/hum_masala.m3u8
-
-#EXTINF:-1 tvg-id="turbo_india" tvg-name="Turbo India" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9be8394a0123e0ce6f996a2727034a30_goplay_discovery_turbo.png",Turbo India
+#EXTINF:-1 tvg-id="turbo_india" tvg-name="Turbo India" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9be8394a0123e0ce6f996a2727034a30_goplay_discovery_turbo.png",Turbo India🦋
 https://drk6xq0vhn.gpcdn.net/hls/discovery_turbo.m3u8
-
-#EXTINF:-1 tvg-id="tlc_hd" tvg-name="TLC HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_538220b15d27632ae165c68563f01227_goplay_tlc_hd.png",TLC HD
+#EXTINF:-1 tvg-id="tlc_hd" tvg-name="TLC HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_538220b15d27632ae165c68563f01227_goplay_tlc_hd.png",TLC HD🦋
 https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8
-
-#EXTINF:-1 tvg-id="id_hd" tvg-name="ID HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png",ID HD
+#EXTINF:-1 tvg-id="id_hd" tvg-name="ID HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png",ID HD🦋
 https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8
-
-#EXTINF:-1 tvg-id="discovery_science" tvg-name="Discovery Science" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_5e947aae8d9edfdd743ab96b9c4e2c97_goplay_discovery_science.png",Discovery Science
+#EXTINF:-1 tvg-id="discovery_science" tvg-name="Discovery Science" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_5e947aae8d9edfdd743ab96b9c4e2c97_goplay_discovery_science.png",Discovery Science🦋
 https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8
-
-#EXTINF:-1 tvg-id="animal_planet_hd" tvg-name="Animal Planet HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_dfc9c7b10c3d0dcc31d2300bd449e47c_goplay_animal_planet_hd.png",Animal Planet HD
+#EXTINF:-1 tvg-id="animal_planet_hd" tvg-name="Animal Planet HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_dfc9c7b10c3d0dcc31d2300bd449e47c_goplay_animal_planet_hd.png",Animal Planet HD🦋
 https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8
-
-#EXTINF:-1 tvg-id="discovery_sd" tvg-name="Discovery SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_4a20e6eebb14bce1ee3b22d19e85d362_goplay_discovery_sddiscovery_sd.png",Discovery SD
+#EXTINF:-1 tvg-id="discovery_sd" tvg-name="Discovery SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_4a20e6eebb14bce1ee3b22d19e85d362_goplay_discovery_sddiscovery_sd.png",Discovery SD🦋
 https://drk6xq0vhn.gpcdn.net/hls/discovery_sd.m3u8
-
-#EXTINF:-1 tvg-id="animal_planet_sd" tvg-name="Animal Planet SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/images_bbc3dd14e9bca79b8c0f314416df4686_goplay_animal_planet_sd.png",Animal Planet SD
+#EXTINF:-1 tvg-id="animal_planet_sd" tvg-name="Animal Planet SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/images_bbc3dd14e9bca79b8c0f314416df4686_goplay_animal_planet_sd.png",Animal Planet SD🦋
 https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd.m3u8
-
-#EXTINF:-1 tvg-id="arirang_world" tvg-name="Arirang World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_6ae0597ba1143c5b93ab34ec6ef62742_goplay_arirang.png",Arirang World
+#EXTINF:-1 tvg-id="arirang_world" tvg-name="Arirang World" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/10/26/images_6ae0597ba1143c5b93ab34ec6ef62742_goplay_arirang.png",Arirang World🦋
 https://drk6xq0vhn.gpcdn.net/hls/arirang_world.m3u8
-
-#EXTINF:-1 tvg-id="tlc_sd" tvg-name="TLC SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_97162cde99ec339f576e6b50bcb179c6_goplay_tlc_sd.png",TLC SD
+#EXTINF:-1 tvg-id="tlc_sd" tvg-name="TLC SD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_97162cde99ec339f576e6b50bcb179c6_goplay_tlc_sd.png",TLC SD🦋
 https://drk6xq0vhn.gpcdn.net/hls/tlc_sd.m3u8
 
 
