@@ -7,7 +7,14 @@
 
 
 
-
+#EXTINF:-1 tvg-id="bk0c" tvg-chno="77" tvg-logo="https://bdixbd.net/logos/T%20Sports%20HD.png?v=1796365900582" group-title="💠WIFI 💠",T Sports HD
+https://bdixbd.net/play/bk0c/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bedi" tvg-chno="78" tvg-logo="https://bdixbd.net/logos/Star%20Bangla.png?v=1796453448635" group-title="💠WIFI 💠",Star Bangla
+https://bdixbd.net/play/bedi/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="b7zx" tvg-chno="79" tvg-logo="https://bdixbd.net/logos/Nick%20Jr..png?v=1796453448520" group-title="💠WIFI 💠",Nick Jr.
+https://bdixbd.net/play/b7zx/index.m3u8?token=GBRw8054UZCGuq3x
+#EXTINF:-1 tvg-id="bvzp" tvg-chno="80" tvg-logo="https://bdixbd.net/logos/0001_TSPORTS.png?v=1797011427296" group-title="💠WIFI 💠",0001_TSPORTS
+https://bdixbd.net/play/bvzp/index.m3u8?token=GBRw8054UZCGuq3x
 
 #EXTINF: -1 tvg-id="78" tvg-logo="https://tatalogo.pages.dev/78.png" group-title="Sports", Star Sports 1 HD
 http://103.151.60.249:8000/play/bvzp/index.m3u8?token=w.1797731389.yQXS-obkKg5q9qpxkZR-4P
