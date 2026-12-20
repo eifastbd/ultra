@@ -43,9 +43,10 @@ http://103.205.132.29:8081/Colors-HD/index.m3u8?token=scn
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/star-gold.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Gold
 http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starmovies.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Movies HD
-http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox
+http://103.205.132.29:8081/Star-Movies/index.m3u8?token=scn
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starmoviesselect.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star Movies Select
-http://103.114.11.37:8081/Star-movies-select/index.m3u8?token=sbox
+http://103.205.132.29:8081/Star-movies-select/index.m3u8?token=scn
+
 
 #EXTINF:-1 ,Maasranga
 http://103.114.11.37:8081/Maasranga/index.m3u8?token=sbox
