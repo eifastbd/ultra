@@ -1408,8 +1408,21 @@ MOVIE
 
 
 
-
-#EXTINF:-1 tvg-id="SonyMax.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" group-title="PRO✅",Sony Max
+#EXTINF:-1 tvg-name="Zee Cinema HD" tvg-logo="https://i.postimg.cc/nhDsSWxB/20250529-133753.png" group-title="PRO✅",Zee Cinema HD🎬
+https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
+#EXTINF:-1 tvg-name="Sony Television" tvg-logo="https://i.postimg.cc/0yDQ0JGC/20250529-131726.png" group-title="PRO✅",Sony Television🎬
+https://bdix.ottking.top:8082/sonyentertainmnt_hd/video.m3u8?token=ottking_247_7
+#EXTINF:-1 tvg-name="Sony Max" tvg-logo="https://i.postimg.cc/zX9vhkhB/20250529-131834.png" group-title="PRO✅",Sony Max🎬
+https://bdix.ottking.top:8082/Sony-Max-1/index.m3u8?token=ottking_247_7
+#EXTINF:-1 tvg-name="Sony Max HD" tvg-logo="https://i.postimg.cc/zX9vhkhB/20250529-131834.png" group-title="PRO✅",Sony Max HD🎬
+https://bdix.ottking.top:8082/sony_max_hd/video.m3u8?token=ottking_247_7
+#EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://i.postimg.cc/KYbYqvJh/20250529-132238.png" group-title="PRO✅",Sony Max 2🎬
+https://bdix.ottking.top:8082/SONY-MAX-2/video.m3u8?token=ottking_247_7
+#EXTINF:-1 tvg-name="Sony Kal" tvg-logo="https://i.postimg.cc/L5TmcvqR/hridoytvgate-(14).webp" group-title="PRO✅",Sony Kal🎬
+https://e77bef9b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2FfU29ueUtBTF9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-name="Movies Now" tvg-logo="https://i.postimg.cc/pLWxtpML/20260402-212201.png" group-title="PRO✅",Movies Now🎬
+http://27.124.71.27/Movies_Now/index.m3u8
+#EXTINF:-1 tvg-id="SonyMax.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" group-title="PRO✅",Sony Max🎬
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HsvPf09Y/bollywood.jpg" group-title="PRO✅",Hindi Movies
 https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
