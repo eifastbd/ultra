@@ -351,8 +351,6 @@ http://live.dataplayer.in:8080/live/sunskytv4.m3u8
 http://live-stream.amarbanglatv.in:8080/hls/click2tv/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8cA9KkN5xowMLeLHmm_hkgs5Kmpw5b7XMen1T4JIx9A&s=10" group-title="PRO✅",Balurghat TV 
 http://94.136.188.21:8000/live/rctvdemo/index.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/d/d6/SDTV_Prime_logo.png/revision/latest?cb=20211122111458" group-title="PRO✅",SDTV PRIME 
-http://185.193.19.32:8082/sdtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://sanandanews.com/wp-content/uploads/2024/01/Untitled_design-removebg-preview.png" group-title="PRO✅",Sananda News
 https://live-stream.utkalbongo.com/utkalbongo/stream9/hls/sanandanewslive.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpS3WsiQpsV6TL9M6BBZtahvxnMKwwgkRTRVJTONK19ZCktzrJ5yUxiChV&s=10" group-title="PRO✅",Es News Entertainment
@@ -381,22 +379,8 @@ https://ranacable.duckdns.org/Drishti-tv-free/index.m3u8
 https://globetv.livebox.co.in/globetvhls/live.m3u8
 #EXTINF:-1 tvg-logo="https://www.lyngsat.com/logo/tv/pp/pear-tv-in.png" group-title="PRO✅",Pear TV
 https://mumt01.tangotv.in/O5aw8Zn3PEARTV/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQldlI6SAujuSAUE5BXQGZsaQzsIVZBC134b2IFRj0f93ms7TQqAN5C8pGs&s=10" group-title="PRO✅",Navin Tripura
-https://playontv.online/navintripura/index.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/skvVYaBRR6rg1G1QnARI7Ln3tm0EpIMpGlUFdhTvlj-qGg3SdO-bpX49CVy6RNKZdKLycQ73yA=s900-c-k-c0x00ffffff-no-rj" group-title="PRO✅",Swarang Chati
-https://playontv.online/swrangchati/tracks-v1a1/index.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/fkbr5YfbVwEI4x3Oq3U9w2xbOahbkMJMpfhwx0TPfEqQtRwsq005IhJ5d3-EaX9JQ6Q-9suu=s900-c-k-c0x00ffffff-no-rj" group-title="PRO✅",Tara News
 https://bdix.ottking.top:8082/TERA-BANGLA/index.m3u8?token=ottking_247_7
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/TbnCLWoa6wjn8XbiPZ5lEfjhFaIfeagvvGmjNJ-jXFHEQuNXOWf7NOwZqJ0DDX_jgdBJWTSSOdA=s160-c-k-c0x00ffffff-no-rj" group-title="PRO✅",News Tatkaal 24
-https://playontv.online/newtatkal24/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeXXdjmXmjIlRwFRbcux2Cc77adqEIgDMDx4PxH8r1hQCfRMqjTWJhgI0kbRsYydPOw_zzhxeIVB_hN0ZRhJaEFq1BhnnMouaDgOj91w&s=10" group-title="PRO✅",News Time Bangla
-https://playontv.online/newstime/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.playontv.in/register/channel-logo-public.php?id=118" group-title="PRO✅",JANADARPAN TV 24X7
-https://playontv.online/janadarpan/index.m3u8
-#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/3nV3kEvf0D506LHAf90e9GldeDYifKCKBEWJOwJfRFXcdQeuSBo0DVbfHt7uyY7JsjOk0-M9z6c=s900-c-k-c0x00ffffff-no-rj" group-title="PRO✅",Vengard News
-https://playontv.online/vengardlive/tracks-v1/index.m3u8
-#EXTINF:-1 tvg-logo="https://searchindiatnn.com/wp-content/uploads/2026/03/NEW-LOGO-SEARCH-INDIAN-TNN-3.png" group-title="PRO✅",Search India
-https://stream.ottlive.co.in/searchindia/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="IN-Zodiak TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/09/zodiaktv-150x150.jpg?x95285" group-title="PRO✅",IN-Zodiak TV
 https://ranacable.duckdns.org/ZodiakTv/index.m3u8
 #EXTINF:-1 tvg-logo="http://ott.playontv.in:8090/images/wM9PrGmOMl2R1ko2OeeDowGVSB1iNxdyqP6cFQ9Hq3IHuBKFCoiTcfxOecAgd7jT3KAx4-8asV_M4oP7_ng7Maenw_C_3ka1xxzhARNZFh0.jpg" group-title="PRO✅",Rana Cable TV
@@ -443,8 +427,6 @@ https://ranacable.duckdns.org/RanaCableTV/index.m3u8
 https://ranacable.duckdns.org/Bprimebangla/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2LWHMLeQR_RCoxUGae5HTqqA7y7a-0A2IUfR6aNVjFPRHOa-iiP8Hv3HK_iTuJKpiUBPCNGgBSMmXPjbqprI3t2YeLf-_QhE1ZhafnGD6FEFxGXcw5g1yE2dz2TEhF7eXoTTpmcS4TlOd75ptLZEuJVdnTo2qCY_mxKm2wbpZL4QqudSaRat3I9Qphg/s600/Nur_20251226_221413_0000.png" group-title="PRO✅",Jhankar TV
 https://dbcanada.sonarbanglatv.com/jhankartv/jtv/index.m3u8
-#EXTINF:-1 tvg-name="Jatv" tvg-logo="https://i.postimg.cc/G2Pc3wJ2/20260928-003330.jpg" group-title="PRO✅",Jatv
-https://dish.porosh.com.bd/hls/jtvnews.m3u8
 #EXTINF:-1 tvg-id="3331"tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/sailendar.png" group-title="PRO✅",STV Bangla
 https://server.playontv.in/sailendar/index.m3u8
 #EXTINF:-1 tvg-id="183"tvg-logo="http://casomsapi.smartmobiletv.in/uploads/channels/channel_158_1729599506.png" group-title="PRO✅",Rongeen TV 
@@ -473,17 +455,13 @@ https://rs.porosh.com.bd/tv.m3u8
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_hi_dost.png" group-title="PRO✅",Hi Dost!
 https://cdn.pishow.tv/ott/live/224/master.m3u8
-#EXTINF:-1 tvg-logo="https://porosh.com.bd/upload/tv/tv_1794956953_4683.png" group-title="PRO✅",T Bangla Tv
-http://103.121.61.218/tmp_hls/bd4a6d0563e0604510989eb8f9ff71f5/index.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTivuW9EP-DsATfwEmFXfj0j3mpTrRRBOmTym1fn5a5_j9atG69Xstn7pE&s",Channel 16
 https://iptv.porosh.com.bd/tmp_hls/f64eac11f2cd8f0efa196f8ad173178e/index.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLiv-2jBI68n9pMdTM7fgAiCo5cBzd0RtEkx2LbzDq4g&s=10",Ptv Bangla
 https://iptv.porosh.com.bd/tmp_hls/1ecfb463472ec9115b10c292ef8bc986/index.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://porosh.com.bd/upload/tv/tv_1793692485_8098.png",porbo24
 https://iptv.porosh.com.bd/tmp_hls/28f248e9279ac845995c4e9f8af35c2b/index.m3u8
-#EXTINF:-1 group-title="PRO✅" tvg-logo="https://porosh.com.bd/upload/tv/tv_1777835390_6658.jpeg",GOLDEN TELEVISION
-https://dish.porosh.com.bd/hls/gtv.m3u8
-#EXTINF:-1 group-title="PRO✅" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLiv-2jBI68n9pMdTM7fgAiCo5cBzd0RtEkx2LbzDq4g&s=10",Ptv Bangla
+#EXTINF:-1 group-title="PRO✅" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLiv-2jBI68n9pMdTM7fgAiCo5cBzd0RtEkx2LbzDq4g&s=10",সিনে Bangla
 http://14.96.244.82:5001/live/3518.m3u8
 
 
