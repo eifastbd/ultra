@@ -1407,7 +1407,14 @@ MOVIE
 
 
 
-
+#EXTINF:-1 tvg-id="" tvg-name="Zee Action" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_48a3448f6cb00876d8b1d541cbf9e6dd_goplay_thumbnail.jpg" group-title="PRO✅",Zee Action🎬
+https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Zee Bangla Cinema" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_406462665185fb4f78c60b6471039b04_goplay_thumbnail.jpg" group-title="PRO✅",Zee Bangla Cinema🎬
+https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sony Max 2" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/03/images_99d5aa7f0dfdf616d4c6e800e48bb0e0_goplay_thumbnail.jpg" group-title="PRO✅",Sony Max 2🎬
+https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sony Pix HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/02/images_651fa871861df50c04ffe8046e94c946_goplay_thumbnail.jpg" group-title="PRO✅",Sony Pix HD🎬
+https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 #EXTINF:-1 tvg-name="Zee Cinema HD" tvg-logo="https://i.postimg.cc/nhDsSWxB/20250529-133753.png" group-title="PRO✅",Zee Cinema HD🎬
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 tvg-name="Sony Television" tvg-logo="https://i.postimg.cc/0yDQ0JGC/20250529-131726.png" group-title="PRO✅",Sony Television🎬
