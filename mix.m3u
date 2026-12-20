@@ -1327,6 +1327,8 @@ https://hls.botflix.tv/tv/index.m3u8
 
 
 
+
+
 MOVIE
 
 
@@ -1356,8 +1358,8 @@ MOVIE
 
 
 
-
-
+#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zsouthflix.png?utm_source=chatgpt.com" group-title="PRO✅",Z South Flix🎬
+https://techtraveleat.in/stream.m3u8?id=zsouthflix|Referer=https://techtraveleat.in/
 #EXTINF:-1 tvg-id="" tvg-name="Zee Action" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_48a3448f6cb00876d8b1d541cbf9e6dd_goplay_thumbnail.jpg" group-title="PRO✅",Zee Action🎬
 https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Zee Bangla Cinema" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/04/10/images_406462665185fb4f78c60b6471039b04_goplay_thumbnail.jpg" group-title="PRO✅",Zee Bangla Cinema🎬
