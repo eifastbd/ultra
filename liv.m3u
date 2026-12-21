@@ -160,6 +160,12 @@ http://livebox.pro/live/mans123/mans123/333368.ts
 http://tv.cloudcdn.me:80/live.ts?channelId=40481&uid=19260&deviceMac=00:1A:79:F2:0F:96
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abusaeeidx/Tv-Channel-Logo/heads/main/CricHD/runded/20-by-xfireflix.png" group-title="🎲𝐒𝐩𝐨𝐫𝐭𝐬🎲", PTV Sports
 https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/starselect1.png" group-title="🎲𝐒𝐩𝐨𝐫𝐭𝐬🎲", Star-select-1
+https://flussonic.defineatoz.com/starsportsselect1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/starselect2.png" group-title="🎲𝐒𝐩𝐨𝐫𝐭𝐬🎲", Star-select-2
+https://flussonic.defineatoz.com/starsportsselect2sw/tracks-v1a1/mono.m3u8
+#EXTINF: -1 tvg-id="1067" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/SS1TAMHD_Thumbnail-v1/SS1TAMHD_Thumbnail.png" group-title="🎲𝐒𝐩𝐨𝐫𝐭𝐬🎲", Star Sports 1 Tamil HD
+https://flussonic.defineatoz.com/Starsports1/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8C2gLZX9/SS-Fancode.png" group-title="🎲𝐒𝐩𝐨𝐫𝐭𝐬🎲",Fancode 1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
