@@ -62,20 +62,10 @@ http://103.205.132.29:8081/Eurosport-HD/index.m3u8?token=scn
 #EXTINF:-1 tvg-id="1187" tvg-logo="https://i.ibb.co/nqJRcGMd/Picsart-25-09-02-13-13-07-905.png" group-title="Sports", Sony Sports Ten 4 Tamil
 http://103.205.132.29:8081/Sony-sports-4/index.m3u8?token=scn
 https://tvsen3.aynaott.com/Sports1/mono.m3u8
-
-
-#EXTINF:-1 tvg-id="SuperSportsNews.al@HD" tvg-logo="https://i.ibb.co/wh4x8fQC/Super-Sport-Albania-svg.png" group-title="Sports",Super Sports News
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/04a56bc13c4c486ad4a4d82a1e00fd73",Bein Sports
 http://maxotts.maxdigitaltv.com/x-media/C240/master.m3u8
-#EXTINF:-1 tvg-id="CNN.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/960px-CNN.svg.png" group-title="News",CNN
-http://maxotts.maxdigitaltv.com/x-media/C241/master.m3u8
-#EXTINF:-1 tvg-id="MegaTV.np@HD" tvg-logo="https://i.ibb.co/jk9cGN5q/Mega-TV-HD.jpg" group-title="Nepal",Mega TV HD
-http://maxotts.maxdigitaltv.com/x-media/C242/master.m3u8
-#EXTINF:-1 tvg-id="SuperSport2.al@HD" tvg-logo="https://i.imgur.com/yXXCTh9.png" group-title="Sports",SuperSport 2
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/04a56bc13c4c486ad4a4d82a1e00fd73",Bein Sports 2
 http://maxotts.maxdigitaltv.com/x-media/C245/master.m3u8
-#EXTINF:-1 tvg-id="aurLifeHD.pk" tvg-logo="https://i.imgur.com/GfWLn3O.jpg" group-title="Entertainment",aurLife HD
-http://maxotts.maxdigitaltv.com/x-media/C246/master.m3u8
-#EXTINF:-1 tvg-id="MNX.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MNX_HD/images/LOGO_HD/image.png" group-title="Movies",MNX HD
-http://maxotts.maxdigitaltv.com/x-media/C247/master.m3u8
 #EXTINF:-1 tvg-id="StarSports1.in@HD" tvg-logo="https://i.imgur.com/E5jjKHI.png" group-title="Sports",Star Sports 1 HD
 http://maxotts.maxdigitaltv.com/x-media/C248/master.m3u8
 #EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://i.imgur.com/ZY71cCY.png" group-title="Sports",ESPN
@@ -793,7 +783,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
 #EXTINF:-1 tvg-logo="https://imglink.cc/cdn/GGm9H9tLHP.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow 2
-http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/23943.ts
+http://rgkkw.live:80/live/1Aoen7elp5/IMJ60tmAa/23943.ts
 #EXTINF:-1 tvg-logo="https://imglink.cc/cdn/GGm9H9tLHP.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Criccbuz
 http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/2494.ts
 #EXTINF:-1 tvg-id="83" tvg-name="Willow" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_1bb4b50bd8e39a63808ed6fa38beb0df_playmist_willow_hd_tv_400x400.jpg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Willow
@@ -811,8 +801,7 @@ https://tvsen7.aynaott.com/foxsports2/tracks-v1a1/mono.ts.m3u8
 https://tvsen5.aynaott.com/espn/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/7d20b575edc4e4b5276faa8c246e72a4",Cricket Gold
 https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/04a56bc13c4c486ad4a4d82a1e00fd73",Bein Sports
-https://tvsen6.aynaott.com/beinsports/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/1aa37e387ed56a1260b285558eec7c46",Sports Grid
 https://tvsen6.aynaott.com/SportsGrid/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/59fe7ff434fed04ecec29b4d737ebc95",TSN 1
