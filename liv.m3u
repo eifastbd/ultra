@@ -30,6 +30,8 @@
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T Sports
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/abusaeeidx/T-Sports-Playlist-Auto-Update/refs/heads/main/images/images%20(6)%20(9).jpeg" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T Sports
+https://bdixbd.net/play/bk0c/index.m3u8?token=GBRw8054UZCGuq3x
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/IFgAG_o_AdtX4IauErKIzuFGCj0m4QyH81Q1Uq8H-2Si9ul3vmXkLihDUnn6-QI3xiMZech0AQ=s900-c-k-c0x00ffffff-no-rj" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Tsports     
 http://103.205.132.29:8081/T-Sports-FHD/index.m3u8?token=scn
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/starsports1.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Star-sports-1
@@ -60,12 +62,8 @@ http://103.205.132.29:8081/Eurosport-HD/index.m3u8?token=scn
 #EXTINF:-1 tvg-id="1187" tvg-logo="https://i.ibb.co/nqJRcGMd/Picsart-25-09-02-13-13-07-905.png" group-title="Sports", Sony Sports Ten 4 Tamil
 http://103.205.132.29:8081/Sony-sports-4/index.m3u8?token=scn
 https://tvsen3.aynaott.com/Sports1/mono.m3u8
-#EXTINF:-1 tvg-id="bk0c" tvg-chno="77" tvg-logo="https://bdixbd.net/logos/T%20Sports%20HD.png?v=1796365900582" group-title="💠WIFI 💠",T Sports HD
-https://bdixbd.net/play/bk0c/index.m3u8?token=GBRw8054UZCGuq3x
-#EXTINF:-1 tvg-id="bedi" tvg-chno="78" tvg-logo="https://bdixbd.net/logos/Star%20Bangla.png?v=1796453448635" group-title="💠WIFI 💠",Star Bangla
-https://bdixbd.net/play/bedi/index.m3u8?token=GBRw8054UZCGuq3x
-#EXTINF:-1 tvg-id="b7zx" tvg-chno="79" tvg-logo="https://bdixbd.net/logos/Nick%20Jr..png?v=1796453448520" group-title="💠WIFI 💠",Nick Jr.
-https://bdixbd.net/play/b7zx/index.m3u8?token=GBRw8054UZCGuq3x
+
+
 #EXTINF:-1 tvg-id="SuperSportsNews.al@HD" tvg-logo="https://i.ibb.co/wh4x8fQC/Super-Sport-Albania-svg.png" group-title="Sports",Super Sports News
 http://maxotts.maxdigitaltv.com/x-media/C240/master.m3u8
 #EXTINF:-1 tvg-id="CNN.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/960px-CNN.svg.png" group-title="News",CNN
