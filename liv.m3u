@@ -47,20 +47,18 @@ http://103.205.132.29:8081/Star-select-2/index.m3u8?token=scn
 http://103.205.132.29:8081/Sony-sports-2/index.m3u8?token=scn
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/sonysports3.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony-sports-3
 http://103.205.132.29:8081/Sony-sports-3/index.m3u8?token=scn
-http://103.205.132.29:8081/TEN-SPORTS/index.m3u8?token=scn
 #EXTINF:-1 tvg-id="65" tvg-name="PTV" tvg-logo="https://i.postimg.cc/zB0GG09t/ptv-sports.png" group-title="Sports",PTV
 http://103.205.132.29:8081/PTV/index.m3u8?token=scn
 #EXTINF:-1 tvg-id="65" tvg-name="PTV" tvg-logo="https://i.postimg.cc/zB0GG09t/ptv-sports.png" group-title="Sports",PTV
 https://flussonic.defineatoz.com/PTV/index.m3u8
 #EXTINF:-1 tvg-id="66" tvg-name="Unite Sports 1" tvg-logo="https://i.postimg.cc/cJgxdQT1/sm-unite8-sports1.webp" group-title="Sports",Unite Sports 1
-http://103.205.132.29:8081/United-sports-1/index.m3u8?token=scn
+http://103.205.132.29:8081/United-sports-1/index.m3u8
 #EXTINF:-1 tvg-id="502" group-title="Sports" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/Unite8Sports1HD_Thumbnail_01551a7d-fa59-451c-aba5-9fbc451cf299.png",Unite8 Sports 1 HD
-http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
+http://103.205.132.29:8081/Unite8-sports-2/index.m3u8
+#EXTINF: -1 tvg-id="812" tvg-logo="https://tatalogo.pages.dev/812.png" group-title="Sports", Eurosport HD
 http://103.205.132.29:8081/Eurosport-HD/index.m3u8?token=scn
-http://103.205.132.29:8081/Willow-TV/index.m3u8?token=scn
+#EXTINF:-1 tvg-id="1187" tvg-logo="https://i.ibb.co/nqJRcGMd/Picsart-25-09-02-13-13-07-905.png" group-title="Sports", Sony Sports Ten 4 Tamil
 http://103.205.132.29:8081/Sony-sports-4/index.m3u8?token=scn
-http://103.205.132.29:8081/United-sports-1/index.m3u8?token=scn
-http://103.205.132.29:8081/WWE-24/7/index.m3u8?token=scn
 https://tvsen3.aynaott.com/Sports1/mono.m3u8
 #EXTINF:-1 tvg-id="bk0c" tvg-chno="77" tvg-logo="https://bdixbd.net/logos/T%20Sports%20HD.png?v=1796365900582" group-title="💠WIFI 💠",T Sports HD
 https://bdixbd.net/play/bk0c/index.m3u8?token=GBRw8054UZCGuq3x
@@ -68,7 +66,6 @@ https://bdixbd.net/play/bk0c/index.m3u8?token=GBRw8054UZCGuq3x
 https://bdixbd.net/play/bedi/index.m3u8?token=GBRw8054UZCGuq3x
 #EXTINF:-1 tvg-id="b7zx" tvg-chno="79" tvg-logo="https://bdixbd.net/logos/Nick%20Jr..png?v=1796453448520" group-title="💠WIFI 💠",Nick Jr.
 https://bdixbd.net/play/b7zx/index.m3u8?token=GBRw8054UZCGuq3x
-
 #EXTINF:-1 tvg-id="SuperSportsNews.al@HD" tvg-logo="https://i.ibb.co/wh4x8fQC/Super-Sport-Albania-svg.png" group-title="Sports",Super Sports News
 http://maxotts.maxdigitaltv.com/x-media/C240/master.m3u8
 #EXTINF:-1 tvg-id="CNN.us@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/960px-CNN.svg.png" group-title="News",CNN
@@ -83,23 +80,14 @@ http://maxotts.maxdigitaltv.com/x-media/C246/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C247/master.m3u8
 #EXTINF:-1 tvg-id="StarSports1.in@HD" tvg-logo="https://i.imgur.com/E5jjKHI.png" group-title="Sports",Star Sports 1 HD
 http://maxotts.maxdigitaltv.com/x-media/C248/master.m3u8
-
-
-
 #EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://i.imgur.com/ZY71cCY.png" group-title="Sports",ESPN
 http://maxotts.maxdigitaltv.com/x-media/C251/master.m3u8
-
 #EXTINF:-1 tvg-id="ESPN.us@HD" tvg-logo="https://i.imgur.com/ZY71cCY.png" group-title="Sports",ESPN
 http://maxotts.maxdigitaltv.com/x-media/C258/master.m3u8
 #EXTINF:-1 tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png" group-title="Sports",ESPN 2
 http://maxotts.maxdigitaltv.com/x-media/C259/master.m3u8
-
 #EXTINF:-1 tvg-id="WWENetwork.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png" group-title="Sports",WWE Network
 http://maxotts.maxdigitaltv.com/x-media/C490/master.m3u8
-
-
-
-
 #EXTINF:-1 tvg-id="SonySportsTen3Hindi.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",Sony Sports Ten 3 Hindi
 http://maxotts.maxdigitaltv.com/x-media/C73/master.m3u8
 #EXTINF:-1  tvg-logo="http://alixbd.com/assets/images/tsports.png" group-title="𝐒𝐩𝐨𝐫𝐭𝐬🎲",T Sports HD
@@ -137,7 +125,6 @@ http://tv.cloudcdn.me:80/live.ts?channelId=132885&uid=7133&deviceMac=00:1A:79:F2
 http://maxotts.maxdigitaltv.com/x-media/C65/master.m3u8
 #EXTINF: -1 tvg-id="462" tvg-logo="https://tatalogo.pages.dev/462.png" group-title="Sports", Sony Sports Ten 2 HD
 http://maxotts.maxdigitaltv.com/x-media/C72/master.m3u8
-#EXTINF:-1 tvg-id="1187" tvg-logo="https://i.ibb.co/nqJRcGMd/Picsart-25-09-02-13-13-07-905.png" group-title="Sports", Sony Sports Ten 4 Tamil
 
 #EXTINF: -1 tvg-id="35" tvg-logo="https://tatalogo.pages.dev/35.png" group-title="Sports", Sony Sports Ten 5 HD
 http://maxotts.maxdigitaltv.com/x-media/C61/master.m3u8
@@ -147,8 +134,7 @@ http://tv.cloudcdn.me:80/live.ts?channelId=134125&uid=19260&deviceMac=00:1A:79:F
 
 #EXTINF: -1 tvg-id="Cricbuzz" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/600_144.png" group-title="Sports", Cricbuzz
 http://tv.cloudcdn.me:80/live.ts?channelId=26034&uid=7133&deviceMac=00:1A:79:F2:0F:96
-#EXTINF: -1 tvg-id="812" tvg-logo="https://tatalogo.pages.dev/812.png" group-title="Sports", Eurosport HD
-https://drk6xq0vhn.gpcdn.net/live/euro_sports_hd_abr/index.m3u8
+
 #EXTINF: -1 tvg-id="223" tvg-logo="https://tatalogo.pages.dev/223.png" group-title="Sports", DD Sports
 https://d3eyhgoylams0m.cloudfront.net/v1/master/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/ed7bd2c7-8d10-4051-b397-2f6b90f99acb/index.m3u8?aws.sessionId=0abc6b14-c563-4851-a49b-4329f9d22be4
 
