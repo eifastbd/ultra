@@ -519,11 +519,8 @@ https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd|User-Agent=Moz
 
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/da4282cd107cc3d40efadae488b187e5",Fox Sports 2
 https://tvsen7.aynaott.com/foxsports2/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
-https://tvsen5.aynaott.com/espn/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/7d20b575edc4e4b5276faa8c246e72a4",Cricket Gold
 https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/tracks-v1a1/mono.ts.m3u8
-
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/1aa37e387ed56a1260b285558eec7c46",Sports Grid
 https://tvsen6.aynaott.com/SportsGrid/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/59fe7ff434fed04ecec29b4d737ebc95",TSN 1
@@ -592,43 +589,36 @@ https://s2.bufaloweb.com/bufalo5/index.m3u8
 https://s2.bufaloweb.com/bufalo6/index.m3u8
 https://s2.bufaloweb.com/bufalo7/index.m3u8
 https://s2.bufaloweb.com/bufalo8/index.m3u8
-- ESPN 2 Latin America — Sports — 
+
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://181.205.130.194:4000/play/a07i
-- ESPN 2 Latin America — 
-Backup — h
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 ttp://191.97.49.82:8001/play/a00m/index.m3u8
-- ESPN 2 Latin America — 
-Backup — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://45.167.1.136:8000/play/a06b
-
-
-- ESPN 3 — Sports — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://45.167.1.136:8000/play/a02k
-- ESPN 3 — Backup — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://181.78.197.59:8000/play/a081/index.m3u8
-### custom.espn4latinamerica (2 streams)
-- ESPN 4 — Sports — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://45.167.1.136:8000/play/a02l
-- ESPN 4 — Backup — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://181.78.49.113:9999/play/a07e/index.m3u8
-### custom.espn5latinamerica (3 streams)
-- ESPN 5 — Sports — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://45.167.1.136:8000/play/a04g
-- ESPN 5 — Backup — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://181.205.130.194:4000/play/a0fs
-- ESPN 5 — Backup — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://181.78.49.113:9999/play/a07f/index.m3u8
-### custom.espn6latinamerica (3 streams)
-- ESPN 6 — Sports — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://45.167.1.136:8000/play/a06d
-- ESPN 6 — Backup — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://181.205.130.194:4000/play/a0eh
-- ESPN 6 — Backup — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://38.226.49.253:8000/play/a05p/index.m3u8
-### custom.espn7 (2 streams)
-- ESPN 7 — Sports — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://205.235.6.29:8000/play/a0zv/index.m3u8
-- ESPN 7 — Backup — 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://s3.aynaott.com/storage/b46df1959322aa48d270a6b163234c76",Espn
 http://38.199.5.160:8000/play/a07w/index.m3u8
 
 #EXTINF:-1 tvg-logo="xxxx" group-title="4k",FOX_4K
@@ -636,22 +626,11 @@ http://38.199.5.160:8000/play/a07w/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=1f68713028d439ec03be07f56c1d6213:20093db6455160fffed4c394def3193d
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/enc/xperu6ixu9/out/v1/31d30c91fc65458789b84209d3fa22e4/cenc.mpd
 
-
-
-
-
-
-
-
 #EXTINF:-1 group-title="DE",FSBL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-
-
-
 
 #EXTINF:-1 tvg-logo="https://xxx.png" group-title="global SPORT", D Sport 2
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -697,9 +676,7 @@ https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd
- 
- 
- 
+
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/0e/96/3c/0e963cdb5e91944561a6ae37eace1f9c.jpg" group-title="SK", nova_sport 1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
@@ -710,7 +687,6 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
- 
 
 #EXTINF:-1 tvg-id="nflnetwork" tvg-name="NFL Network" tvg-logo="" group-title="aiv",NFL Network
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -752,8 +728,6 @@ https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9a6uh9e0rz/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a4b2fe10c9d62d32220e8ea2dceda6f9:e6e1173c892f7fbd60a37a76a78935cb
 https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/cmtyd9kpfe/out/v1/813bba04214e4f4dab57f0129365635a/cenc.mpd
-
-
 
 
 
