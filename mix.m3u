@@ -649,8 +649,8 @@ https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 
 
 
-
-
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kO8uM2Iwy-Ydtu6i3Gsku6Q2dskadTbtOUIEZ7BvGdNWQ=s900-c-k-c0x00ffffff-no-rj" group-title="PRO✅",GAAN BANGLA
+https://server.gaanbangladark.workers.dev/index.m3u8
 #EXTINF:-1 tvg-id="7XPunjabi.in" tvg-name="7X Punjabi" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/7x-punjabi.png" tvg-chno="170" channel-id="7XPunjabi.in" group-title="PRO✅",7X Punjabi🌀
 https://cdn2.in/7xPunjabihls/live.m3u8
 #EXTINF:-1 group-title="PRO✅" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/YRF_Music.png",YRF MUSIC🌀
