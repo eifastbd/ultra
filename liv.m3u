@@ -166,7 +166,8 @@ https://flussonic.defineatoz.com/starsportsselect1/tracks-v1/mono.m3u8
 https://flussonic.defineatoz.com/starsportsselect2sw/tracks-v1a1/mono.m3u8
 #EXTINF: -1 tvg-id="1067" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/SS1TAMHD_Thumbnail-v1/SS1TAMHD_Thumbnail.png" group-title="🎲𝐒𝐩𝐨𝐫𝐭𝐬🎲", Star Sports 1 Tamil HD
 https://flussonic.defineatoz.com/Starsports1/tracks-v1a1/mono.m3u8
-
+#EXTINF:-1 tvg-id="81" tvg-name="Fox 501" tvg-logo="https://img-284.media.info/i/bg/6/6550-1489224113.webp" group-title="Sports",Fox 501
+http://bosstv.click:8080/live/18012689/77561563/92702.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8C2gLZX9/SS-Fancode.png" group-title="🎲𝐒𝐩𝐨𝐫𝐭𝐬🎲",Fancode 1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
