@@ -469,6 +469,8 @@ http://14.96.244.82:5001/live/3518.m3u8
 #EXTINF:-1 tvg-id="bedi" tvg-chno="78" tvg-logo="https://bdixbd.net/logos/Star%20Bangla.png?v=1796453448635" group-title="PRO✅",Star Bangla
 https://bdixbd.net/play/bedi/index.m3u8?token=GBRw8054UZCGuq3x
 
+#EXTINF:-1 group-title="PRO✅" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRGUhau78XmS9fx5E_Ko89Pgko6vk0wx-BwlAJohCC4wajSqsWfBvitsiUCdHbNqJPBqe1Ot1bn-gLNwgi1uThn4YLe9t9O3Fo2GTxqHSC0yIjUQQrpsNfKzwSDl9TNSTYJfa-E7Ih6C8ZN0SvPOKnZTvf1E1uq5DLN1olzSBEbw-VQbf5AQBLpuOkrg/s1080/1000106819.png",Sami Tv
+https://bdix.ottking.top:8082/Sami-TV/video.m3u8?token=ottking_247_7
 
 
 
