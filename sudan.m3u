@@ -144,6 +144,51 @@ http://maxotts.maxdigitaltv.com/x-media/C191/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C214/master.m3u8
 #EXTINF:-1 tvg-id="SuperSportsNews.al@HD" tvg-logo="https://i.ibb.co/wh4x8fQC/Super-Sport-Albania-svg.png" group-title="Sports",Super Sports News
 http://maxotts.maxdigitaltv.com/x-media/C240/master.m3u8
+#EXTINF:-1 tvg-id="MunTV.pk" tvg-logo="https://i.ibb.co/6R77Pb3p/Mun-TV-Logo-2.png" group-title="Entertainment",Mun TV
+http://maxotts.maxdigitaltv.com/x-media/C275/master.m3u8
+#EXTINF:-1 tvg-id="InplusPakistan.pk" tvg-logo="https://i.ibb.co/cKK8L2Lp/Inplus-Pakistan.png" group-title="Entertainment",InPlus Pakistan
+http://maxotts.maxdigitaltv.com/x-media/C276/master.m3u8
+#EXTINF:-1 tvg-id="PlanetFun.pk" tvg-logo="https://i.ibb.co/qYn2XXpX/Planet-Fun.jpg" group-title="Kids",Planet Fun
+http://maxotts.maxdigitaltv.com/x-media/C277/master.m3u8
+#EXTINF:-1 tvg-id="EnglishClubTV.uk" tvg-logo="https://i.imgur.com/9FMvaRK.png" group-title="Education",English Club TV
+http://maxotts.maxdigitaltv.com/x-media/C278/master.m3u8
+#EXTINF:-1 tvg-id="Travelxp.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Travel",Travelxp HD
+http://maxotts.maxdigitaltv.com/x-media/C279/master.m3u8
+#EXTINF:-1 tvg-id="PBSKids.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg" group-title="Education",PBS Kids
+http://maxotts.maxdigitaltv.com/x-media/C280/master.m3u8
+#EXTINF:-1 tvg-id="NickJr.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NICK_JUNIOR/images/LOGO_HD/image.png" group-title="Kids",Nick Jr. (Tata Play)
+http://maxotts.maxdigitaltv.com/x-media/C281/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Kids",Kids
+http://maxotts.maxdigitaltv.com/x-media/C282/master.m3u8
+#EXTINF:-1 tvg-id="StarSports1.in@HD" tvg-logo="https://i.imgur.com/E5jjKHI.png" group-title="Sports",Star Sports 1 HD
+http://maxotts.maxdigitaltv.com/x-media/C283/master.m3u8
+
+#EXTINF:-1 tvg-id="StarBharat.in@SD" tvg-logo="https://i.imgur.com/Q8ajPij.png" group-title="Entertainment",Star Bharat
+http://maxotts.maxdigitaltv.com/x-media/C301/master.m3u8
+
+#EXTINF:-1 tvg-id="BellatorMMA.us" tvg-logo="https://i.imgur.com/VBKoLHk.png" group-title="Sports",Bellator MMA
+http://maxotts.maxdigitaltv.com/x-media/C412/master.m3u8
+#EXTINF:-1 tvg-id="KantipurMax.np@SD" tvg-logo="https://i.ibb.co/21qdy4vk/kantipurmaxhd.png" group-title="Nepal",Kantipur MAX HD 
+http://maxotts.maxdigitaltv.com/x-media/C413/master.m3u8
+http://maxotts.maxdigitaltv.com/x-media/C414/master.m3u8
+http://maxotts.maxdigitaltv.com/x-media/C415/master.m3u8
+
+#EXTINF:-1 tvg-id="WWENetwork.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png" group-title="Sports",WWE Network
+http://maxotts.maxdigitaltv.com/x-media/C490/master.m3u8
+http://maxotts.maxdigitaltv.com/x-media/C491/master.m3u8
+
+http://maxotts.maxdigitaltv.com/x-media/C511/master.m3u8
+#EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" group-title="Music",B4U Music
+http://maxotts.maxdigitaltv.com/x-media/C512/master.m3u8
+#EXTINF:-1 tvg-id="BalleBalle.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" group-title="Music",Balle Balle
+http://maxotts.maxdigitaltv.com/x-media/C513/master.m3u8
+#EXTINF:-1 tvg-id="9XJalwa.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_JALWA/images/LOGO_HD/image.png" group-title="Music",9X Jalwa
+http://maxotts.maxdigitaltv.com/x-media/C514/master.m3u8
+http://maxotts.maxdigitaltv.com/x-media/C515/master.m3u8
+
+
+
+
 
 #EXTINF:-1 tvg-id="SuperSportsNews.al@HD" tvg-logo="https://i.ibb.co/wh4x8fQC/Super-Sport-Albania-svg.png" group-title="Sports",Super Sports News
 http://maxotts.maxdigitaltv.com/x-media/C243/master.m3u8
@@ -420,86 +465,6 @@ http://maxotts.maxdigitaltv.com/x-media/C211/master.m3u8
 http://maxotts.maxdigitaltv.com/x-media/C241/master.m3u8
 #EXTINF:-1 tvg-id="MegaTV.np@HD" tvg-logo="https://i.ibb.co/jk9cGN5q/Mega-TV-HD.jpg" group-title="Nepal",Mega TV HD
 http://maxotts.maxdigitaltv.com/x-media/C242/master.m3u8
-
-
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.274
-http://maxotts.maxdigitaltv.com/x-media/C274/master.m3u8
-#EXTINF:-1 tvg-id="MunTV.pk" tvg-logo="https://i.ibb.co/6R77Pb3p/Mun-TV-Logo-2.png" group-title="Entertainment",Mun TV
-http://maxotts.maxdigitaltv.com/x-media/C275/master.m3u8
-#EXTINF:-1 tvg-id="InplusPakistan.pk" tvg-logo="https://i.ibb.co/cKK8L2Lp/Inplus-Pakistan.png" group-title="Entertainment",InPlus Pakistan
-http://maxotts.maxdigitaltv.com/x-media/C276/master.m3u8
-#EXTINF:-1 tvg-id="PlanetFun.pk" tvg-logo="https://i.ibb.co/qYn2XXpX/Planet-Fun.jpg" group-title="Kids",Planet Fun
-http://maxotts.maxdigitaltv.com/x-media/C277/master.m3u8
-#EXTINF:-1 tvg-id="EnglishClubTV.uk" tvg-logo="https://i.imgur.com/9FMvaRK.png" group-title="Education",English Club TV
-http://maxotts.maxdigitaltv.com/x-media/C278/master.m3u8
-#EXTINF:-1 tvg-id="Travelxp.in@HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Travel",Travelxp HD
-http://maxotts.maxdigitaltv.com/x-media/C279/master.m3u8
-#EXTINF:-1 tvg-id="PBSKids.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg" group-title="Education",PBS Kids
-http://maxotts.maxdigitaltv.com/x-media/C280/master.m3u8
-#EXTINF:-1 tvg-id="NickJr.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NICK_JUNIOR/images/LOGO_HD/image.png" group-title="Kids",Nick Jr. (Tata Play)
-http://maxotts.maxdigitaltv.com/x-media/C281/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Kids",Kids
-http://maxotts.maxdigitaltv.com/x-media/C282/master.m3u8
-#EXTINF:-1 tvg-id="StarSports1.in@HD" tvg-logo="https://i.imgur.com/E5jjKHI.png" group-title="Sports",Star Sports 1 HD
-http://maxotts.maxdigitaltv.com/x-media/C283/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.284
-http://maxotts.maxdigitaltv.com/x-media/C284/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.285
-http://maxotts.maxdigitaltv.com/x-media/C285/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.286
-http://maxotts.maxdigitaltv.com/x-media/C286/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.287
-http://maxotts.maxdigitaltv.com/x-media/C287/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.288
-http://maxotts.maxdigitaltv.com/x-media/C288/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.289
-http://maxotts.maxdigitaltv.com/x-media/C289/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.290
-http://maxotts.maxdigitaltv.com/x-media/C290/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.291
-http://maxotts.maxdigitaltv.com/x-media/C291/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.292
-http://maxotts.maxdigitaltv.com/x-media/C292/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.293
-http://maxotts.maxdigitaltv.com/x-media/C293/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.294
-http://maxotts.maxdigitaltv.com/x-media/C294/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.295
-http://maxotts.maxdigitaltv.com/x-media/C295/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.296
-http://maxotts.maxdigitaltv.com/x-media/C296/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.297
-http://maxotts.maxdigitaltv.com/x-media/C297/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.298
-http://maxotts.maxdigitaltv.com/x-media/C298/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.299
-http://maxotts.maxdigitaltv.com/x-media/C299/master.m3u8
-#EXTINF:-1 tvg-id="xx.np@SD" tvg-logo="" group-title="Nepal",Channel No.300
-http://maxotts.maxdigitaltv.com/x-media/C300/master.m3u8
-#EXTINF:-1 tvg-id="StarBharat.in@SD" tvg-logo="https://i.imgur.com/Q8ajPij.png" group-title="Entertainment",Star Bharat
-http://maxotts.maxdigitaltv.com/x-media/C301/master.m3u8
-
-
-#EXTINF:-1 tvg-id="BellatorMMA.us" tvg-logo="https://i.imgur.com/VBKoLHk.png" group-title="Sports",Bellator MMA
-http://maxotts.maxdigitaltv.com/x-media/C412/master.m3u8
-#EXTINF:-1 tvg-id="KantipurMax.np@SD" tvg-logo="https://i.ibb.co/21qdy4vk/kantipurmaxhd.png" group-title="Nepal",Kantipur MAX HD 
-http://maxotts.maxdigitaltv.com/x-media/C413/master.m3u8
-http://maxotts.maxdigitaltv.com/x-media/C414/master.m3u8
-http://maxotts.maxdigitaltv.com/x-media/C415/master.m3u8
-
-#EXTINF:-1 tvg-id="WWENetwork.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png" group-title="Sports",WWE Network
-http://maxotts.maxdigitaltv.com/x-media/C490/master.m3u8
-http://maxotts.maxdigitaltv.com/x-media/C491/master.m3u8
-
-http://maxotts.maxdigitaltv.com/x-media/C511/master.m3u8
-#EXTINF:-1 tvg-id="B4UMusic.in@India" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" group-title="Music",B4U Music
-http://maxotts.maxdigitaltv.com/x-media/C512/master.m3u8
-#EXTINF:-1 tvg-id="BalleBalle.in@SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" group-title="Music",Balle Balle
-http://maxotts.maxdigitaltv.com/x-media/C513/master.m3u8
-#EXTINF:-1 tvg-id="9XJalwa.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9X_JALWA/images/LOGO_HD/image.png" group-title="Music",9X Jalwa
-http://maxotts.maxdigitaltv.com/x-media/C514/master.m3u8
-http://maxotts.maxdigitaltv.com/x-media/C515/master.m3u8
-
 
 
 #EXTINF:-1 tvg-id="GNNTV.np@SD" tvg-logo="https://i.ibb.co/vvwg7Kpd/gnn-tv.png" group-title="Nepal",GNN HDTV
