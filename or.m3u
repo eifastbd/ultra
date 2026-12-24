@@ -51,8 +51,6 @@ https://bdix.ottking.top:8082/Star-News/index.m3u8?token=ottking_247_7
 http://138.252.145.236:8082/LTV/index.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kO8uM2Iwy-Ydtu6i3Gsku6Q2dskadTbtOUIEZ7BvGdNWQ=s900-c-k-c0x00ffffff-no-rj",GAAN BANGLA
 https://bdix.ottking.top:8082/gaan_bangla_tv/index.m3u8?token=ottking_247_7
-#EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJzBFxNLxCVm42e70gZrnyPMtqQ3piIxLnst-pNg7QZ-VnhzqA83dsxumwtFhBw77Pwf-YntlyB86rQWqIdoIrxe5Oe5aoMKS6lqjhFFL47Aql1u5UUs8dhquSy8dIko7xmfKwo61hWPKX0w6L80OTZQSWg7JTAVhBjZn2MS_B8V9K6EGv-500KIDb054e/s1434/sami%20logo%205.jpeg",Sami TV
-https://bdix.ottking.top:8082/Sami-TV/tracks-v1a1/mono.m3u8?token=Sami-TV
 #EXTINF:-1 group-title="BANGLADESH" tvg-logo="https://ltv.com.lb/static/media/LTV-logo_Approved04-1-1536x1411.d7ea77f48eb8047fe322.png",LTv
 https://cdn.streamlane.tv/hls/ltv/master.m3u8
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4WwOEQBojotoLpvMF2JhV1MWm9SwWDAj-9DM3mwfkhw&s", Ltv
@@ -201,22 +199,9 @@ https://bdix.ottking.top:8082/AXN-HD/video.m3u8?token=ottking_247_7
 https://bdix.ottking.top:8082/9XM-MUSIC/video.m3u8?token=ottking_247_7
 
 
-https://bdstream.bdstreamhubiptv.workers.dev/Nagorik_Tv.m3u8
-
-#EXTINF:-1 group-title="💠WIFI💠" tvg-logo="",Bein 1
-https://s3.itcnbd.live/server-5/stream/aW1nL3BsYXkucGhwP3N0cmVhbT0xMDE.m3u8
-FjZjlkZjJiMzVmNGMzYTIxMDE1NjY1ZWUxODA3ZGFhNzY0OS1mYTNhZTIwNWY2NDk2ZDhkODdmN2JkY2QtMTc5NTE3Njc0NS0xNzk1MTY1OTQ1JnJlbW90ZT1ub19jaGVja19pcA.m3u8
-
-
 
 #EXTINF:-1 group-title="💠WIFI💠" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/10/matribhumi.jpg?utm_source=chatgpt.com",Matribhumi 
 http://27.124.71.27/T-Sports/index.m3u8
-
-
-
-
-
-
 
 
 #EXTINF:-1 tvg-name="NK" group-title="Indian Bangla News",NK
@@ -292,8 +277,6 @@ https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Deepto Tv" group-title="Live TV",Deepto Tv
 https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
-
-
 
 
 
@@ -1267,10 +1250,6 @@ http://103.168.8.174:9999/stream/channelid/769734218?profile=pass
 http://103.168.8.174:9999/stream/channelid/796504466?profile=pass
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRizJBH0GIxezlsS5erm4tfZw01p6zo33jw7FVJXa4AXw&s=10",Star Bangla
 http://103.168.8.174:9999/stream/channelid/349686087?profile=pass
-
-
-
-
 
 
 
