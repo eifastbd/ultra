@@ -167,6 +167,31 @@ http://data4.cineplexbd.net:8079/Tv%20Series/Bangla%20Tv%20Series/Bishaash%20%28
 #EXTINF:-1, group-title="⏰4K⏰",tvg-logo="https://image.tmdb.org/t/p/w500/mWV07bSUYnx6obeckjt4LxRvKCs.jpg",Bissas 15
 http://data4.cineplexbd.net:8079/Tv%20Series/Bangla%20Tv%20Series/Bishaash%20%282010%29/Season%201/Bishaash_S1E15_1080P.mp4
 
+
+#EXTINF:-1, group-title="⏰4K⏰",tvg-logo="http://cineplexbd.net/uploads/uLOmOF5IzWoyrgIF5MfUnh5pa1X.jpg",MIB 1
+http://cineplexbd.net/download.php?id=379
+#EXTINF:-1, group-title="⏰4K⏰",tvg-logo="http://cineplexbd.net/uploads/uLOmOF5IzWoyrgIF5MfUnh5pa1X.jpg",MIB 1
+http://cineplexbd.net/download.php?id=30277
+#EXTINF:-1, group-title="⏰4K⏰",tvg-logo="http://cineplexbd.net/uploads/uLOmOF5IzWoyrgIF5MfUnh5pa1X.jpg",MIB 1
+http://cineplexbd.net/v/m/English%20Movies/1997/Men%20in%20Black%20%281997%29%201080p/Men%20in%20Black%20%281997%29%201080p%20BluRay.mp4?md5=bE6P7yk3XAsRqbxfucFo9A&expires=1798287189
+#EXTINF:-1, group-title="⏰4K⏰",tvg-logo="http://cineplexbd.net/uploads/enA22EPyzc2WQ1VVyY7zxresQQr.jpg",MIB 2
+http://cineplexbd.net/download.php?id=8526
+#EXTINF:-1, group-title="⏰4K⏰",tvg-logo="http://cineplexbd.net/uploads/enA22EPyzc2WQ1VVyY7zxresQQr.jpg",MIB 2
+http://cineplexbd.net/v/m/Bangla%20Dubbed/English%20Movies/2002/Men%20in%20Black%20II%20%282002%29%20720p/Men.in.Black.II.2002.720p.Bangla.AAC.h264.mp4?md5=k-_VhFFnSb9ipZeY_9IMAQ&expires=1798287357
+#EXTINF:-1, group-title="⏰4K⏰",tvg-logo="http://cineplexbd.net/uploads/enA22EPyzc2WQ1VVyY7zxresQQr.jpg",MIB 2
+http://vod.cineplexbd.net:8081/movies/Bangla%20Dubbed/English%20Movies/2002/Men%20in%20Black%20II%20%282002%29%20720p/Men.in.Black.II.2002.720p.Bangla.AAC.h264.mp4/tracks-v1a1/mono.m3u8
+#EXTINF:-1, group-title="⏰4K⏰",tvg-logo="http://cineplexbd.net/uploads/90DdoEStzeObs96fsYf4GG544iN.jpg",MIB 3
+http://cineplexbd.net/v/m/Bangla%20Dubbed/2012/Men%20in%20Black%203%20%282012%29%201080p/Men%20in%20Black%203%20%282022%29%20Bengali%20Dubbed%20Orginal%201960p%20DL%20-%20%28www.StarMusicHD.Com%29.mp4?md5=Rd5OCck50B4UtVBZFJRD9A&expires=1798287603
+#EXTINF:-1, group-title="⏰4K⏰",tvg-logo="http://cineplexbd.net/uploads/90DdoEStzeObs96fsYf4GG544iN.jpg",MIB 3
+http://vod.cineplexbd.net:8081/movies/Hindi%20Dubbed/English%20Movies/2012/Men%20in%20Black%203%20%282012%29%20720p/Men%20in%20Black%203%20%5BHindi%5D-720P.mp4/tracks-v1a1/mono.m3u8
+#EXTINF:-1, group-title="⏰4K⏰",tvg-logo="http://cineplexbd.net/uploads/dPrUPFcgLfNbmDL8V69vcrTyEfb.jpg",MIB 4
+http://cineplexbd.net/v/m/English%20Movies/2019/Men%20in%20Black%20International%20%282019%29%20720p/Men.in.Black.International.2019.KORSUB.HDRip.mp4?md5=N5jT2-9go7c7mpVZqRKWOA&expires=1798287767
+#EXTINF:-1, group-title="⏰4K⏰",tvg-logo="http://cineplexbd.net/uploads/dPrUPFcgLfNbmDL8V69vcrTyEfb.jpg",MIB 4
+http://cineplexbd.net/download.php?id=42432
+#EXTINF:-1, group-title="⏰4K⏰",tvg-logo="http://cineplexbd.net/uploads/iixMAvrX6UkCYRL67bIqSYakEdl.jpg",MIB WOMEN
+http://cineplexbd.net/download.php?id=40726
+
+
 #EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/Ha34tELAvtQ/maxresdefault.jpg" group-title="⏰4K⏰",Mookuthi Amman-2
 https://pixeldrain.net/api/file/zMjkQ7pY?download
 #EXTINF:-1 tvg-type="movie" vod-type="movie" tvg-logo="https://i.ytimg.com/vi/BFM03wUQNuI/sddefault.jpg" group-title="⏰4K⏰",Dhamaal-4
