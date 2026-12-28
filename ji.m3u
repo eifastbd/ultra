@@ -30,7 +30,12 @@ https://fastch-cineclassic.zee5.net/1080p/index.m3u8
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/chunklist_b896000.m3u8
 #EXTINF:-1 tvg-name="Zee Anoml Cinema" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/diYkUOnX.png",Zee Anoml Cinema
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeecinemaapachd.smil/chunklist_b2628000.m3u8
-
+#EXTINF:-1 group-title="🔅ZEE5🔅" tvg-logo="https://akamaividz2.zee5.com/image/upload/w_480,h_270,c_scale,f_auto,q_auto:eco/resources/0-9-9z51072892/list/1920x1080list0e644ab34eca4b79a7d271fb74f677837d28374398cb4c98997d30b1e10deb11.jpg",Zee Dil Se
+https://zee5.cdn.runn.tv/zfast/stream/zeedil/playlist.m3u8
+#EXTINF:-1 group-title="🔅ZEE5🔅" tvg-logo="https://ahttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS33acylCVrQjM4cegmEdB5bn1CXX7ZjhbR-GaRA86D0A&s=10",Zee Comedy Nation
+https://zee5.cdn.runn.tv/zfast/stream/zeecom/playlist.m3u8
+#EXTINF:-1 group-title="🔅ZEE5🔅" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwRMqTgigxzlCfZRc7XLz_FyCYYWtvNyCd_JBnNM8Dng&s=10",Zee Horror Nights
+https://zee5.cdn.runn.tv/zfast/stream/zeehor/playlist.m3u8
 
 
 
