@@ -19,7 +19,7 @@
 
 
 
-#EXTM3U
+
 #EXTINF:-1 group-title="🔥BDIX🔥" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/dd/Ittadi.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled0",Itadi
 https://183.giatvcdn.com/giatvplayout7/giatv-212279/playlist.m3u8
 #EXTINF:-1 group-title="🔥BDIX🔥" tvg-logo="https://i.postimg.cc/7YR2vbGk/bm.jpg",Bangla Movies
@@ -2248,7 +2248,6 @@ https://live.kwikmotion.com/smckidslive/tjkids1.smil/playlist.m3u8
 http://103.238.115.159:8080/SDSD/index.m3u8?token=ZIBOPLAYVS
 
 
-
 #EXTINF:-1 tvg-id="DisneyChannel.in@HD",Disney Channel HD (1080p)
 https://bdix.ottking.top:8082/Disney-HD/index.m3u8?token=ottking_247_7
 #EXTINF:-1 group-title="Kids" tvg-logo="http://redforce.live/assets/images/DURANTA%20TV1745043400.png",Duranta TV
@@ -4300,15 +4299,6 @@ https://tvsen7.aynascope.net/tsn3/index.m3u8
 
 
 
-
-
-
-
-
-
-
-
-
 #EXTINF:-1 tvg-id="019de785-3bc5-70aa-b7d9-555b10cb474f" tvg-name="   	 USA TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_5a24c9ea31ddb4a1dd46cc0f11b79c8e_playmist_usa_tv_400x400.jpg" group-title="English, News",   	 USA TV
 https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8
 
@@ -4997,99 +4987,6 @@ https://tvsen6.aynaott.com/kolkatatv/index.m3u8
 
 
 
-
-
-
-
-#EXTINF:-1,Stream 7
-<!-- Sports -->
-
-#EXTINF:-1 tvg-id="TSN.ca" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/xoa4nx1665920410.png" group-title="Sports",TSN 4K (CA) [2160p 60FPS]
-http://89.187.179.148:826/anto.j/c9yJDcXyPe/119333
-
-#EXTINF:-1 tvg-id="TSN1.ca" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/TSN1_2014.svg" group-title="Sports",TSN 1 (CA) [720p]
-http://wickediptv.xyz/Randall123/Randall321/53805
-
-#EXTINF:-1 tvg-id="TSN1.ca" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/68/TSN1_2014.svg" group-title="Sports",TSN 1 (CA) - Backup [720p]
-http://89.187.179.148:826/anto.j/c9yJDcXyPe/1621
-
-#EXTINF:-1 tvg-id="TSN2.ca" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/TSN2_2014.svg" group-title="Sports",TSN 2 (CA) [720p]
-http://89.187.179.148:826/anto.j/c9yJDcXyPe/1622
-
-#EXTINF:-1 tvg-id="TSN3.ca" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/46/TSN3_2014.svg" group-title="Sports",TSN 3 (CA) [720p]
-http://89.187.179.148:826/anto.j/c9yJDcXyPe/1623
-
-#EXTINF:-1 tvg-id="TSN4.ca" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0b/TSN4_2014.svg" group-title="Sports",TSN 4 (CA) [720p]
-http://89.187.179.148:826/anto.j/c9yJDcXyPe/1624
-
-#EXTINF:-1 tvg-id="fussballtv.tv" tvg-logo="https://i.imgur.com/uc4YMto.png" group-title="Sports",FUSSBALL TV [4K 50FPS MAudio]
-http://starhub.pro/live/farhat-3379/67897-913379/745269.ts
-
-#EXTINF:-1 tvg-id="FussballTV1.de" tvg-logo="https://i.imgur.com/uc4YMto.png" group-title="Sports",Fussball TV 1 4K [2160p 50FPS] [German]
-http://10k.lucastv.pro/live/2c99755ae255/gJnMAT2/465825.m3u8
-
-#EXTINF:-1 tvg-id="FussballTV1.de" tvg-logo="https://i.imgur.com/uc4YMto.png" group-title="Sports",Fussball TV 1 4K - Backup [2160p 50FPS] [German]
-http://10k.lucastv.pro/live/2c99755ae255/gJnMAT2/465816.m3u8
-
-#EXTINF:-1 tvg-id="FussballTV1.de" tvg-logo="https://i.imgur.com/uc4YMto.png" group-title="Sports",Fussball TV 1 2K - Backup [1440p 50FPS] [German]
-http://10k.lucastv.pro/live/2c99755ae255/gJnMAT2/465814.m3u8
-
-#EXTINF:-1 tvg-id="FussballTV2.de" tvg-logo="https://i.imgur.com/98SVTDg.png" group-title="Sports",Fussball TV 2 4K [2160p 50FPS] [German]
-http://10k.lucastv.pro/live/2c99755ae255/gJnMAT2/465822.m3u8
-
-#EXTINF:-1 tvg-id="FussballTV2.de" tvg-logo="https://i.imgur.com/98SVTDg.png" group-title="Sports",Fussball TV 2 4K - Backup [2160p 50FPS] [German]
-http://10k.lucastv.pro/live/2c99755ae255/gJnMAT2/465823.m3u8
-
-#EXTINF:-1 tvg-id="FussballTV2.de" tvg-logo="https://i.imgur.com/98SVTDg.png" group-title="Sports",Fussball TV 2 2K - Backup [1440p 50FPS] [German]
-http://10k.lucastv.pro/live/2c99755ae255/gJnMAT2/465811.m3u8
-
-#EXTINF:-1 tvg-id="FussballTV3.de" group-title="Sports",Fussball TV 3 4K [2160p 50FPS] [German]
-http://10k.lucastv.pro/live/2c99755ae255/gJnMAT2/465809.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch616_170_122" group-title="Sports",NOW Sports 616 4K
-http://10k.lucastv.pro/live/2c99755ae255/gJnMAT2/465865.m3u8
-
-#EXTINF:-1 tvg-id="616.cn" tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch616_170_122" group-title="Sports",NOW Sports 616 4K (Backup)
-http://starhub.pro/live/farhat-3379/67897-913379/745270.ts
-
-#EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch617_170_122" group-title="Sports",NOW Sports 617 4K
-http://10k.lucastv.pro/live/2c99755ae255/gJnMAT2/465864.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch618_170_122" group-title="Sports",NOW Sports 618
-http://10k.lucastv.pro/live/2c99755ae255/gJnMAT2/465863.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.now-tv.com/shares/channelPreview/img/en_hk/color/ch619_170_122" group-title="Sports",NOW Sports 619
-http://10k.lucastv.pro/live/2c99755ae255/gJnMAT2/465861.m3u8
-
-#EXTINF:-1 tvg-id="Go3Sport1.in" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a0/Go3_Sport_1.svg" group-title="Sports",Go3 Sport 1 [1080p - English 50FPS]
-http://ytoxw6un.ottclub.xyz/iptv/KCUHA6DGYYVA8ZZFUPQV3KZH/18000/index.m3u8
-
-#EXTINF:-1 tvg-id="StarSports1.in" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/73/Star_Sports_1_HD.png" group-title="Sports",Star Sports 1 HD [1080p]
-http://66.102.126.10:8000/play/a009/index.m3u8
-
-#EXTINF:-1 tvg-id="StarSports1Backup.in" group-title="Sports",Star Sports 1 HD (Backup)
-http://66.102.126.10:8000/play/a072/index.m3u8
-
-#EXTINF:-1 tvg-id="StarSports2.in" tvg-logo="https://medianet.mv/media/channel/179x0-icon.png" group-title="Sports",Star Sports 2 HD [1080p]
-http://66.102.126.10:8000/play/a017/index.m3u8
-
-#EXTINF:-1 tvg-id="SonySports5.in" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/18/Sony_Sports_Ten_5.png" group-title="Sports",Sony Sports 5 HD [1080p]
-http://66.102.126.10:8000/play/a010/index.m3u8
-
-#EXTINF:-1 tvg-id="Unite8Sports2.tv" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/dd/Screenshot_2026-06-10_002618.png" group-title="Sports",Unite8 - Sports 2 HD [On-Demand only]
-http://66.102.126.10:8000/play/a022/index.m3u8
-
-#EXTINF:-1 tvg-id="TSports.bd" group-title="Sports",T Sports HD (CloudOne)
-http://c1live.net:8080/T-SPORTS-HD/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="Somoytv.bd" group-title="Sports",Somoy TV
-https://live.thebosstv.com:30443/dwlive/Somoy-TV/chunks.m3u8
-
-#EXTINF:-1 tvg-id="ASports.pk" group-title="Sports",A Sports HD
-http://66.102.126.10:8000/play/a032/index.m3u8
-
-#EXTINF:-1 tvg-id="FussballTV1.de" group-title="Sports",Fussball.TV 1 (Test)
-http://10.10.10.200:8080/index.m3u8
 
 
 
