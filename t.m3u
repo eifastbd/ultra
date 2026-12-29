@@ -827,8 +827,6 @@ https://drk6xq0vhn.gpcdn.net/live/sony_ent_hd_abr/index.m3u8
 https://techandeat.online/sliv/stream.m3u8?id=1000009253
 #EXTINF:-1 group-title="💠TV💠" tvg-logo="http://picons.cmshulk.com/picons/155842.png",Star Maa Movies HD (720p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
-#EXTINF:-1 group-title="💠TV💠" tvg-logo="http://198.195.239.50/img/channels/STAR%20PLUS%20HD.png",Star Plus
-http://103.151.60.162:2122/play/a0fo/index.m3u8#skym3u.dev
 #EXTINF:-1 group-title="💠TV💠" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png",The Movie Club
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
 #EXTINF:-1 group-title="💠TV💠" tvg-logo="https://i.postimg.cc/tTNPLBMs/24-Ghanta.jpg",Zee 24 Ghanta
@@ -1186,10 +1184,6 @@ https://playztv-apps.pages.dev/ekattor-tv/index.m3u8
 http://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 #EXTINF:-1 group-title="💠TV💠"  tvg-logo="http://alixbd.com/assets/images/colorsbangla.png",Colors bangla
 http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=sbox
-#EXTINF:-1 group-title="💠TV💠"  tvg-logo="http://alixbd.com/assets/images/colorsbanglacinema.png",Colors Bangla Cinema
-http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sbox
-#EXTINF:-1 group-title="💠TV💠"  tvg-logo="http://alixbd.com/assets/images/colors-hd.png",Colors HD
-http://103.114.11.37:8081/Colors-HD/index.m3u8?token=sbox
 #EXTINF:-1 group-title="💠TV💠" tvg-logo="https://fcnchbd.xyz/iptv/logo/inbsb.png",SUN BANGLA
 http://iptv.fcnonline.xyz/live/ontest1/ontest1/35.m3u8
 #EXTINF:-1 group-title="💠TV💠" tvg-logo="https://fcnchbd.xyz/iptv/logo/akash.png",AKASH AHTT
@@ -1198,24 +1192,6 @@ https://tvsen5.aynaott.com/Wm9Lv2RjZGT6/tracks-v1a1/mono.m3u8
 https://playztv-apps.pages.dev/zee-bangla/index.m3u8
 #EXTINF:-1 group-title="💠TV💠" tvg-logo="https://fcnchbd.xyz/iptv/logo/gold.png",GOLDMINES
 https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="💠TV💠" group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/sonyaath.png", Sony 8
-http://103.114.11.37:8081/Sony-8/index.m3u8?token=sbox
-#EXTINF:-1 group-title="💠TV💠" group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/sonypixhd.png", Sony-pix
-http://103.114.11.37:8081/Sony-pix/index.m3u8?token=sbox
-#EXTINF:-1 group-title="💠TV💠" group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/star-gold.png", Star Gold
-http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
-#EXTINF:-1 group-title="💠TV💠" group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/starjalsha.png", Star Jalsha
-http://103.114.11.37:8081/Star-Jalsha/index.m3u8?token=sbox
-#EXTINF:-1 group-title="💠TV💠" group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/starplus.png", Star Plus HD
-http://103.114.11.37:8081/Star-Plus-HD/index.m3u8?token=sbox
-#EXTINF:-1 group-title="💠TV💠" group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/zbanglasonar.png", ZEE Bangla Sonar
-http://103.114.11.37:8081/Z-Bangla-Sonar/index.m3u8?token=sbox
-#EXTINF:-1 group-title="💠TV💠" group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/zeecinemahd.png", Z Cinema HD
-http://103.114.11.37:8081/Z-Cinema/index.m3u8?token=sbox
-#EXTINF:-1 group-title="💠TV💠" group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/starmovies.png", Star Movies HD
-http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox
-#EXTINF:-1 group-title="💠TV💠" group-logo="https://e7.pngegg.com/pngimages/341/140/png-clipart-logo-brand-product-design-sun-direct-direct-sunlight-television-text.png" tvg-logo="http://alixbd.com/assets/images/starmoviesselect.png", Star Movies Select
-http://103.114.11.37:8081/Star-movies-select/index.m3u8?token=sbox
 #EXTINF:-1 group-title="💠TV💠" tvg-id="GreenTV.bd@SD" tvg-logo="https://www.jagobd.com/wp-content/uploads/2022/12/green-tv.jpg",Green TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
 #EXTINF:-1 group-title="💠TV💠" tvg-id="DoyelTV.ca@SD" tvg-logo="https://i.imgur.com/8pR8Q4J.png",Doyel TV
@@ -1420,9 +1396,9 @@ https://server.zillarbarta.com/zillarbarta/index.m3u8
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
 #EXTINF:-1 group-title="💠TV💠" tvg-id="AzanTV.ca@SD" tvg-logo="https://i.imgur.com/JlqS6I4.jpeg",Azan TV
 https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
-#EXTINF:-1,,WILD group-title="💠TV💠" EARTH
+#EXTINF:-1,,WILD group-title="💠TV💠",EARTH
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
-#EXTINF:-1,,Real group-title="💠TV💠" Wild
+#EXTINF:-1,,Real group-title="💠TV💠", Wild
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwild-tcl/playlist.m3u8
 #EXTINF:-1 group-title="💠TV💠" tvg-id="77" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1739965013824.png",Jalsha Movies
 http://172.19.17.3:8090/hls/JalshaMoviesHD.m3u8
