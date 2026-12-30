@@ -32,6 +32,9 @@
 
 
 
+
+
+
 #EXTINF:-1, group-title="⏰4K⏰",,Quran
 https://www.googleapis.com/drive/v3/files/1gTqAjhIXroi4rXT3IQ1NOvAwOK5Wmser?alt=media&key=AIzaSyBIROBpb9p49Fpikb7NPGpStBdGrsBZjwQ
 #EXTINF:-1, group-title="⏰4K⏰",tvg-logo="https://i.ytimg.com/vi/MPqJTPP3rRQ/maxresdefault.jpg",Hasbi Rabbi
@@ -624,14 +627,11 @@ https://flixhub.net/stream/movie/raya-and-the-last-dragon
 http://vod.cineplexbd.net:8081/movies/Bangla%20Dubbed/English%20Movies/2023/Hidden%20Strike%20%282023%29%201080p/Hidden.Strike.2023.1080p.Bangla.AAC.WEBRip.h264.mp4/tracks-v1a1/mono.m3u8
 #EXTINF:-1, group-title="⏰4K⏰" tvg-logo="http://cineplexbd.net/uploads/1795584589_z6ZQqwoxWy9muIxwUP4K2zWw7BU.jpg",Shaplin Soccer
 http://vod.cineplexbd.net:8081/movies/Bangla%20Dubbed/English%20Movies/2001/Shaolin%20Soccer%20%282001%29%20720p/Shaolin.Soccer.2001.720p.English.AAC.h264.mp4/tracks-v1a1/mono.m3u8
-#EXTINF:-1, group-title="⏰4K⏰" tvg-logo="
 
 
 
 
 
-
-#EXTM3U
 #EXTINF:-1 group-title="⏰4K⏰" tvg-logo="https://image.tmdb.org/t/p/w500/xvr3WrwAQMlcb00OZEos9nLekTE.jpg",Khakee E1
 http://data3.cineplexbd.net:8078/Tv%20Series/Hindi%20Series/Khakee%20The%20Bihar%20Chapter%20%282025%29/Khakee_%20The%20Bihar%20Chapter_S1E1_1080P.mp4
 #EXTINF:-1 group-title="⏰4K⏰" tvg-logo="https://image.tmdb.org/t/p/w500/xvr3WrwAQMlcb00OZEos9nLekTE.jpg",Khakee E1
