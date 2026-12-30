@@ -22,8 +22,6 @@ https://fastch-dilse.zee5.net/1080p/index.m3u8
 https://fastch-comedynation.zee5.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="1691" group-title="Movies" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeClassicSD.png",Zee Classic
 https://fastch-zeeclassic.zee5.net/1080p/index.m3u8
-#EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zhornights.png",Zee Horror Nights
-https://fastch-horrornights.zee5.net/1080p/index.m3u8
 #EXTINF:-1 tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/zeelg/LG%20logo%20artwork/400x200/zcinecla.png",Zee Cine Classic
 https://fastch-cineclassic.zee5.net/1080p/index.m3u8
 #EXTINF:-1 tvg-name="Zee Bollywood" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/EqDlflgi.png",Zee Bollywood
@@ -37,14 +35,13 @@ https://zee5.cdn.runn.tv/zfast/stream/zeecom/playlist.m3u8
 #EXTINF:-1 group-title="🔅ZEE5🔅" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwRMqTgigxzlCfZRc7XLz_FyCYYWtvNyCd_JBnNM8Dng&s=10",Zee Horror Nights
 https://zee5.cdn.runn.tv/zfast/stream/zeehor/playlist.m3u8
 
-
-
-#EXTINF:-1,group-logo="",
+#EXTINF:-1 group-title="🔅ZEE5🔅" tvg-id="Zing" tvg-language="Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Zing.png",ZING
 http://107.167.16.138/zing/index.m3u8?token=test
-
-http://107.167.16.138/ddnational/index.m3u8?token=test
-
+#EXTINF:-1 tvg-id="9487071" tvg-name="9XM" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/18981b21fabf41f9832523ad441963f8/version/0" group-title="🔅ZEE5🔅",9XM
 http://107.167.16.138/dhamaal/index.m3u8?token=test
+
+
+
 
 http://107.167.16.138/sonymarathi/index.m3u8?token=test
 
@@ -56,7 +53,7 @@ http://107.167.16.138/zeeclassic/index.m3u8?token=test
 
 http://107.167.16.138/zeetalkies/index.m3u8?token=test
 
-http://107.167.16.138/zing/index.m3u8?token=test
+
 
 http://107.167.16.138/andpictures/index.m3u8?token=test
 
@@ -1025,8 +1022,6 @@ https://d2o8pibksxtln6.cloudfront.net/live/media/Sangeet_Bhojpuri/hls_fta/Sangee
 https://d2o8pibksxtln6.cloudfront.net/live/media/9X_Jhakaas/hls_fta/9X_Jhakaas.m3u8
 #EXTINF:-1 tvg-id="9487073" tvg-name="9X Tashan" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/2481ada1cd354fe3a5b6abed499a2191/version/0" group-title="🔅ZEE5🔅",9X Tashan
 https://d2o8pibksxtln6.cloudfront.net/live/media/9X_Tashan/hls_fta/9X_Tashan.m3u8
-#EXTINF:-1 tvg-id="9487071" tvg-name="9XM" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/18981b21fabf41f9832523ad441963f8/version/0" group-title="🔅ZEE5🔅",9XM
-https://d2o8pibksxtln6.cloudfront.net/live/media/9XM/hls_fta/9XM.m3u8
 
 
 
