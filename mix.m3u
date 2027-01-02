@@ -52,8 +52,7 @@ http://172.19.17.3:8090/hls/BTVNationalHD.m3u8
 #EXTINF:-1 tvg-name="Somoy Tv" tvg-logo="https://i.postimg.cc/Qxn4JFNV/20250529-071147.png" group-title="PRO✅",Somoy Tv🇧🇩
 https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 #EXTINF:-1 tvg-name="Jamuna" tvg-logo="https://i.postimg.cc/L4D0hyrt/P-071035.png" group-title="PRO✅",Jamuna🇧🇩
-#https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.m3u8
-https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
+http://103.151.60.249:8000/play/bnpk/720/index.m3u8?token=GBRw8054UZCGuq3x
 #EXTINF:-1 tvg-name="Channel 24" tvg-logo="https://i.postimg.cc/nLmPznJr/20250529-071852.png" group-title="PRO✅",Channel 24🇧🇩
 https://drk6xq0vhn.gpcdn.net/hls/channel_24.m3u8
 #EXTINF:-1 tvg-logo="https://s4.gifyu.com/images/imagea02f4314e761661d.png" group-title="PRO✅",Ekattor TV🇧🇩
